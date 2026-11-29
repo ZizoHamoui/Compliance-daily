@@ -14701,5 +14701,61 @@
     "title": "House of Commons Foyer (14763463191).jpg"
    }
   }
- ]
+ ],
+ "v2|aberdeen royal infirmary": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Aberdeen_Royal_Infirmary_Main_Entrance_20230214.jpg/1280px-Aberdeen_Royal_Infirmary_Main_Entrance_20230214.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Tifa Zabat",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aberdeen_Royal_Infirmary_Main_Entrance_20230214.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Aberdeen Royal Infirmary Main Entrance 20230214.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Main_Entrance_to_Aberdeen_Royal_Infirmary.jpg/1280px-Main_Entrance_to_Aberdeen_Royal_Infirmary.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Éimívici",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_Entrance_to_Aberdeen_Royal_Infirmary.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main Entrance to Aberdeen Royal Infirmary.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Facade_of_the_Royal_Infirmary%2C_Aberdeen._Engraving_by_W._Ban_Wellcome_V0012129.jpg/1280px-Facade_of_the_Royal_Infirmary%2C_Aberdeen._Engraving_by_W._Ban_Wellcome_V0012129.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Unknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Royal_Infirmary,_Aberdeen._Engraving_by_W._Ban_Wellcome_V0012129.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Facade of the Royal Infirmary, Aberdeen. Engraving by W. Ban Wellcome V0012129.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Facade_of_the_Royal_Infirmary%2C_Aberdeen._Engraving_by_W._Ban_Wellcome_L0014053.jpg/1280px-Facade_of_the_Royal_Infirmary%2C_Aberdeen._Engraving_by_W._Ban_Wellcome_L0014053.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Unknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Royal_Infirmary,_Aberdeen._Engraving_by_W._Ban_Wellcome_L0014053.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Facade of the Royal Infirmary, Aberdeen. Engraving by W. Ban Wellcome L0014053.jpg"
+   }
+  }
+ ],
+ "v2|federal court of australia sydney": [],
+ "v2|warsaw ministry of national defence building": []
 }
