@@ -1,0 +1,257 @@
+{
+ "date": "2026-11-30",
+ "lead_id": "aaa6be19ebe8",
+ "editor_note": "A quiet holiday-week Monday centred on oversight: Nvidia builds a compliance chief who answers to its board, Meta fixes its reporting tools to settle an EU case, and regulators sharpen expectations for AI and sanctioned banks.",
+ "bottom_line": [
+  {
+   "id": "aaa6be19ebe8",
+   "text": "Nvidia is hiring its first chief compliance officer, reporting to a board committee, after Jensen Huang's resignation and reinstatement within 11 days."
+  },
+  {
+   "id": "2b57ad037b8a",
+   "text": "Meta avoids an EU Digital Services Act fine by agreeing to overhaul how Facebook and Instagram users report content and complain."
+  },
+  {
+   "id": "6f56d575e627",
+   "text": "Sanctioned Bank Sepah International plans to enter administration in the UK, with the Bank of England and PRA minded not to object."
+  }
+ ],
+ "stat": {
+  "id": "aaa6be19ebe8",
+  "text": "11 days: the time between Jensen Huang's resignation as Nvidia chief executive on November 12 and his unanimous reinstatement on November 23."
+ },
+ "podcast_brief": "## The day in one line\n\nA quiet Monday after the holiday weekend, but a pointed one: Nvidia's board is creating a compliance chief who answers to directors rather than the chief executive, Meta has changed its reporting tools to settle an EU Digital Services Act case, and regulators on both sides of the Atlantic are turning attention to how AI and sanctions risk are governed. The common thread is oversight: who is watching, and who they report to.\n\n## Story 1 — Nvidia looks for its first compliance chief after Huang's exit and return\n\n**The facts.**\n- Nvidia's board has begun a search for the company's first dedicated chief compliance officer. The role will oversee compliance across the company and report to the board's Nominating and Corporate Governance Committee, not to the chief executive.\n- Jensen Huang resigned as chief executive on November 12, 2026. Chief financial officer Colette Kress ran the company as interim chief executive for 11 days.\n- On November 23 the board voted unanimously to reinstate Huang as president, chief executive and director. Harvey Jones remains board chair. The week before, Jones had said there was no plan to bring Huang back.\n- According to Inc., the board also set up a National Security and Export Control Committee made up only of independent directors.\n- The compliance post is still unfilled. Public reporting does not give a start date or confirmed pay.\n\n**Background.**\n- Huang's resignation followed reports about his conduct that set off several inquiries. Inc. describes pending investigations into Huang and into Nvidia's potential export-control violations. Huang has said he fully supports the investigation.\n- VLSI Korea reports an independent investigation led by former U.S. Attorney Joon Kim with the law firm Wachtell Lipton. It also reports requests from congressional committees to hear from Huang in early December. These were described as requests, not confirmed hearings.\n- Nvidia has not commented publicly on many of the details, and much about the inquiries is unresolved. The facts about what Huang did, and what the investigations will find, are not settled.\n\n**Who's affected.**\n- Boards of founder-led technology companies, especially those with heavy export-control exposure.\n- General counsel and compliance chiefs whose reporting lines run through the chief executive.\n- Investors and ratings agencies that watch management and board oversight.\n\n**Why it matters.** This is a live example of a board trying to rebuild oversight in the middle of a crisis rather than before one. The reporting line is the striking detail: the new officer will answer to a board committee, the structure regulators have long described as a sign of independence. The episode also shows how export controls, personal-conduct allegations and board process can collide in a single month, and how quickly a founder-chief executive's position can be reversed. How much authority and access the new officer actually gets will be watched closely.\n\n**How this comes up with a GC or CLO.** Legal leaders are likely to raise Nvidia when they talk about reporting lines and independence, especially if their own compliance chief reports to the general counsel or chief executive. It is also a ready reference for boards asking how they would hear about a problem at the very top of the company.\n\n**Questions a buyer might ask.**\n- If the concern involved our chief executive, how would our compliance team escalate it, and to whom?\n- What would show a board that its compliance chief has real independence, not just a title?\n- How do export-control oversight and general compliance oversight fit together at board level?\n\n## Story 2 — Meta avoids an EU fine by overhauling how users report content\n\n**The facts.**\n- Euractiv reports that Meta has agreed to change the complaint process on Instagram and Facebook, and in doing so avoids a fine under the EU Digital Services Act.\n- Press reports say the European Commission accepted commitments covering how users report illegal content and how they appeal moderation decisions. Reporting a post is to drop from a long multi-step process to about two clicks, with new categories such as fraud, scams and illegal goods, and users will no longer need to cite a legal provision.\n- Appeals will allow longer explanations and supporting files. Reports say Meta has a few months to put the changes in place.\n\n**Background.**\n- The Commission issued preliminary findings against Meta on these issues in October 2025. Fines under the Digital Services Act can reach 6% of worldwide annual turnover.\n- Other Commission investigations into Meta, covering advertising, researcher data access and platform design, remain open according to press reports.\n\n**Who's affected.**\n- Large online platforms and marketplaces under the Digital Services Act.\n- Trust-and-safety, legal and compliance teams who run reporting and appeal channels.\n\n**Why it matters.** The case shows the Commission is willing to accept changes to process, rather than impose a fine, when a platform fixes the way users raise concerns. That makes the design of a reporting channel itself an enforcement issue. The parallel with internal speak-up systems is close: a channel that is hard to find or hard to use can be treated as a compliance failure in its own right.\n\n**How this comes up with a GC or CLO.** General counsel at technology and consumer companies will see this as a sign of how EU regulators measure user-facing complaint channels. Compliance leaders may connect it to the usability of their own internal reporting lines.\n\n**Questions a buyer might ask.**\n- How many steps does it take someone to report a concern through our channels?\n- Would a regulator see our reporting process as accessible?\n\n## Story 3 — Sanctioned Bank Sepah International moves toward administration in the UK\n\n**The facts.**\n- The UK Financial Conduct Authority said it notes Bank Sepah International Plc's intention to petition the court to enter administration.\n- The Bank of England and the Prudential Regulation Authority have said they are minded not to object.\n- The FCA linked the situation to the application of UN sanctions on 28 September 2025.\n\n**Background.**\n- Bank Sepah International is the London-based subsidiary of an Iranian state bank that has long been subject to UK and international sanctions. The renewed UN measures in September 2025 further restricted its ability to operate.\n- Press reports have described Germany's financial regulator placing Bank Sepah's Frankfurt branch into insolvency, which suggests the same pressure across Europe.\n\n**Who's affected.**\n- Banks, payment firms and counterparties with historic exposure to Iranian institutions.\n- Sanctions and financial-crime compliance teams in the UK and EU.\n\n**Why it matters.** A regulated bank in London moving into administration because sanctions have made its business unworkable is an unusual event. It shows how far the effects of sanctions reach: from blocked payments to the orderly winding-down of a licensed firm under supervisory oversight. Any counterparty with legacy links will be handling claims and frozen funds carefully.\n\n**How this comes up with a GC or CLO.** Sanctions officers at banks and insurers may raise it as an example of the end stage of sanctions pressure on a regulated firm, and of the questions about frozen assets that follow.\n\n**Questions a buyer might ask.**\n- How would we identify and manage claims against a sanctioned counterparty in administration?\n- Do our screening records show any historic links to the affected bank?\n\n## Story 4 — The AI questions boards are actually asking\n\n**The facts.** Corporate Compliance Insights publishes Protiviti's Jim DeLoach on seven questions directors and executives are raising about AI, including why the buildout takes longer than expected and when an AI effort is delivering value.\n\n**Background.** AI governance has moved near the top of board agendas, but the conversation differs from company to company.\n\n**Who's affected.** Directors, general counsel and compliance chiefs who brief boards on AI.\n\n**Why it matters.** It is a useful snapshot of how AI oversight is framed in the boardroom: as questions about value, pace and risk rather than technology alone.\n\n**How this comes up with a GC or CLO.** Legal leaders preparing board AI briefings may recognise these questions.\n\n**Questions a buyer might ask.** Which of these questions has our board raised, and who answers them?\n\n## Story 5 — Dutch regulators publish first guidance on responsible chatbots\n\n**The facts.** The Dutch Data Protection Authority (AP) and the Netherlands Authority for Consumers and Markets (ACM) have published a first version of guidance on the responsible and effective use of chatbots, saying the quality of many chatbots falls short.\n\n**Background.** Organisations increasingly use chatbots to serve customers and citizens. The regulators' message is that a chatbot should help people, not send them round in circles.\n\n**Who's affected.** Companies and public bodies using AI chatbots in the Netherlands, and privacy and consumer-protection teams.\n\n**Why it matters.** Two regulators acting together signals that customer-facing AI is judged on both data protection and fair treatment.\n\n**How this comes up with a GC or CLO.** Privacy and legal teams overseeing customer-service AI in Europe may cite it as an early benchmark.\n\n**Questions a buyer might ask.** Who owns the risk when a customer chatbot gives poor or unfair answers?\n\n## Story 6 — EU receives industrial AI blueprint from special envoy\n\n**The facts.** European Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, setting out how Europe can use industrial AI to drive growth.\n\n**Background.** The blueprint is part of the Commission's wider push on AI competitiveness, which runs alongside the EU AI Act. Press coverage notes that related plans, such as AI gigafactories, have faced slipping deadlines.\n\n**Who's affected.** Manufacturers, energy companies and their legal teams tracking EU AI policy.\n\n**Why it matters.** It shows the EU pairing AI regulation with an industrial strategy, which will shape how AI rules are applied in practice.\n\n**How this comes up with a GC or CLO.** Legal leaders in industrial sectors may ask how this sits beside AI Act obligations.\n\n**Questions a buyer might ask.** Does EU industrial AI policy change the timeline or emphasis of AI Act compliance?\n",
+ "storylines": {
+  "meta-digital-services-act": "Meta and the EU Digital Services Act"
+ },
+ "cards": [
+  {
+   "id": "aaa6be19ebe8",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/1280px-Nvidia_sign.jpg",
+   "source": "AI Briefing · Inc.",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-11-30",
+   "topic": "governance",
+   "title": "Nvidia seeks a board-reporting compliance chief after Huang's exit and return",
+   "summary": "Nvidia's board is searching for its first chief compliance officer, who will report to a board committee, after Jensen Huang resigned on November 12 and was reinstated on November 23.",
+   "impact": "A compliance chief answering to directors rather than the chief executive is a high-profile test of independence when risk sits at the very top.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Nvidia headquarters Santa Clara",
+   "storyline": "nvidia-ceo-board-probe",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Will Buckner",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Nvidia sign.jpg"
+   }
+  },
+  {
+   "id": "2b57ad037b8a",
+   "url": "https://www.rapporteur.com/news/meta-dodges-eu-fine-by-overhauling-content-reporting-tools/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-11-30T11:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "Meta dodges EU fine by overhauling content reporting tools",
+   "summary": "Meta has agreed to change the complaint process on Instagram and Facebook, a move that lets it avoid a fine from the EU.",
+   "impact": "EU regulators are treating the usability of reporting channels as an enforcement matter, a standard that echoes expectations for internal speak-up systems.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Berlaymont building Brussels",
+   "storyline": "meta-digital-services-act"
+  },
+  {
+   "id": "6f56d575e627",
+   "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+   "source": "UK Financial Conduct Authority",
+   "region": "UK",
+   "lang": "en",
+   "published": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg/1280px-Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Bank of England Building, London, UK - Diliff.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Bank Sepah International Plc intends to enter administration",
+   "summary": "The FCA notes Bank Sepah International's intention to petition the court to enter administration; the Bank of England and PRA say they are minded not to object, following UN sanctions applied on 28 September 2025.",
+   "impact": "A licensed London bank winding down under sanctions pressure shows how far sanctions reach, leaving counterparties with frozen funds and legacy exposures to resolve.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Bank of England building London"
+  },
+  {
+   "id": "8980ccb744b6",
+   "url": "https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-11-30T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "7 AI questions making the rounds in boardrooms and C-suites",
+   "summary": "AI governance sits near the top of board agendas, and Protiviti's Jim DeLoach works through the questions directors and executives are asking, such as why the buildout drags and when an AI effort pays off.",
+   "impact": "Board AI oversight is being framed around value, pace and accountability, widening the range of questions legal and compliance leaders field from directors.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "corporate boardroom conference table"
+  },
+  {
+   "id": "163208bc8d2f",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-11-30T08:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Hague_Government_and_business_buildings_1.JPG/1280px-The_Hague_Government_and_business_buildings_1.JPG",
+   "image_credit": {
+    "kind": "commons",
+    "author": "me",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Hague_Government_and_business_buildings_1.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "The Hague Government and business buildings 1.JPG"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "Chatbots should help customers and citizens, not send them round in circles",
+   "summary": "Dutch regulators ACM and the Data Protection Authority have published a first version of guidance on responsible and effective chatbot use, saying chatbot quality often falls short.",
+   "impact": "Joint action by privacy and consumer regulators signals that customer-facing AI will be judged on both data protection and fair treatment.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "The Hague government buildings"
+  },
+  {
+   "id": "c4f1f57f71ef",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-11-30T08:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building (DSCF7542-DSCF7548).jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "President von der Leyen receives blueprint to power Europe's economy with industrial AI",
+   "summary": "Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, on how Europe can use industrial AI to drive growth.",
+   "impact": "The EU is pairing its AI rulebook with an industrial strategy, a mix that will shape how AI obligations land in manufacturing and energy.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "proposal",
+   "image_query": "industrial robot factory assembly line"
+  }
+ ],
+ "briefings": {
+  "aaa6be19ebe8": {
+   "headline": "Nvidia seeks a board-reporting compliance chief after Huang's exit and return",
+   "dek": "The chipmaker's new compliance officer will answer to a board committee, not the chief executive, after a month of leadership upheaval.",
+   "body_md": "Nvidia's board has begun searching for the company's first dedicated chief compliance officer, a role that will report to the board's Nominating and Corporate Governance Committee rather than to the chief executive. The search follows a turbulent month in which chief executive Jensen Huang resigned and was then reinstated.\n\nAccording to Inc. and an analysis published by VLSI Korea, Huang stepped down on November 12, 2026. Chief financial officer Colette Kress served as interim chief executive for 11 days. On November 23 the board voted unanimously to reinstate Huang as president, chief executive and director. Board chair Harvey Jones, who remains chair, had said the previous week that there was no plan to bring Huang back.\n\nThe new compliance chief will oversee compliance across the company. Inc. reports that the board also created a National Security and Export Control Committee made up only of independent directors. The position is still unfilled, and neither source gives pay or timing for the appointment.\n\n### Background\n\nHuang's departure came amid reports about his conduct that triggered several inquiries. Inc. describes pending investigations into Huang and into Nvidia's potential export-control violations, and says Huang has stated that he fully supports the investigation. VLSI Korea reports that an independent investigation is being led by former U.S. Attorney Joon Kim with the law firm Wachtell Lipton, and that congressional committees have asked to hear from Huang in early December. These requests had not been confirmed as hearings when the sources were published. Nvidia did not respond to Inc.'s requests for comment.\n\nMany large companies already have a chief compliance officer. Nvidia's decision to create the post now, with a reporting line to a board committee, follows a period in which the board first accepted and then reversed the departure of a founder-chief executive.\n\n### What this means for legal and compliance leaders\n\nThe case puts a rarely discussed design question in the open: who the compliance chief answers to when the risk sits with the chief executive. A reporting line to an independent board committee is the structure enforcement agencies have long pointed to as a sign of real independence and access. The story also shows how quickly export-control exposure, personal-conduct allegations and governance weaknesses can arrive at the board together, and how a compliance role can be created as part of the board's response rather than built in advance. Outside observers will judge the outcome less by the title than by the authority, resources and access the new officer is given.\n\n### Questions you may hear\n- If our chief compliance officer reports to the general counsel or CEO, how would that look in a scandal involving senior leadership?\n- What evidence would show a board that its compliance function can escalate concerns about the chief executive?\n- How do companies with export-control exposure divide oversight between a compliance chief and a dedicated board committee?\n",
+   "sources": [
+    {
+     "title": "Nvidia Is Hiring Its First Compliance Chief. But Can Anyone Tell Jensen Huang No?",
+     "publisher": "Inc.",
+     "url": "https://www.inc.com/lucia-auerbach/nvidia-hiring-first-compliance-chief-can-anyone-tell-jensen-huang-no/91441260"
+    },
+    {
+     "title": "Jensen Huang's Return Is a Governance Event: The New Chief Compliance Officer and the Board's Three Unfinished Jobs",
+     "publisher": "VLSI Korea",
+     "url": "https://www.vlsi.kr/en/nvidia-huang-return-governance-compliance-en/"
+    }
+   ],
+   "prompted_by": {
+    "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+    "publisher": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5"
+   }
+  }
+ }
+}
