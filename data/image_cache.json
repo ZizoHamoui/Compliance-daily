@@ -15125,5 +15125,155 @@
     "title": "IZettle PIN payment terminal.jpg"
    }
   }
+ ],
+ "v2|riyadh metro train": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Riyadh_Metro_-_innoTrans_2016.jpg/1280px-Riyadh_Metro_-_innoTrans_2016.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "ubahnverleih",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Riyadh_Metro_-_innoTrans_2016.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Riyadh Metro - innoTrans 2016.jpg"
+   }
+  }
+ ],
+ "v2|morgan stanley building times square": [
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Times_Sq_Nov_2021_177.jpg/1280px-Times_Sq_Nov_2021_177.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Times_Sq_Nov_2021_177.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Times Sq Nov 2021 177.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Times_Sq_Nov_2021_206.jpg/1280px-Times_Sq_Nov_2021_206.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Times_Sq_Nov_2021_206.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Times Sq Nov 2021 206.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Times_Sq_Nov_2021_171.jpg/1280px-Times_Sq_Nov_2021_171.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Times_Sq_Nov_2021_171.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Times Sq Nov 2021 171.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Times_Sq_Nov_2021_168.jpg/1280px-Times_Sq_Nov_2021_168.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Times_Sq_Nov_2021_168.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Times Sq Nov 2021 168.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Times_Sq_Nov_2021_169.jpg/1280px-Times_Sq_Nov_2021_169.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Times_Sq_Nov_2021_169.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Times Sq Nov 2021 169.jpg"
+   }
+  }
+ ],
+ "v2|warehouse loading docks california": [],
+ "v2|europa building brussels council": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Europa_Building_%28EU_Brussels%29_24.jpg/1280px-Europa_Building_%28EU_Brussels%29_24.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_24.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 24.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Europa_Building_%28EU_Brussels%29_38.jpg/1280px-Europa_Building_%28EU_Brussels%29_38.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_38.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 38.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Europa_Building_%28EU_Brussels%29_44.jpg/1280px-Europa_Building_%28EU_Brussels%29_44.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_44.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 44.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Europa_Building_%28EU_Brussels%29_42.jpg/1280px-Europa_Building_%28EU_Brussels%29_42.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_42.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 42.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Europa_Building_%28EU_Brussels%29_45.jpg/1280px-Europa_Building_%28EU_Brussels%29_45.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_45.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 45.jpg"
+   }
+  }
  ]
 }
