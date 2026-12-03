@@ -15275,5 +15275,105 @@
     "title": "Europa Building (EU Brussels) 45.jpg"
    }
   }
+ ],
+ "v2|endoscopy surgical equipment operating room": [],
+ "v2|richard b. russell federal building atlanta": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Richard_Russell_Federal_Building.jpg/1280px-Richard_Russell_Federal_Building.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "User:DukeArcTerex",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Richard_Russell_Federal_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Richard Russell Federal Building.jpg"
+   }
+  }
+ ],
+ "v2|apartment complex maintenance nashville": [],
+ "v2|automotive glass factory": [],
+ "v2|supreme court of canada ottawa": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ottawa_-_ON_-_Oberster_Gerichtshof_von_Kanada.jpg/1280px-Ottawa_-_ON_-_Oberster_Gerichtshof_von_Kanada.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Oberster_Gerichtshof_von_Kanada.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Ottawa - ON - Oberster Gerichtshof von Kanada.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Supreme_Court_of_Canada%2C_Wellington_Street%2C_Ottawa.jpg/1280px-Supreme_Court_of_Canada%2C_Wellington_Street%2C_Ottawa.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Rleir",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada,_Wellington_Street,_Ottawa.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Supreme Court of Canada, Wellington Street, Ottawa.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Supreme_Court_of_Canada_from_Ottawa_River.jpg/1280px-Supreme_Court_of_Canada_from_Ottawa_River.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Paulshannon at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada_from_Ottawa_River.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Supreme Court of Canada from Ottawa River.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Supreme_Court_of_Canada%2C_Ottawa_%2820752049675%29.jpg/1280px-Supreme_Court_of_Canada%2C_Ottawa_%2820752049675%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "shankar s. from Dubai, united arab emirates",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada,_Ottawa_(20752049675).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Supreme Court of Canada, Ottawa (20752049675).jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Supreme_court_of_Canada_in_summer.jpg/1280px-Supreme_court_of_Canada_in_summer.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Dig deeper",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Supreme_court_of_Canada_in_summer.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Supreme court of Canada in summer.jpg"
+   }
+  }
+ ],
+ "v2|washington dc federal office building": [
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Federal_Office_Building_No._8_in_1963.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "U.S. Food and Drug Administration",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Office_Building_No._8_in_1963.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Federal Office Building No. 8 in 1963.jpg"
+   }
+  }
  ]
 }
