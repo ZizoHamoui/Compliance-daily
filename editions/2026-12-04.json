@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-04",
+ "lead_id": "9c482b998def",
+ "editor_note": "A quiet Friday led by the UK's new Economic Crime Plan, with supply-chain claims at the centre of Shein's $100 million FTC settlement and AI governance questions spreading from bank supervisors to boardrooms and medical devices.",
+ "bottom_line": [
+  {
+   "id": "9c482b998def",
+   "text": "The UK launched a new Economic Crime Plan, bringing fraud, corruption and money laundering into one government response."
+  },
+  {
+   "id": "184d20259069",
+   "text": "Shein will pay $100 million to the FTC; unsupported supplier-audit and cotton-origin claims formed part of the deception case."
+  },
+  {
+   "id": "c52f6dce8691",
+   "text": "The EBA says nearly all EU banks now use AI, making AI oversight a mainstream supervisory issue."
+  }
+ ],
+ "stat": {
+  "id": "184d20259069",
+  "text": "$100 million: what Shein will pay the FTC, which says it had five US phone agents while shipping nearly a million packages daily."
+ },
+ "storylines": {
+  "uk-economic-crime-plan-2026": "The UK's Economic Crime Plan 2026–2029"
+ },
+ "podcast_brief": "## The day in one line\n\nIt is a quiet Friday. The biggest news is in London, where the UK government launched a new Economic Crime Plan that brings fraud, corruption and money laundering under one response. In the US, Shein's $100 million settlement with the Federal Trade Commission shows that claims about supplier audits can turn into a deception case. And from EU bank supervisors to company boardrooms, AI governance keeps moving from pilot projects to everyday oversight.\n\n## Story 1 — The UK launches a new Economic Crime Plan\n\n**The facts.**\n- On 3 December 2026, Home Office Minister of State Lord Hanson of Flint gave the keynote at the Economic Crime Congress in London and used it to launch the government's new Economic Crime Plan. The government describes the plan as its response to wider economic crime.\n- Hanson's central message was that the threats are increasingly connected, so the response has to be connected too. He framed the plan as one structure that pulls together strategies the government had previously handled separately: fraud, anti-corruption and anti-money laundering. Asset recovery and cross-border enforcement get particular emphasis.\n- Related government strategy documents call this the Economic Crime Plan for 2026 to 2029. Some of those documents still described it as forthcoming, so the full plan text and its formal publication status are not yet entirely clear from public reporting.\n- On money laundering, the accompanying strategy for 2026 to 2029 sets out planned investment of about half a billion pounds. One official document puts it at £500 million and another at \"at least\" £550 million, so the exact figure is still unclear. The strategy proposes three structural changes: a national financial intelligence service, a single anti-money laundering supervisor to replace today's patchwork of supervisors, and an International Asset Recovery Office.\n- The government published figures on recent results. In the 2025–26 financial year, the Home Office reports 3,158 disruptions of illicit finance, 4,085 money-laundering convictions, £345.3 million recovered and £26.1 million returned to victims.\n- The National Crime Agency considers it realistic that more than £100 billion a year is laundered through the UK or UK corporate structures.\n- On fraud, the Office for National Statistics estimates about 4.5 million fraud incidents in England and Wales in the year to June 2026. That compares with 9.7 million headline crime incidents overall, so fraud is a very large share of all crime. The government's fraud strategy puts fraud losses at no less than £14.4 billion in 2023–24.\n- A new Online Crime Centre began operating in April 2026 with £31 million of government funding. It brings together law enforcement, intelligence agencies and private-sector partners.\n- The wider package includes a whistleblowing consultation that closes on 8 January 2027.\n\n**Background.**\n- This is the UK's third economic crime plan. The first covered 2019 to 2022. The second, launched in March 2023, covered 2023 to 2026 and promised 475 new financial crime investigators and a crypto cell, funded partly by a levy on the regulated private sector.\n- The 2023 plan also came alongside the Economic Crime and Corporate Transparency Act. That Act created the \"failure to prevent fraud\" offence for large organisations and reformed the rules for when a company is criminally liable for the conduct of its senior managers. The new plan picks up from there.\n- The idea of a single anti-money laundering supervisor has been debated in the UK for years. Professional-body supervisors for accountants and lawyers have often been criticised as inconsistent.\n\n**Who's affected.**\n- Banks, payment firms, crypto businesses, law firms, accountancy firms and estate agents that fall under the money laundering rules.\n- Any large organisation within scope of the failure to prevent fraud offence, along with compliance, investigations and financial crime teams.\n- Employees and potential whistleblowers, given the open consultation.\n\n**Why it matters.** The plan sets the UK's enforcement agenda for the next three years. Bringing fraud, corruption and money laundering together means the government expects companies to work across those risks too, rather than treating them as separate compliance silos. A single supervisor and a national financial intelligence service would change who checks firms' controls and how intelligence flows back to them. The whistleblowing consultation suggests the government also wants better reporting from inside companies.\n\n**How this comes up with a GC or CLO.** UK general counsel will connect this to the failure to prevent fraud offence and to the government's strong focus on fraud as a share of all crime. Compliance leaders at regulated firms will be watching the single supervisor proposal and the whistleblowing consultation, because both could change what regulators expect to see.\n\n**Questions a buyer might ask.**\n- Does the new plan change what \"reasonable procedures\" look like under failure to prevent fraud?\n- What could the whistleblowing consultation lead to, and when?\n- How would a single AML supervisor change the inspections we face?\n\n## Story 2 — Shein's $100 million FTC settlement over shipping, reviews and supplier claims\n\n**The facts.**\n- On 25 November 2026, the US Federal Trade Commission announced that Shein will pay $100 million to settle allegations that it deceived American consumers. The money is to compensate consumers. Shein did not admit liability.\n- The FTC said Shein advertised fast, reliable shipping while many orders arrived late or never arrived, and customers did not get the delay notices the rules require. Customer service was hard to reach. The complaint describes five US phone agents and no listed phone number at a company shipping nearly a million packages a day to the US.\n- The agency also said Shein highlighted positive reviews and filtered out negative ones.\n- Two counts go to the supply chain. Products under the \"evoluSHEIN\" label were said to come from suppliers with above-average social-compliance audit ratings, but Shein could not produce supporting audits. Cotton labelled as US-grown allegedly came from China, and some could not be traced at all.\n- The order bars misstatements about delivery, review suppression, inadequate customer service and deceptive claims about supplier audits or traceability. The Commission voted 2-0, and the case was filed in federal court in California.\n\n**Background.**\n- Shein has faced years of scrutiny over labour conditions and cotton sourcing, including concern about forced labour in China's Xinjiang region. This case does not make a forced labour finding. It is about whether the company's claims matched its evidence.\n\n**Who's affected.**\n- Retailers, consumer brands and marketplaces that make sustainability, sourcing or audit claims, and the legal, marketing and responsible-sourcing teams behind them.\n\n**Why it matters.** Supplier audits normally sit inside third-party risk programmes. Here they became consumer protection evidence because the company used them in its marketing. The case shows that a claim about a supply chain is only as strong as the audit file behind it.\n\n**How this comes up with a GC or CLO.** General counsel will see this as a warning about environmental and social claims, and compliance teams will link it to supplier due diligence records.\n\n**Questions a buyer might ask.**\n- Could we produce the audit behind every sourcing claim we publish?\n- Who approves sustainability claims before they go public?\n\n## Story 3 — Labcorp pays $145,500 to resolve an EEOC disability charge\n\n**The facts.**\n- Laboratory Corporation of America Holdings, known as Labcorp, has agreed to resolve a disability discrimination charge brought through the US Equal Employment Opportunity Commission. Labcorp is a global life sciences company based in Burlington, North Carolina. The announcement came from the agency's Raleigh office on 3 December.\n- Labcorp will pay $81,100 to an employee with disabilities and $64,400 into a class settlement fund, a total of $145,500.\n\n**Background.**\n- The matter was resolved at the charge stage, before any lawsuit. A class fund suggests the agency's concerns went beyond one person to a wider group of employees.\n\n**Who's affected.**\n- Large employers in healthcare and laboratory services, and their HR, employee relations and accommodations teams.\n\n**Why it matters.** It shows how one employee's complaint can grow into a review of how a company handles accommodation requests across its workforce. Even modest amounts matter, because the agency publicises the outcome and often requires changes to policies or training.\n\n**How this comes up with a GC or CLO.** Employment counsel will treat it as a reminder that accommodation complaints raised internally are an early warning, and that how a company responds can decide whether a dispute stays individual or becomes systemic.\n\n**Questions a buyer might ask.**\n- How do we track accommodation requests and their outcomes across sites?\n- When does one complaint trigger a broader review?\n\n## Story 4 — EBA: nearly all EU banks now use AI\n\n**The facts.** The European Banking Authority's Innovation Trends Factsheet, published on 3 December, finds that nearly all EU banks use AI and that tokenisation is gaining momentum. It says preparations for quantum-related security risks should begin now.\n\n**Background.** The EU AI Act and existing banking rules on outsourcing and operational resilience already apply to many of these uses.\n\n**Who's affected.** Banks, their model-risk, compliance and technology teams.\n\n**Why it matters.** When nearly every bank uses AI, supervisors stop treating it as an experiment and start expecting governance to be in place.\n\n**How it comes up.** Bank compliance chiefs will hear about it from supervisors.\n\n**A question.** How do we inventory every AI use across the bank?\n\n## Story 5 — MEPs back separate AI rules for medical devices\n\n**The facts.** A European Parliament committee voted on 3 December to back separate AI rules for medical devices. Doctors and consumer groups voiced safety concerns after the vote.\n\n**Background.** Medical devices that use AI currently face both device regulation and the AI Act. The EU has been looking at ways to simplify the overlap.\n\n**Who's affected.** Medical device makers, hospitals and health tech firms.\n\n**Why it matters.** Taking device AI out of the general AI Act regime would change who sets the rules for clinical AI. The objections from doctors suggest the change will be contested.\n\n**How it comes up.** Healthcare general counsel will follow this as it moves to talks with member states.\n\n**A question.** Which regime would our devices fall under if this passes?\n\n## Story 6 — Shadow AI puts board directors on the naughty list\n\n**The facts.** A Corporate Compliance Insights roundup looks at directors using unsanctioned AI tools. It also covers a decade of CEO succession data, investor frustration with longer disclosures, and AI topping internal audit's list of threats.\n\n**Background.** Companies have spent two years writing AI use policies for employees. Directors have often been left out.\n\n**Who's affected.** Boards, corporate secretaries and general counsel.\n\n**Why it matters.** Board papers are among a company's most sensitive information. Pasting them into public AI tools raises confidentiality, privilege and record-keeping problems.\n\n**How it comes up.** General counsel who advise boards will recognise the issue.\n\n**A question.** Does our AI policy cover directors?\n\n## Story 7 — US asks Mexico to review worker rights at a plastics plant\n\n**The facts.** The US-Mexico-Canada Agreement's Interagency Labor Committee, led by the Labor Department and the US Trade Representative, called on Mexico to investigate alleged violations of workers' rights at Polygroup Industrias México, a plastics manufacturer.\n\n**Background.** The trade agreement's rapid-response mechanism lets the US target individual factories over denial of union rights.\n\n**Who's affected.** Buyers sourcing from Mexican factories.\n\n**Why it matters.** Named facilities turn supplier labour conditions into a buyer's problem.\n\n**How it comes up.** Procurement and compliance teams will be asked whether named plants are in their supply chain.\n\n**A question.** Would we know if a supplier was named?\n\n## Story 8 — Canada's privacy commissioner gets a commitment from Meta\n\n**The facts.** The Privacy Commissioner of Canada announced on 3 December that Meta has committed to improve how it handles Canadians' concerns about hacked or disabled accounts.\n\n**Background.** Account takeovers leave users locked out with little recourse, and complaints have reached regulators.\n\n**Who's affected.** Social media platforms and any company running consumer accounts in Canada.\n\n**Why it matters.** The regulator is using negotiated commitments to set service expectations.\n\n**How it comes up.** Privacy counsel at consumer tech firms will note it.\n\n**A question.** How fast do we respond to account takeover complaints?\n\n## Story 9 — Competition Bureau seeks to block Cintas' purchase of UniFirst\n\n**The facts.** Canada's Competition Bureau announced on 2 December that it is seeking to block Cintas' proposed acquisition of UniFirst. Both companies supply work uniforms and related services.\n\n**Background.** The Bureau has more powers after recent amendments to the Competition Act.\n\n**Who's affected.** Companies planning cross-border deals with a Canadian footprint.\n\n**Why it matters.** Canadian merger review can be decisive even when a deal is mainly American.\n\n**How it comes up.** M&A counsel will cite it when planning deal timelines.\n\n**A question.** How does Canadian review change our deal risk?\n\n## Story 10 — Littler surveys European employers on AI and pay transparency\n\n**The facts.** Law firm Littler surveyed nearly 500 European employers on AI adoption, EU AI Act readiness, delays on pay transparency, workforce cuts and mental health.\n\n**Background.** The EU Pay Transparency Directive must be applied by member states in 2026, and several are behind.\n\n**Who's affected.** Employers with European workforces.\n\n**Why it matters.** Benchmarks show how far peers are from upcoming EU duties.\n\n**How it comes up.** HR and legal leaders will use it to compare readiness.\n\n**A question.** How do we compare on pay transparency?\n\n## Story 11 — Dutch regulator warns about AI camera glasses\n\n**The facts.** In a blog, the AI director at the Dutch data protection authority wrote that AI is greatly speeding up mass surveillance, citing AI camera glasses as a pressing example. He argued unsafe products should not be on the market.\n\n**Background.** Smart glasses that can record and identify people raise questions under both the GDPR and the AI Act.\n\n**Who's affected.** Device makers and employers whose staff may wear them.\n\n**Why it matters.** A regulator calling this a product safety issue signals closer scrutiny.\n\n**How it comes up.** Privacy teams will be asked about wearables at work.\n\n**A question.** Do our policies cover smart glasses?\n\n## Story 12 — Estonian national pleads guilty to laundering health care fraud proceeds\n\n**The facts.** An Estonian national pleaded guilty on 3 December in Brooklyn to laundering nearly $3 million in health care fraud proceeds through US and foreign financial institutions.\n\n**Background.** Health care fraud proceeds often move quickly across borders through accounts set up for that purpose.\n\n**Who's affected.** Banks and health insurers.\n\n**Why it matters.** It shows prosecutors following the money through the banking system.\n\n**How it comes up.** Financial crime teams will see it as a typology example.\n\n**A question.** Would our monitoring flag this pattern?",
+ "cards": [
+  {
+   "id": "9c482b998def",
+   "url": "https://www.gov.uk/government/speeches/economic-crime-plan-launched",
+   "source": "GOV.UK",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-03T17:39+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Westminster_palace.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "DaniKauf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Westminster_palace.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Westminster palace.jpg"
+   },
+   "tier": "official",
+   "topic": "whistleblowing",
+   "kind": "link",
+   "title": "UK launches new Economic Crime Plan at Economic Crime Congress",
+   "summary": "Home Office minister Lord Hanson used a keynote at the Economic Crime Congress to launch the UK's new Economic Crime Plan, setting out the government's response to wider economic crime.",
+   "impact": "A single UK framework spanning fraud, corruption and money laundering signals tighter public-private expectations of corporate controls in the next three-year cycle.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "rule",
+   "image_query": "Palace of Westminster London",
+   "storyline": "uk-economic-crime-plan-2026"
+  },
+  {
+   "id": "184d20259069",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "source": "AI Briefing · Chain Store Age",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-11-25",
+   "topic": "third_party_risk",
+   "title": "Shein agrees $100 million FTC settlement over shipping, reviews and supplier-audit claims",
+   "summary": "Shein will pay $100 million to settle FTC allegations that it misled US shoppers about delivery times, suppressed negative reviews and made unsupported claims about supplier audits and cotton origin. It did not admit liability.",
+   "impact": "Unsupported claims about supplier audits and sourcing are now treated as consumer deception, turning supply-chain due diligence records into enforcement evidence.",
+   "industries": [
+    "manufacturing_energy",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "shipping parcels warehouse",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   }
+  },
+  {
+   "id": "c19571c8a6ee",
+   "url": "https://www.eeoc.gov/newsroom/labcorp-agrees-pay-145500-resolve-eeoc-disability-discrimination-charge",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-03T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Microhaematocrit_Centrifuge%3B_from_a_medical_laboratory_in_Abuja%2C_Nigeria.jpg/1280px-Microhaematocrit_Centrifuge%3B_from_a_medical_laboratory_in_Abuja%2C_Nigeria.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Frankincense Diala",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microhaematocrit_Centrifuge;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Microhaematocrit Centrifuge; from a medical laboratory in Abuja, Nigeria.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Labcorp agrees to pay $145,500 to resolve EEOC disability discrimination charge",
+   "summary": "Labcorp agreed to provide $81,100 to an employee with disabilities and $64,400 for a class settlement fund to resolve an EEOC disability discrimination charge.",
+   "impact": "A class fund attached to a single charge shows how one employee complaint can widen into a company-wide accommodation inquiry.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "medical laboratory test tubes"
+  },
+  {
+   "id": "c52f6dce8691",
+   "url": "https://www.eba.europa.eu/node/20323",
+   "source": "European Banking Authority",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-03T16:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "EBA: nearly all EU banks now use AI, with tokenisation gaining momentum",
+   "summary": "The European Banking Authority's Innovation Trends Factsheet finds nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now.",
+   "impact": "Near-universal AI use in EU banking moves model oversight from pilot governance to a core supervisory and board-level compliance question.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "La Defense business district Paris"
+  },
+  {
+   "id": "2e66cb3f36e1",
+   "url": "https://www.rapporteur.com/news/meps-back-separate-ai-rules-for-medical-devices/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-03T12:03+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/European_Parliament_-_Hemicycle.jpg/1280px-European_Parliament_-_Hemicycle.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ash Crow",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_-_Hemicycle.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament - Hemicycle.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "MEPs back separate AI rules for medical devices",
+   "summary": "A European Parliament committee voted to back separate AI rules for medical devices, prompting doctors and consumer groups to voice safety concerns.",
+   "impact": "Carving medical devices out of the general AI Act regime would reshape who governs clinical AI and how device makers evidence safety.",
+   "industries": [
+    "healthcare",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "proposal",
+   "image_query": "European Parliament Brussels hemicycle"
+  },
+  {
+   "id": "83eec1699039",
+   "url": "https://www.corporatecomplianceinsights.com/shadow-ai-puts-board-directors-on-the-naughty-list/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-03T16:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "Shadow AI puts board directors on the naughty list",
+   "summary": "A roundup on board use of unsanctioned AI tools, alongside a decade of CEO succession data, investor frustration with longer disclosures and AI topping internal audit's list of threats.",
+   "impact": "Directors' own use of unsanctioned AI tools brings confidentiality and records duties into the boardroom, not just the workforce.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "corporate boardroom table"
+  },
+  {
+   "id": "f238a239c15a",
+   "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261203",
+   "source": "U.S. Department of Labor",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-03T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   },
+   "tier": "official",
+   "topic": "third_party_risk",
+   "kind": "link",
+   "title": "US Labor Department and USTR seek review of alleged worker-rights violations at Mexican plastics plant",
+   "summary": "The USMCA Interagency Labor Committee asked Mexico to investigate alleged violations of workers' rights at Polygroup Industrias México, a plastics manufacturing facility.",
+   "impact": "The USMCA rapid-response mechanism keeps naming individual factories, putting supplier labour conditions directly in front of North American buyers.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "plastics factory production line"
+  },
+  {
+   "id": "a9c6d82f6452",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261203/",
+   "source": "Privacy Commissioner of Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-03T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "Privacy Commissioner of Canada secures Meta commitment on hacked and disabled accounts",
+   "summary": "The Privacy Commissioner of Canada received a commitment from Meta to improve how it addresses Canadians' concerns about hacked or disabled accounts.",
+   "impact": "Canada's privacy regulator is using negotiated commitments to set service expectations for platforms handling account takeovers.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Centre Block Parliament Hill Ottawa"
+  },
+  {
+   "id": "706a31bd93cb",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/backgrounder-competition-bureau-seeks-to-block-cintas-proposed-acquisition-of-unifirst.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-02T21:05+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/US_Navy_071113-N-7883G-009_Aviation_Electronics_Technician_3rd_Class_Michael_Smith_presses_uniforms_in_the_laundry_facility_aboard_aircraft_carrier_USS_Kitty_Hawk_%28CV_63%29.jpg/1280px-thumbnail.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "U.S. Navy photo by Mass Communication Specialist Seaman Kyle D. Gahlau",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_071113-N-7883G-009_Aviation_Electronics_Technician_3rd_Class_Michael_Smith_presses_uniforms_in_the_laundry_facility_aboard_aircraft_carrier_USS_Kitty_Hawk_(CV_63).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "US Navy 071113-N-7883G-009 Aviation Electronics Technician 3rd Class Michael Smith presses uniforms in the laundry facility aboard aircraft carrier USS Kitty Hawk (CV 63).jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "Competition Bureau seeks to block Cintas' proposed acquisition of UniFirst",
+   "summary": "Canada's Competition Bureau is seeking to block Cintas' proposed acquisition of UniFirst.",
+   "impact": "A rare move to block a cross-border deal shows Canadian merger review can derail transactions already planned around US clearance.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "work uniforms laundry facility"
+  },
+  {
+   "id": "57bbf496bdd6",
+   "url": "https://www.corporatecomplianceinsights.com/littler-european-employer-survey-2026/",
+   "source": "Corporate Compliance Insights",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-03T18:35+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Littler survey: European employers on AI Act readiness and pay transparency delays",
+   "summary": "Littler surveyed nearly 500 European employers on AI adoption, EU AI Act readiness, pay transparency delays, workforce cuts and mental health.",
+   "impact": "Benchmark data on AI Act readiness and pay transparency gives legal teams a gauge of how far peers lag looming EU obligations.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "Berlaymont building Brussels"
+  },
+  {
+   "id": "255455b30792",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-03T11:06+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "tier": "official",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "Dutch data protection authority: AI camera glasses accelerate mass surveillance",
+   "summary": "In a blog, the Dutch data protection authority's AI director warns that AI is sharply accelerating mass surveillance, citing AI camera glasses, and says unsafe products should not be on the market.",
+   "impact": "A privacy regulator framing smart glasses as a market-safety issue points to scrutiny of wearable AI under both GDPR and the AI Act.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "smart glasses camera",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "77d3d86c689d",
+   "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-03T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/United_States_Courthouse_-_Eastern_District_of_New_York_%2848228039566%29.jpg/1280px-United_States_Courthouse_-_Eastern_District_of_New_York_%2848228039566%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Courthouse_-_Eastern_District_of_New_York_(48228039566).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "United States Courthouse - Eastern District of New York (48228039566).jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Estonian national pleads guilty to laundering health care fraud proceeds",
+   "summary": "An Estonian national pleaded guilty in Brooklyn to laundering nearly $3 million in health care fraud proceeds through domestic and international financial institutions.",
+   "impact": "Cross-border laundering of health care fraud proceeds keeps bank transaction monitoring and payer fraud controls in prosecutors' sights.",
+   "industries": [
+    "healthcare",
+    "financial_services"
+   ],
+   "personas": [
+    "analyst",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Brooklyn federal courthouse"
+  }
+ ],
+ "briefings": {
+  "184d20259069": {
+   "headline": "Shein agrees $100 million FTC settlement over shipping, reviews and supplier-audit claims",
+   "dek": "The FTC says the fast-fashion retailer misled shoppers on delivery, hid negative reviews and could not back up claims about supplier audits and cotton origin.",
+   "body_md": "Shein has agreed to pay $100 million to settle a Federal Trade Commission case alleging that the fast-fashion retailer misled American shoppers about how quickly orders would arrive, which reviews they could see, and how responsibly its products were made. The settlement, announced on 25 November 2026, resolves what the company called a long-running investigation into historical practices. Shein did not admit liability.\n\n**The allegations.** According to the FTC's complaint, filed with a stipulated final order in the US District Court for the Central District of California, Shein advertised fast and reliable shipping while many orders arrived late or not at all, and customers did not receive the delay notices federal rules require. The agency said customer service was hard to reach: reports of the complaint describe only five US phone agents and no listed phone number at a company shipping close to a million packages to the US each day.\n\nThe FTC also alleged that Shein promoted positive reviews while suppressing or deleting negative ones, citing internal guidance to filter out very bad comments. Two further counts go to the supply chain. Products sold under the \"evoluSHEIN\" label allegedly carried claims that they came from suppliers with above-average social-compliance audit ratings, but the company could not produce audits backing that up. And cotton labelled as US-grown allegedly came from China, with some cotton impossible to trace at all.\n\n**The order.** The $100 million will be used to compensate consumers. Shein is barred from misrepresenting delivery times, suppressing negative reviews, failing to provide adequate customer service, and making deceptive claims about supplier audits or product traceability. The Commission voted 2-0 to bring the case, which relies on Section 5 of the FTC Act, the Mail, Internet, or Telephone Order Merchandise Rule and the rule on consumer reviews. The order takes effect once a judge signs it. Shein said it disagrees with aspects of the FTC's characterisation and has invested in its consumer practices and compliance.\n\n### What this means for legal and compliance leaders\nThe case links two areas usually handled by different teams. Supplier audit results and cotton traceability, normally the territory of responsible-sourcing and third-party risk programmes, became the basis of deception counts because the company used them in marketing. The settlement shows that a sustainability or sourcing claim is only as strong as the audit file behind it, and that review moderation practices are now squarely within consumer protection enforcement.\n\n### Questions you may hear\n- If our marketing cites supplier audit scores or origin claims, could we produce the underlying evidence on request?\n- Who signs off on sustainability and sourcing claims before they reach customers?\n- How are product reviews moderated, and is that policy documented?",
+   "sources": [
+    {
+     "title": "Shein agrees to settle FTC deceptive practices complaint for $100M",
+     "publisher": "Chain Store Age",
+     "url": "https://chainstoreage.com/shein-agrees-settle-ftc-deceptive-practices-complaint-100m"
+    },
+    {
+     "title": "Shein to pay $100 million settlement over misleading customers",
+     "publisher": "FOX 5 New York",
+     "url": "https://www.fox5ny.com/news/shein-settlement-misleading-customers"
+    }
+   ],
+   "prompted_by": {
+    "title": "Online retailer Shein to pay $100M to settle allegations it misled customers",
+    "publisher": "Compliance Week",
+    "url": "https://www.complianceweek.com/retail/online-retailer-shein-to-pay-100m-to-settle-allegations-it-misled-customers/"
+   }
+  }
+ }
+}
