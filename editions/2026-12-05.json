@@ -1,0 +1,596 @@
+{
+ "date": "2026-12-05",
+ "lead_id": "50feec122f53",
+ "editor_note": "Washington set out how prosecutors and securities regulators will judge corporate AI controls, while the SEC returned to foreign bribery and fined Nasdaq for skipping its own review rule. Smaller cases on antiboycott reporting, procurement bribery and accommodation round out a quiet Saturday.",
+ "bottom_line": [
+  {
+   "id": "50feec122f53",
+   "text": "DOJ and SEC both issued guidance on Thursday on how companies are expected to manage AI risk in their operations."
+  },
+  {
+   "id": "95ed5831f9a0",
+   "text": "R.R. Donnelley paid about $17.5 million to settle the SEC's first corporate FCPA case in nearly two years, over Brazil exam contracts."
+  },
+  {
+   "id": "af8357d81de8",
+   "text": "Nasdaq will pay an $8 million SEC penalty for not following its own listing rule when reviewing microcap IPO applications."
+  }
+ ],
+ "stat": {
+  "id": "a63e5c39a733",
+  "text": "81 purchase orders from a UAE customer carried unreported boycott requests, costing BAE Systems Controls a $303,750 BIS fine."
+ },
+ "storylines": {
+  "doj-ai-enforcement": "DOJ's Super Intelligence Task Force and corporate AI compliance"
+ },
+ "podcast_brief": "## The day in one line\n\nWashington spent Thursday explaining how it will judge the way companies govern artificial intelligence, with the Justice Department and the SEC both publishing guidance on the same day. The SEC also reminded the market that foreign bribery cases have not disappeared, settling with printer R.R. Donnelley, and showed that even an exchange pays when its own review rules are skipped.\n\n## Story 1 — DOJ and SEC each issue new guidance on managing AI risk in corporate operations\n\n**The facts.**\n- On Thursday, December 3, the Justice Department published guidance telling prosecutors how to evaluate the compliance programmes of companies that develop, deploy or use advanced AI, which the department calls \"super intelligence\" or SI. It came from the department's Super Intelligence Task Force, co-chaired by Associate Deputy Attorney General Stephen Weiss, and was announced alongside statements from Attorney General Todd Blanche and Associate Attorney General Stanley Woodward.\n- Its stated aims are safe AI adoption and predictability about how prosecutors will assess companies.\n- Weiss summarised the expectations in three practices: companies should \"scope agent authority, monitor impact in real time, and welcome independent testing.\"\n- Blanche stressed that AI can open new routes for criminal conduct and that the department will keep investigating and prosecuting AI-related misconduct.\n- The same day the SEC released its own guidance on managing AI risk, according to the compliance publication Radical Compliance. Its detailed contents were not available in the sources reviewed for this brief.\n\n**Background.**\n- The department's Evaluation of Corporate Compliance Programs has, since 2024, asked how companies assess emerging-technology risks such as AI and guard against misuse.\n- The Super Intelligence Task Force was launched in November, which law firms read as a signal of a growing focus on AI-related enforcement.\n- At the SEC, the AI focus has so far been \"AI washing\", meaning exaggerated claims about AI capabilities, policed under existing disclosure and anti-fraud rules rather than a standalone AI rule.\n- How the new memorandum relates to that existing guidance is not clear from the public release.\n\n**Who's affected.**\n- Any company using AI, not only technology firms; agentic tools that can act, approve or send are the clearest target.\n- Legal, compliance, audit, risk and IT functions, their boards, and public companies facing the disclosure lens too.\n\n**Why it matters.** Until now AI governance has mostly been voluntary frameworks and internal policy. With explicit criteria for prosecutors, how a company controls its AI becomes part of charging decisions, settlement terms and monitorships. Two agencies moving on one day sends a message that AI risk belongs inside the compliance programme, and the three named practices are concrete enough to be measured.\n\n**How this comes up with a GC or CLO.** General counsel are likely to describe this as the moment AI governance became something a prosecutor will ask about. Boards will ask compliance officers whether the company can show its AI tools have bounded permissions and are monitored.\n\n**Questions a buyer might ask.**\n- What would we have to show a prosecutor to demonstrate that our AI agents have limited authority and are being monitored?\n- Does the SEC guidance change what we say about AI in our filings, or only how we manage it internally?\n\n## Story 2 — R.R. Donnelley pays about $17.5 million in first SEC foreign bribery case in nearly two years\n\n**The facts.**\n- R.R. Donnelley & Sons, the Chicago-based printing and communications company, agreed to pay just over $17.5 million to settle SEC allegations under the Foreign Corrupt Practices Act. The settlement was reported on December 3 and 4.\n- The SEC's cease-and-desist order alleges that the company's former Brazilian subsidiary, a third-party sales agent and officials at an agency of Brazil's Ministry of Education coordinated from 2010 to 2019 so the unit could win contracts to print the country's standardised exams, with competing bidders excluded.\n- The amount includes disgorgement, interest and a $3 million civil penalty; the unit reportedly earned about $13 million from the contracts.\n- The SEC alleged anti-bribery, books-and-records and internal controls violations. The company neither admitted nor denied them, and no Justice Department case has been reported.\n\n**Background.**\n- R.R. Donnelley was listed on the New York Stock Exchange until it was taken private in 2022, which is why the SEC had jurisdiction over conduct during that period.\n- In February 2025 an executive order paused Justice Department FCPA enforcement, and SEC anti-bribery activity also slowed. Coverage cites Cornerstone Research data showing the SEC brought no new FCPA anti-bribery cases against public companies or their subsidiaries in the fiscal year that ended September 30. Global Investigations Review described the settlement as breaking a nearly two-year drought.\n\n**Who's affected.**\n- Companies with foreign subsidiaries that sell to governments, especially through sales agents or distributors.\n- Compliance teams that run third-party due diligence and finance teams responsible for internal controls.\n\n**Why it matters.** The case is a reminder that the SEC's civil FCPA powers remain in use while criminal enforcement has narrowed. Its fact pattern is the textbook one: a foreign unit, an agent in the middle and public contracts. It also shows how long the tail is: conduct that started in 2010 and ended in 2019 was resolved in late 2026, after the company had changed ownership.\n\n**How this comes up with a GC or CLO.** Legal leaders may cite it as evidence the bribery risk has not gone away, and compliance officers may point to the agent's role when discussing ongoing third-party monitoring.\n\n**Questions a buyer might ask.**\n- Is this a legacy case, or a sign the SEC is rebuilding its FCPA docket?\n- How does an agent's conduct in Brazil become an internal controls failure for the U.S. parent?\n\n## Story 3 — SEC charges Nasdaq for failing to follow its own listing rule on microcap IPOs\n\n**The facts.**\n- The Nasdaq Stock Market LLC will pay an $8 million civil penalty to settle an SEC charge, announced on December 4, that it did not comply with one of its own listing rules when reviewing applications from microcap companies seeking initial public offerings.\n\n**Background.**\n- Small microcap IPOs have drawn scrutiny over manipulation and post-listing volatility, and exchanges added listing standards to screen them. The specific rule and number of applications were not available in the sources reviewed.\n\n**Who's affected.**\n- Exchanges and other self-regulatory organisations, issuers seeking a listing, underwriters and investors in small-cap stocks.\n\n**Why it matters.** The charge is about a rule not being applied, not a rule badly designed. That gap between written procedure and practice is what regulators look for in any compliance programme, even at a market gatekeeper.\n\n**How this comes up with a GC or CLO.** A clean example of a paper programme versus one in practice: regulators want evidence controls ran, not just that they exist.\n\n**Questions a buyer might ask.**\n- How would we prove a review step was actually performed on every application or transaction?\n\n## Story 4 — SEC charges Freedom Holding Corp. and CEO Timur Turlov with fraud\n\n**The facts.** The SEC charged Freedom Holding Corp., a U.S.-listed company, and its chief executive with fraud, alleging they misled investors about its overseas brokerage business and financial condition.\n**Background.** The company's operations are largely outside the United States, while it is listed and regulated in the U.S.\n**Who's affected.** Public companies with large foreign operations, their audit committees and disclosure teams.\n**Why it matters.** Naming the CEO alongside the company signals personal exposure for leaders when disclosures about foreign businesses do not match reality.\n**How it comes up.** A ready example when boards ask how far individual liability reaches for disclosure failures.\n**Question a buyer might ask.** How do we verify what our foreign units report before it goes into our filings?\n\n## Story 5 — BIS fines BAE Systems Controls $303,750 over unreported boycott requests\n\n**The facts.** The Bureau of Industry and Security fined BAE Systems Controls $303,750 for failing to report boycott-related requests found in 81 purchase orders from a customer in the United Arab Emirates.\n**Background.** U.S. antiboycott rules require companies to report requests to support unsanctioned foreign boycotts, even when they do not comply with them.\n**Who's affected.** Exporters, defence and industrial suppliers, and procurement and sales operations teams.\n**Why it matters.** The violation hid in routine paperwork, showing how ordinary documents can create reporting obligations nobody owns.\n**How it comes up.** Trade compliance leaders may cite it as a case where a missing workflow, not bad intent, produced the penalty.\n**Question a buyer might ask.** Who in our company reads the fine print on customer purchase orders?\n\n## Story 6 — Contractor pleads guilty to bribery and bid rigging on Air Force IT contracts\n\n**The facts.** A Texas government contractor pleaded guilty to inflating the cost of IT contracts for Pacific Air Forces, bribing government employees with government money and rigging bids.\n**Background.** Procurement fraud and bid rigging are long-standing federal priorities, often pursued with antitrust and fraud prosecutors together.\n**Who's affected.** Government contractors, their subcontractors and public-sector procurement teams.\n**Why it matters.** The case combines three schemes in one relationship, a pattern that shows why conflicts of interest with government buyers are watched closely.\n**How it comes up.** A concrete example in discussions of gifts, hospitality and conflicts involving public officials.\n**Question a buyer might ask.** How would we detect an employee steering contracts to a favoured supplier?\n\n## Story 7 — Federal employee whistleblower protections in crisis without jury trials, advocates argue\n\n**The facts.** Whistleblower Network News published commentary arguing that federal employee whistleblowers lack effective protection because they cannot take retaliation claims to a jury, at a time of growing political pressure on oversight.\n**Background.** Federal employees generally take retaliation claims to administrative bodies, not juries.\n**Who's affected.** Public-sector employees, inspectors general and organisations that design speak-up channels.\n**Why it matters.** How retaliation claims are heard shapes how safe people feel raising concerns, a theme that runs through every speak-up programme.\n**How it comes up.** In discussions of why employees trust, or distrust, internal reporting.\n**Question a buyer might ask.** Do our employees believe they would be protected if they reported a concern?\n\n## Story 8 — CMS proposes expanded health care fraud enforcement under CRUSH initiative\n\n**The facts.** CMS issued a proposed rule under its Comprehensive Regulations to Uncover Suspicious Healthcare initiative, aimed at strengthening its ability to prevent, identify and address fraud, waste and abuse across federal health care programmes.\n**Background.** Health care fraud remains among the largest areas of federal enforcement and False Claims Act recoveries.\n**Who's affected.** Providers, suppliers, laboratories and health plans billing federal programmes.\n**Why it matters.** A broader administrative toolkit adds to the pressure from prosecutors and whistleblower suits.\n**How it comes up.** Health care compliance officers will track the comment period and final rule.\n**Question a buyer might ask.** What new powers would CMS gain if the rule is finalised?\n\n## Story 9 — Cemex to pay $100,000 to settle EEOC religious discrimination suit\n\n**The facts.** Cemex Construction Materials Florida will pay $100,000 and adopt policy and training reforms to settle an EEOC lawsuit over an employee's religious request to wear a skirt.\n**Background.** Employers must reasonably accommodate religious practices unless doing so causes undue hardship.\n**Who's affected.** HR, employment counsel and site managers, especially in industrial settings with dress codes.\n**Why it matters.** A single accommodation request turned into federal litigation and mandated reforms.\n**How it comes up.** An easy-to-tell example of how an informal \"no\" can become a legal case.\n**Question a buyer might ask.** How are accommodation requests logged and escalated at our sites?\n\n## Story 10 — California AB 1803 and AB 2563 add training duties and expand sex discrimination protections\n\n**The facts.** Governor Newsom signed AB 1803 and AB 2563 on September 28, 2026, changing California's workplace discrimination and harassment laws, including new employer training requirements.\n**Background.** California already mandates harassment-prevention training for many employers.\n**Who's affected.** Any employer with California staff.\n**Why it matters.** California rules often become the model for other states.\n**How it comes up.** Year-end planning for 2027 training calendars.\n**Question a buyer might ask.** When do the new training requirements take effect?\n\n## Story 11 — FCA launches AI Spotlight Observatory\n\n**The facts.** The UK Financial Conduct Authority launched what it calls a world-first platform collecting real-world examples of AI adoption in financial services.\n**Background.** The FCA has favoured using existing rules and testing environments rather than new AI-specific regulation.\n**Who's affected.** UK financial firms and their risk and compliance teams.\n**Why it matters.** The regulator is building the evidence it will use to shape supervision of AI.\n**How it comes up.** UK compliance officers may use it to benchmark their own AI use.\n**Question a buyer might ask.** Will the FCA expect firms to contribute examples?\n\n## Story 12 — FCA starts review of the Disclosure Guidance and Transparency Rules\n\n**The facts.** After overhauling the UK Listing Rules and the prospectus regime, the FCA has begun reviewing the Disclosure Guidance and Transparency Rules that govern listed companies' continuing obligations.\n**Background.** The review is part of a wider effort to make UK listings more attractive.\n**Who's affected.** UK-listed companies, company secretaries and general counsel.\n**Why it matters.** It could change how companies handle market announcements and inside information.\n**How it comes up.** Through company secretarial and disclosure committee discussions.\n**Question a buyer might ask.** Which disclosure obligations are likely to change first?\n\n## Story 13 — European Commission plans to monitor citizens' AI literacy\n\n**The facts.** The Commission's overhaul of its Digital Decade targets would track the spread of AI in European societies, including citizens' AI literacy.\n**Background.** The EU AI Act already requires organisations deploying AI to ensure sufficient AI literacy among staff.\n**Who's affected.** Employers in the EU and their training functions.\n**Why it matters.** It keeps AI literacy high on the Brussels agenda.\n**How it comes up.** When companies discuss how they evidence AI Act training duties.\n**Question a buyer might ask.** How do we show regulators our staff are AI literate?\n\n## Story 14 — PwC Board Practices Report 2026\n\n**The facts.** PwC reviewed five years of board practices across the S&P 1500, finding slower board refreshment and examining AI skills, director education and board assessments.\n**Background.** Investors increasingly ask how boards keep pace with new risks such as AI.\n**Who's affected.** Directors, general counsel and corporate secretaries.\n**Why it matters.** Board composition data feeds questions about oversight capability.\n**How it comes up.** In governance reviews and director education planning.\n**Question a buyer might ask.** Does our board have the skills to oversee AI risk?\n\n## Story 15 — Amazon agrees $20 million-plus California waste and data settlement\n\n**The facts.** California's attorney general and seven district attorneys secured a settlement of more than $20 million with Amazon over alleged mishandling of hazardous waste, medical waste and customers' personal information.\n**Background.** California has pursued several large retailers over waste disposal.\n**Who's affected.** Retailers and logistics operators.\n**Why it matters.** One disposal process created both environmental and privacy exposure.\n**How it comes up.** As an example of overlapping compliance regimes.\n**Question a buyer might ask.** Who owns disposal of returned goods that carry customer data?\n\n## Story 16 — Competition Bureau joins G7 discussion of AI markets\n\n**The facts.** Canada's Competition Bureau joined G7 competition authorities at the 2026 summit to discuss competition in AI-related markets.\n**Background.** Competition agencies worldwide have studied AI partnerships and acquisitions.\n**Who's affected.** Technology companies and deal teams.\n**Why it matters.** Coordination raises the chance of consistent antitrust scrutiny of AI deals.\n**How it comes up.** In transaction planning involving AI assets.\n**Question a buyer might ask.** Will AI deals face longer reviews in Canada?\n\n",
+ "cards": [
+  {
+   "id": "50feec122f53",
+   "url": "https://www.radicalcompliance.com/2026/12/04/feds-give-double-shot-of-ai-guidance/",
+   "source": "Radical Compliance",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T17:28+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "tier": "press",
+   "topic": "ai_governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   },
+   "kind": "link",
+   "title": "DOJ and SEC each issue new guidance on managing AI risk in corporate operations",
+   "summary": "The Justice Department and the Securities and Exchange Commission both released new guidance on Thursday on how companies are expected to manage artificial intelligence risks in their operations.",
+   "impact": "Prosecutors and securities regulators now have a stated yardstick for AI controls, turning AI governance into a factor in charging and settlement decisions.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Robert F. Kennedy Department of Justice Building",
+   "storyline": "doj-ai-enforcement"
+  },
+  {
+   "id": "95ed5831f9a0",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bradford_Industrial_Museum_035.jpg/1280px-Bradford_Industrial_Museum_035.jpg",
+   "source": "AI Briefing · Wisevoter",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04",
+   "topic": "enforcement",
+   "title": "R.R. Donnelley pays about $17.5 million in first SEC foreign bribery case in nearly two years",
+   "summary": "The printing company settled SEC allegations that its former Brazilian unit, working with a sales agent, bribed education officials to win exam-printing contracts between 2010 and 2019.",
+   "impact": "The SEC's first corporate FCPA resolution in close to two years shows foreign-bribery liability through agents is still being enforced despite the broader pullback.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "printing press industrial",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Linda Spashett Storye_book",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bradford_Industrial_Museum_035.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Bradford Industrial Museum 035.jpg"
+   }
+  },
+  {
+   "id": "af8357d81de8",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T13:55+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NASA_Mars_Perseverance_on_Nasdaq_MarketSite_%28NHQ202102180118%29.jpg/1280px-NASA_Mars_Perseverance_on_Nasdaq_MarketSite_%28NHQ202102180118%29.jpg",
+   "tier": "official",
+   "topic": "enforcement",
+   "image_credit": {
+    "kind": "commons",
+    "author": "NASA Headquarters / NASA/Emma Howells",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NASA_Mars_Perseverance_on_Nasdaq_MarketSite_(NHQ202102180118).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "NASA Mars Perseverance on Nasdaq MarketSite (NHQ202102180118).jpg"
+   },
+   "kind": "link",
+   "title": "SEC charges Nasdaq for failing to follow its own listing rule when reviewing microcap IPO applications",
+   "summary": "Nasdaq Stock Market LLC will pay an $8 million civil penalty to settle the SEC's charge that it did not comply with a Nasdaq listing rule when reviewing applications for microcap initial public offerings.",
+   "impact": "Even market gatekeepers face penalties when internal review procedures exist on paper but are not followed in practice.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Nasdaq MarketSite Times Square"
+  },
+  {
+   "id": "9db9eafff63d",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T11:47+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Almaty_city_skyline.jpg/1280px-Almaty_city_skyline.jpg",
+   "tier": "official",
+   "topic": "enforcement",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dauren Nabijan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Almaty_city_skyline.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Almaty city skyline.jpg"
+   },
+   "kind": "link",
+   "title": "SEC charges Freedom Holding Corp. and CEO Timur Turlov with fraud",
+   "summary": "The SEC brought fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO, alleging they misled investors about the company's overseas brokerage business and its financial condition.",
+   "impact": "Charging the chief executive alongside the company underlines personal exposure for leaders when disclosures about foreign operations prove misleading.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Almaty city skyline"
+  },
+  {
+   "id": "a63e5c39a733",
+   "url": "https://www.jdsupra.com/legalnews/eighty-one-purchase-orders-and-one-3773781/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:33+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   },
+   "kind": "link",
+   "title": "BIS fines BAE Systems Controls $303,750 over unreported boycott requests in 81 purchase orders",
+   "summary": "The Bureau of Industry and Security fined BAE Systems Controls $303,750 for failing to report boycott-related requests that appeared in purchase orders from a customer in the United Arab Emirates.",
+   "impact": "Antiboycott rules turn routine purchase-order language into a reportable event, a control gap that often sits between procurement, sales and compliance.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "BAE Systems factory building"
+  },
+  {
+   "id": "87a68dec7d4b",
+   "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Australian_EA-18G_at_Joint_Base_Pearl_Harbor-Hickam_in_2017.jpg/1280px-Australian_EA-18G_at_Joint_Base_Pearl_Harbor-Hickam_in_2017.jpg",
+   "tier": "official",
+   "topic": "anti_bribery",
+   "image_credit": {
+    "kind": "commons",
+    "author": "U.S. Air Force photo by Tech. Sgt. Heather Redman",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Australian_EA-18G_at_Joint_Base_Pearl_Harbor-Hickam_in_2017.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Australian EA-18G at Joint Base Pearl Harbor-Hickam in 2017.jpg"
+   },
+   "kind": "link",
+   "title": "Contractor pleads guilty to bribery, bid rigging and fraud on U.S. Air Force IT contracts",
+   "summary": "A Texas government contractor admitted inflating the cost of IT contracts for Pacific Air Forces, bribing government employees with government funds and rigging bids.",
+   "impact": "The case shows how bribery, bid rigging and inflated billing combine in public procurement, a recurring risk for any company selling to government.",
+   "industries": [
+    "public_sector",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Joint Base Pearl Harbor-Hickam aircraft"
+  },
+  {
+   "id": "9f7332b5268d",
+   "url": "https://whistleblowersblog.org/opinion/without-jury-trials-federal-employee-whistleblower-protections-in-crisis/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T16:20+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "tier": "press",
+   "topic": "whistleblowing",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   },
+   "kind": "link",
+   "title": "Without jury trials, federal employee whistleblower protections are in crisis, advocates argue",
+   "summary": "Whistleblower Network News argues that federal employee whistleblowers lack adequate protection without access to jury trials, as political pressure on oversight grows.",
+   "impact": "The debate over remedies for public-sector whistleblowers shapes expectations of how retaliation claims are heard, a theme that carries into private-sector speak-up programmes.",
+   "industries": [
+    "public_sector",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "United States Capitol dome"
+  },
+  {
+   "id": "0823df116841",
+   "url": "https://www.jdsupra.com/legalnews/crushing-health-care-fraud-cms-proposes-2593334/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-05T04:37+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg/1280px-Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+   "tier": "press",
+   "topic": "false_claims",
+   "image_credit": {
+    "kind": "commons",
+    "author": "W.carter",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Corridor on the second level - NÄL hospital 1.jpg"
+   },
+   "kind": "link",
+   "title": "CMS proposes expanded fraud enforcement across federal health care programs under its CRUSH initiative",
+   "summary": "CMS issued a proposed rule under its Comprehensive Regulations to Uncover Suspicious Healthcare initiative to strengthen program integrity oversight and its ability to prevent, identify and address fraud, waste and abuse.",
+   "impact": "A broader federal program-integrity toolkit raises the stakes for providers' billing controls and the compliance functions that monitor them.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "hospital corridor"
+  },
+  {
+   "id": "a9dfb36b9773",
+   "url": "https://www.eeoc.gov/newsroom/cemex-pay-100000-eeoc-religious-discrimination-lawsuit-over-skirt-accommodation",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Argos_Ready-Mix_Xing_%40_Kingsland_Subdivision.jpg/1280px-Argos_Ready-Mix_Xing_%40_Kingsland_Subdivision.jpg",
+   "tier": "official",
+   "topic": "employment_law",
+   "image_credit": {
+    "kind": "commons",
+    "author": "DanTD",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Argos_Ready-Mix_Xing_@_Kingsland_Subdivision.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Argos Ready-Mix Xing @ Kingsland Subdivision.jpg"
+   },
+   "kind": "link",
+   "title": "Cemex to pay $100,000 to settle EEOC religious discrimination suit over skirt accommodation",
+   "summary": "Cemex Construction Materials Florida will pay $100,000 and adopt policy and training reforms to settle an EEOC lawsuit alleging religious discrimination over a request to wear a skirt.",
+   "impact": "A dress-code dispute became a federal lawsuit with mandated training reforms, showing how accommodation requests can escalate when handled informally.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "cement plant Florida"
+  },
+  {
+   "id": "115d3d1d7149",
+   "url": "https://www.jdsupra.com/legalnews/ab-1803-and-ab-2563-amendments-to-feha-1216745/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T18:23+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sacramento%2C-California---State-Capitol.jpg/1280px-Sacramento%2C-California---State-Capitol.jpg",
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "California AB 1803 and AB 2563 add new employer training duties and expand sex discrimination protections",
+   "summary": "Governor Newsom signed AB 1803 and AB 2563 on September 28, 2026, making significant changes to California's workplace discrimination and harassment laws, including new employer training requirements.",
+   "impact": "California's harassment-training rules often set the template other states follow, widening the conduct-training obligations multistate employers carry.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "California State Capitol Sacramento",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Andre m",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sacramento,-California---State-Capitol.jpg"
+   }
+  },
+  {
+   "id": "bf2b0938d16d",
+   "url": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
+   "source": "UK Financial Conduct Authority",
+   "region": "UK",
+   "lang": "en",
+   "published": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg/1280px-Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg",
+   "tier": "official",
+   "topic": "ai_governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_Limehouse_London_June_2016_HDR.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Canary Wharf from Limehouse London June 2016 HDR.jpg"
+   },
+   "kind": "link",
+   "title": "FCA launches AI Spotlight Observatory showing real-world AI use across financial services",
+   "summary": "The UK Financial Conduct Authority launched what it calls a world-first platform that gathers real-world examples of AI adoption in financial services for firms, academics and innovators.",
+   "impact": "The UK regulator is building an evidence base on how firms deploy AI, the groundwork for future supervisory expectations.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Canary Wharf London"
+  },
+  {
+   "id": "35506e939168",
+   "url": "https://www.jdsupra.com/legalnews/another-piece-of-the-reform-puzzle-uk-s-9789806/",
+   "source": "JD Supra",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-04T19:12+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Paternoster_Square.jpg/1280px-Paternoster_Square.jpg",
+   "tier": "press",
+   "topic": "governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "gren",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Paternoster Square.jpg"
+   },
+   "kind": "link",
+   "title": "FCA starts review of the UK Disclosure Guidance and Transparency Rules",
+   "summary": "Following the overhaul of the UK Listing Rules and prospectus regime, the FCA has taken the first step in reviewing the Disclosure Guidance and Transparency Rules governing listed companies' continuing obligations.",
+   "impact": "Changes to continuing-disclosure rules would reshape how UK-listed companies govern market announcements and inside information.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "proposal",
+   "image_query": "London Stock Exchange Paternoster Square"
+  },
+  {
+   "id": "807ff785d55d",
+   "url": "https://www.rapporteur.com/news/commission-plans-to-monitor-european-citizens-ai-literacy/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-04T13:12+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "tier": "press",
+   "topic": "ai_governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "kind": "link",
+   "title": "European Commission plans to monitor citizens' AI literacy in Digital Decade overhaul",
+   "summary": "The Commission's overhaul of its Digital Decade targets would track the spread of artificial intelligence across European societies, including citizens' AI literacy.",
+   "impact": "AI literacy is already an EU AI Act duty for deploying organisations; official tracking signals the topic is moving up Brussels' agenda.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "Berlaymont building Brussels"
+  },
+  {
+   "id": "f86b5b4bd9b3",
+   "url": "https://www.corporatecomplianceinsights.com/pwc-2026-board-practices-report/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:38+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "tier": "press",
+   "topic": "governance",
+   "kind": "link",
+   "title": "PwC Board Practices Report 2026 reviews five years of S&P 1500 board practices",
+   "summary": "PwC reviewed five years of board practices across the S&P 1500, covering slowing board refreshment, AI skills, director education and board assessments.",
+   "impact": "Data on board refreshment and AI skills feeds the oversight questions regulators and investors put to directors.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "boardroom table",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   }
+  },
+  {
+   "id": "e64a7614b05a",
+   "url": "https://www.jdsupra.com/legalnews/what-does-amazon-s-20m-california-waste-1446868/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:37+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Amazon_fulfillment_center_%2814544646554%29.jpg/1280px-Amazon_fulfillment_center_%2814544646554%29.jpg",
+   "tier": "press",
+   "topic": "enforcement",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Akos Kokai",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_fulfillment_center_(14544646554).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Amazon fulfillment center (14544646554).jpg"
+   },
+   "kind": "link",
+   "title": "Amazon agrees $20 million-plus California settlement over hazardous waste and customer data disposal",
+   "summary": "California's attorney general and seven district attorneys secured a settlement of more than $20 million with Amazon over alleged mishandling of hazardous waste, medical waste and customers' personal information.",
+   "impact": "Disposal of returned goods carried both environmental and privacy exposure, showing how one operational process can trigger several compliance regimes.",
+   "industries": [
+    "tech",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Amazon fulfillment center California"
+  },
+  {
+   "id": "8276a595780b",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-joins-g7-counterparts-in-discussion-of-competition-in-ai-related-markets.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-04T16:32+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "tier": "official",
+   "topic": "ai_governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   },
+   "kind": "link",
+   "title": "Competition Bureau joins G7 counterparts to discuss competition in AI markets",
+   "summary": "Canada's Competition Bureau joined G7 competition authorities at the 2026 summit to discuss the importance of competition in AI-related markets.",
+   "impact": "Coordinated G7 attention signals that AI partnerships and acquisitions face growing antitrust scrutiny across jurisdictions.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "Parliament Hill Ottawa"
+  }
+ ],
+ "briefings": {
+  "95ed5831f9a0": {
+   "headline": "R.R. Donnelley pays about $17.5 million in first SEC foreign bribery case in nearly two years",
+   "dek": "The SEC says the printer's former Brazilian unit and a sales agent coordinated with education officials to win exam-printing contracts from 2010 to 2019.",
+   "body_md": "R.R. Donnelley & Sons has agreed to pay just over $17.5 million to settle Securities and Exchange Commission allegations that its former Brazilian subsidiary won government exam-printing contracts through bribery. Trade reports describe it as the SEC's first corporate Foreign Corrupt Practices Act resolution in close to two years.\n\nAccording to reports of the SEC's cease-and-desist order, R.R. Donnelley Brazil, a third-party sales agent and officials at an agency within Brazil's Ministry of Education coordinated between 2010 and 2019 so the unit could win contracts to print standardized exams for the ministry, with rival bidders systematically shut out. The SEC alleged violations of the FCPA's anti-bribery, books-and-records and internal accounting controls provisions.\n\nThe payment combines disgorgement of alleged profits with interest and a $3 million civil penalty; the Brazilian operation is reported to have earned about $13 million from the scheme. The company settled without admitting or denying the findings. Reports say it has been strengthening its compliance programme, including third-party due diligence and internal controls. No parallel Justice Department action has been reported.\n\n### Background\n\nThe Chicago-based printing and communications company was listed on the New York Stock Exchange until it was taken private in 2022, within the period of the alleged conduct. FCPA enforcement slowed sharply after a February 2025 executive order paused Justice Department FCPA activity, and the SEC scaled back its own anti-bribery work. Data from Cornerstone Research cited in coverage show the SEC brought no new FCPA anti-bribery cases against public companies or their subsidiaries in its fiscal year ending September 30.\n\n### What this means for legal and compliance leaders\n\nThe case shows the SEC's civil FCPA authority remains active even in a period of reduced federal anti-corruption enforcement. Its facts follow a classic pattern: a foreign subsidiary, a sales agent as intermediary and public contracts, with the internal controls charge resting on the parent. Conduct that ran for nearly a decade, and that ended years ago, still produced a resolution, a reminder that limitation periods and investigation timelines stretch well beyond leadership and ownership changes such as a take-private deal.\n\n### Questions you may hear\n- Does one SEC case mean FCPA enforcement is coming back, or is this a legacy matter from before the pause?\n- How did a sales agent arrangement in Brazil create books-and-records and internal controls liability for the U.S. parent?\n- What weight did the company's later compliance improvements carry in the outcome?",
+   "sources": [
+    {
+     "title": "R.R. Donnelley Agrees to Pay $18 Million to Settle SEC Brazil Bribery Claims",
+     "publisher": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/05/donnelley-18-million-sec-brazil-bribery-settlement"
+    },
+    {
+     "title": "R.R. Donnelley Settles SEC Probe Over Brazil Test-Printing Scheme for $17 Million",
+     "publisher": "Finexus",
+     "url": "https://api.finexus.net/api/news/events/22e92a15-311a-4632-a13f-6f8f15974503/html"
+    }
+   ],
+   "prompted_by": {
+    "title": "SEC breaks nearly two-year FCPA enforcement drought",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/sec-breaks-nearly-two-year-fcpa-enforcement-drought"
+   }
+  }
+ }
+}
