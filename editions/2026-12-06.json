@@ -1,0 +1,605 @@
+{
+ "date": "2026-12-06",
+ "lead_id": "c84fe235e32c",
+ "editor_note": "Washington sets the tone this weekend: prosecutors spell out how they will judge AI controls, foreign officials face the first bribe-demand charges, and export rules now follow chips into the cloud. A Nasdaq fine shows what happens when written controls go unused.",
+ "bottom_line": [
+  {
+   "id": "c84fe235e32c",
+   "text": "DOJ told prosecutors how to assess AI compliance: delegating to AI is no shield, and companies need to reconstruct what their systems did."
+  },
+  {
+   "id": "d0ab7d76427a",
+   "text": "DOJ filed the first Foreign Extortion Prevention Act charges, against a former Honduran consul general, opening the demand side of foreign bribery to prosecution."
+  },
+  {
+   "id": "193b0a60d38d",
+   "text": "A new US export rule requires licences for AI chips in data centres serving Chinese firms and names five countries as diversion risks."
+  }
+ ],
+ "stat": {
+  "id": "7fd1d2f296ce",
+  "text": "55 of 55: Nasdaq approved every microcap IPO application it had rated high risk for volatile trading, the SEC found, before fining it $8 million."
+ },
+ "podcast_brief": "## The day in one line\n\nOn a quiet weekend, Washington sets the tone: DOJ explains how it will judge companies that use AI, charges a foreign official for demanding bribes, and Commerce pushes chip export controls into the cloud. The common thread, also behind an $8 million Nasdaq fine, is whether controls actually work.\n\n## Story 1 — DOJ sets out how prosecutors will judge corporate AI compliance\n\n**The facts.**\n- On December 3, 2026, the U.S. Attorney General sent a memo to Justice Department component heads and U.S. Attorneys titled *Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence*. It runs to nine pages.\n- \"Super Intelligence\" is the administration's term for today's AI systems, with a focus on agentic tools. DOJ's Super Intelligence Task Force helped prepare the memo.\n- DOJ says it is not a general AI regulator and the memo creates no new legal obligations.\n- Its core principles: using AI does not change what it takes to prove a crime; handing a task to an AI system does not protect the company or its people; companies are expected to be able to reconstruct both the human instructions and what the system actually did; and technical uncertainty is not a reason to delay disclosing a problem.\n- A risk-based programme can earn credit even if misconduct happened, and prosecutors will ask whether leadership understands the company's AI risks.\n- The Record reports that unplanned AI behaviour does not, on its own, create criminal liability.\n\n**Background.**\n- DOJ's Evaluation of Corporate Compliance Programs has asked the same three questions for years: is the programme well designed, is it adequately resourced and empowered, and does it work in practice?\n- The 2024 revision was the first to mention AI, but only in general terms. The new memo gives prosecutors much more specific places to look: inventories of AI systems, changes in how much autonomy a system has, diligence on AI vendors, incentives, testing and internal investigations.\n- It builds on September 2026's White House Accord on Super Intelligence, whose four control layers DOJ calls informative, not mandatory.\n- Commentators contrast this with crypto, where policy was largely set through enforcement.\n\n**Who's affected.**\n- Any company that builds, deploys or relies on AI; government contractors also face False Claims Act exposure.\n- Legal, compliance, audit, IT and data teams, and the boards overseeing them.\n\n**Why it matters.** This memo moves AI governance from a technology policy topic into the evidence prosecutors weigh when deciding whether to charge a company and on what terms. The demand to reconstruct what an AI system did connects AI oversight directly to investigations and self-disclosure.\n\n**How this comes up with a GC or CLO.** Expect general counsel to mention it as the moment AI governance became an enforcement issue rather than an ethics or IT issue. Compliance officers may raise it alongside AI inventories and investigating incidents caused by AI agents.\n\n**Questions a buyer might ask.**\n- Could we show a prosecutor which AI systems we use, what each is allowed to do, and who is accountable for it?\n- If an AI agent caused harm, could we reconstruct the instructions and actions behind it?\n- How does this fit with self-disclosure credit under the Corporate Enforcement Policy?\n\n## Story 2 — DOJ brings first-ever charges under the Foreign Extortion Prevention Act\n\n**The facts.**\n- On November 16, 2026, the Justice Department announced the first charges under the Foreign Extortion Prevention Act, known as FEPA.\n- The defendant is a former consul general at Honduras's consulate in Atlanta. The case is in federal court in the Northern District of Georgia.\n- Prosecutors allege the official demanded bribes from a Tennessee company that scheduled consulate appointments, as a condition of letting its clients book them. No bribe amount has been published.\n- The former consul general faces charges of violating FEPA, conspiracy to violate FEPA and conspiracy to commit money laundering. Three others, two relatives and another former consulate official, are charged with FEPA conspiracy.\n- The company that allegedly paid has not been charged.\n\n**Background.**\n- The FCPA has always targeted the companies and people who pay bribes to foreign officials. FEPA, passed in December 2023 and amended in July 2024, covers the other side: foreign officials who demand or accept them from U.S. companies or within the United States.\n- The FEPA counts rely only on conduct after the 2024 amendment, though the scheme allegedly began in 2023.\n- The case follows DOJ's June 2025 guidelines for foreign bribery enforcement, which prioritise cases where U.S. companies were harmed.\n\n**Who's affected.**\n- Companies operating where officials demand payments, especially through agents and service providers.\n- Compliance teams that handle bribe-demand reporting and anti-corruption investigations.\n\n**Why it matters.** For years companies faced the risk of paying bribes but had little legal leverage against the officials asking for them. FEPA now gives the U.S. a way to prosecute that demand side. Commentators note conspiracy charges could in principle still reach payers. The first case is small, but it shows the law is in use.\n\n**How this comes up with a GC or CLO.** General counsel are likely to treat it as a talking point when a bribe demand surfaces abroad: the law has teeth, and documenting and reporting demands matters more now. Compliance leaders may connect it to how employees escalate demands for payments.\n\n**Questions a buyer might ask.**\n- If someone in our company is asked for a bribe overseas, how quickly would we know?\n- Does reporting a bribe demand change our exposure under the FCPA or FEPA?\n- Could the company that paid in this case still face charges?\n\n## Story 3 — US export rule closes remote-access route to advanced AI chips\n\n**The facts.**\n- The Commerce Department's Bureau of Industry and Security published an interim final rule, *Addressing Remote Access to Advanced Semiconductors*, on November 19, 2026. It took effect the same day. Comments are due January 19, 2027.\n- A new data-centre control requires a licence to send advanced AI chips and servers to any data centre that provides very large amounts of computing power, above 12 million in aggregate total processing performance, to companies headquartered in China, Macau or other countries in the same export group.\n- Data centres already serving such customers have until February 17, 2027 to obtain a licence.\n- Brazil, Indonesia, Malaysia, Singapore and Thailand are named as countries with a higher-than-normal risk of diversion. Advanced chips going to or within them now need a licence, unless the recipient is U.S.-headquartered or U.S.-owned and the exporter files monthly reports. The UAE was added with a presumption of approval.\n- The rule formally rescinds most of the January 2025 AI Diffusion Rule, including country tiers and controls on model weights.\n\n**Background.**\n- Earlier controls stopped chips shipping to China, but companies there could rent the same computing power abroad. This rule targets that gap.\n\n**Who's affected.**\n- Chip designers, foundries, server makers, cloud providers and data-centre operators, plus distributors in the five named countries.\n\n**Why it matters.** The rule makes customer diligence the heart of the control. If a foreign data centre fails to provide customer information, BIS treats that as a red flag that can amount to knowledge of a prohibited use. A licence duty can also arise later if a data centre's customer mix changes. Export compliance is turning into ongoing third-party monitoring.\n\n**How this comes up with a GC or CLO.** Legal leaders in tech and manufacturing are likely to describe it as export controls moving into the cloud, and to ask whether their third-party programme can see who ultimately uses their products or computing power.\n\n**Questions a buyer might ask.**\n- Do any of our cloud or data-centre customers serve companies headquartered in China?\n- How would we notice if a customer's end users changed after a sale?\n- What does the new list of five countries mean for our distributors?\n\n## Story 4 — SEC fines Nasdaq $8 million for approving risky microcap IPOs\n\n**The facts.** The SEC found that from January 2024 to December 2025 Nasdaq rated 55 small-company IPO applications as high risk for volatile trading and approved all of them; 51 listed. It said Nasdaq read its discretion under its own listing rule too narrowly. Nasdaq paid $8 million and accepted two years of undertakings, without admitting or denying the findings, and said the case reflects differing views on its discretion.\n\n**Background.** Exchanges are required by law to follow their own rules, and small-cap listings with sharp price swings have drawn SEC attention.\n\n**Who's affected.** Exchanges, listed companies and any regulated firm with discretionary approval procedures.\n\n**Why it matters.** The violation was a gap between a written control and how it was used.\n\n**How this comes up.** A clear example of \"a policy on paper is not a control.\"\n\n**A question you may hear.** Where do our written procedures and our practice diverge?\n\n## Story 5 — FBI \"Most Wanted Fraudster\" returned to Houston in $142M Medicare case\n\n**The facts.** Emylee Thai, a former Houston-area lab owner on the FBI's Most Wanted Fraudsters list, was returned to Texas to face health care fraud conspiracy and kickback charges tied to a $142 million scheme.\n\n**Background.** Lab billing and kickbacks are a long-running Medicare fraud pattern.\n\n**Who's affected.** Labs, providers and their referral partners.\n\n**Why it matters.** Prosecutors keep pursuing kickback schemes years later, even across borders.\n\n**How this comes up.** A vivid example in health care conversations about referral relationships.\n\n**A question you may hear.** How would we spot a referral arrangement that looks like a kickback?\n\n## Story 6 — Colorado adopts AI rules for loan servicing and debt collection\n\n**The facts.** On November 19 the Colorado Department of Law adopted rules implementing the state's Automated Decision-Making Technology Act and Chatbot Safety Act, reaching loan servicing and debt collection.\n\n**Background.** Colorado has been one of the first states to legislate on AI decisions.\n\n**Who's affected.** Lenders, servicers and collectors using automated decisions or chatbots.\n\n**Why it matters.** State AI law is moving from statute to detailed, enforceable rules.\n\n**How this comes up.** Financial services compliance teams may cite it alongside the DOJ memo as signs AI rules are arriving from several directions.\n\n**A question you may hear.** Which of our customer-facing decisions are automated?\n\n## Story 7 — Supreme Court divided on Title IX employee suits\n\n**The facts.** In Crowther v. Board of Regents of the University System of Georgia, the justices heard argument on whether employees of federally funded schools can sue their employers for sex discrimination under Title IX. Observers described the Court as divided.\n\n**Background.** Employees usually bring these claims under Title VII, which has its own procedures.\n\n**Who's affected.** Universities, schools and other education employers.\n\n**Why it matters.** A ruling for employees would add a second federal route for discrimination and possibly retaliation claims.\n\n**How this comes up.** Higher-education counsel will be watching the decision.\n\n**A question you may hear.** How would this change our exposure to employee complaints?\n\n## Story 8 — California's 2026 anti-harassment and anti-discrimination updates\n\n**The facts.** A law firm's year-in-review series covers California's 2026 changes in anti-discrimination and anti-harassment law as new employment laws arrive.\n\n**Background.** California regularly leads on workplace conduct rules.\n\n**Who's affected.** Employers with California staff.\n\n**Why it matters.** Multistate employers often build their conduct policies around California.\n\n**How this comes up.** A routine year-end topic for HR and employment counsel.\n\n**A question you may hear.** Which California changes affect our policies next year?\n\n## Story 9 — France's AMF urges faster move to post-quantum cryptography\n\n**The facts.** France's financial markets regulator called on the firms it supervises to accelerate their move to post-quantum cryptography to protect cyber resilience. U.S. agencies made a similar call this week.\n\n**Background.** Future quantum computers could break today's encryption.\n\n**Who's affected.** Banks, asset managers and market firms in France.\n\n**Why it matters.** Supervisors are turning a long-term technology risk into a present expectation.\n\n**How this comes up.** Likely to surface in board discussions of operational resilience.\n\n**A question you may hear.** Who owns our post-quantum planning?\n\n## Story 10 — State of third-party risk management 2026\n\n**The facts.** A survey of 309 security leaders reports capacity limits and staffing gaps in third-party risk programmes, rising concern about vendors' AI use, and a shift toward automation and continuous monitoring.\n\n**Background.** Supplier failures keep driving enforcement and breaches.\n\n**Who's affected.** Third-party risk, procurement and security teams.\n\n**Why it matters.** Vendor AI risk is growing faster than the teams overseeing it.\n\n**How this comes up.** Useful benchmark numbers in conversations about third-party programmes.\n\n**A question you may hear.** How many of our vendors use AI on our data?\n\n## Story 11 — Parent-company noncompete may not bind a subsidiary's employee\n\n**The facts.** Noncompetes are often included in equity grants from a parent company rather than the employer itself. A legal analysis explains why such covenants may not bind a subsidiary's employee.\n\n**Background.** Noncompetes face growing scrutiny in U.S. states.\n\n**Who's affected.** Groups with equity plans run at parent level.\n\n**Why it matters.** Corporate structure can quietly weaken protections when key staff leave.\n\n**How this comes up.** Often after a senior departure.\n\n**A question you may hear.** Which entity is actually party to our restrictive covenants?\n\n## Story 12 — Dutch data protection authority on alerting people to unclaimed benefits\n\n**The facts.** The Dutch Benefits Service, formerly part of the tax administration, wants to tell people about allowances they may be missing. The data protection authority supports the goal but says the bill allowing it needs to be clearer.\n\n**Background.** Dutch authorities are sensitive to benefits data use after past scandals.\n\n**Who's affected.** Public bodies and, by analogy, any organisation finding new uses for personal data.\n\n**Why it matters.** Even well-meant data use needs a precise legal basis.\n\n**How this comes up.** An example in privacy discussions about purpose limitation.\n\n**A question you may hear.** What is our legal basis for new uses of existing data?\n\n## Story 13 — Canada's Competition Bureau consults on merger filing fees\n\n**The facts.** The Competition Bureau is seeking feedback on proposed changes to merger filing fees.\n\n**Background.** Canada's Competition Act has been reformed in stages in recent years.\n\n**Who's affected.** Companies doing deals in Canada.\n\n**Why it matters.** Costs and process for Canadian merger review are being reset.\n\n**How this comes up.** In deal planning with Canadian exposure.\n\n**A question you may hear.** Does this change our timeline for Canadian filings?\n\n## Story 14 — California's workplace rights notice is an annual duty\n\n**The facts.** Under California's Workplace Know Your Rights Act, the employee rights notice has to go out every year, with a working emergency-contact process. The first deadline has already passed.\n\n**Background.** California has been expanding notice duties tied to worker protections.\n\n**Who's affected.** California employers.\n\n**Why it matters.** Recurring duties are easy to miss after the first cycle.\n\n**How this comes up.** Part of year-end employment compliance calendars.\n\n**A question you may hear.** Who tracks our recurring notice deadlines?\n\n## Story 15 — Arrests in Kenya over \"ghost student\" fraud\n\n**The facts.** The Justice Department, the FBI and Kenyan partners announced coordinated actions in Kenya against networks that allegedly stole $1.8 million by enrolling fake students.\n\n**Background.** The case was coordinated with the White House Task Force to Eliminate Fraud.\n\n**Who's affected.** Colleges and education aid programmes.\n\n**Why it matters.** Identity verification is a front-line fraud control, and enforcement now crosses borders.\n\n**How this comes up.** An example of synthetic-identity fraud.\n\n**A question you may hear.** How do we verify that applicants are real people?",
+ "cards": [
+  {
+   "id": "c84fe235e32c",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "DOJ sets out how prosecutors will judge corporate AI compliance",
+   "summary": "The Justice Department issued a nine-page memo on how prosecutors will evaluate compliance programmes at companies that build or use advanced AI, stressing that delegating work to AI does not shield a company from liability.",
+   "impact": "AI governance now sits inside the familiar DOJ compliance-programme test, so traceable AI controls and incident records become part of how corporate resolutions are decided.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Robert F. Kennedy Department of Justice Building",
+   "source": "AI Briefing · Seyfarth Shaw",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "published": "2026-12-03",
+   "region": "US",
+   "lang": "en",
+   "topic": "ai_governance",
+   "storyline": "doj-ai-enforcement",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "d0ab7d76427a",
+   "url": "https://www.jdsupra.com/legalnews/doj-brings-first-ever-charges-under-the-5767227/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T18:59+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/One_stands_out_002_2025_01_01.jpg/1280px-One_stands_out_002_2025_01_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Friedrich Haag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "One stands out 002 2025 01 01.jpg"
+   },
+   "tier": "press",
+   "topic": "anti_bribery",
+   "kind": "link",
+   "title": "DOJ brings first-ever charges under the Foreign Extortion Prevention Act",
+   "summary": "On November 16, 2026, the Justice Department announced the first charges under the Foreign Extortion Prevention Act (18 U.S.C. § 1352), known as FEPA.",
+   "impact": "The demand side of foreign bribery is now being prosecuted, which gives companies facing bribe demands a new enforcement backdrop and raises questions about the payers' own exposure.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Atlanta federal courthouse building"
+  },
+  {
+   "id": "193b0a60d38d",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "US export rule closes remote-access route to advanced AI chips",
+   "summary": "A Commerce Department interim final rule requires licences for advanced chips sent to data centres serving Chinese-headquartered firms and adds Brazil, Indonesia, Malaysia, Singapore and Thailand as destinations of diversion concern.",
+   "impact": "Export controls now reach cloud access and customer mix, turning data-centre know-your-customer checks into a core third-party diligence exposure for chipmakers, cloud providers and their customers.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "server racks data center",
+   "source": "AI Briefing · Mayer Brown",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg/1280px-Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+   "published": "2026-11-19",
+   "region": "US",
+   "lang": "en",
+   "topic": "third_party_risk",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Joël van der Loo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Duga-1 radar data center inside empty server racks 2018.jpg"
+   }
+  },
+  {
+   "id": "7fd1d2f296ce",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "SEC fines Nasdaq $8 million for approving risky microcap IPOs",
+   "summary": "The SEC found Nasdaq approved all 55 microcap IPO applications it had rated at high risk of volatile trading in 2024–25, breaching its own listing rule. Nasdaq agreed to pay $8 million without admitting or denying the findings.",
+   "impact": "Regulators are holding gatekeepers to their own written procedures, a reminder that a control that exists on paper but is not applied can itself become the violation.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Nasdaq MarketSite Times Square",
+   "source": "AI Briefing · U.S. Securities and Exchange Commission",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NASA_Mars_Perseverance_on_Nasdaq_MarketSite_%28NHQ202102180118%29.jpg/1280px-NASA_Mars_Perseverance_on_Nasdaq_MarketSite_%28NHQ202102180118%29.jpg",
+   "published": "2026-12-04",
+   "region": "US",
+   "lang": "en",
+   "topic": "enforcement",
+   "image_credit": {
+    "kind": "commons",
+    "author": "NASA Headquarters / NASA/Emma Howells",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NASA_Mars_Perseverance_on_Nasdaq_MarketSite_(NHQ202102180118).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "NASA Mars Perseverance on Nasdaq MarketSite (NHQ202102180118).jpg"
+   }
+  },
+  {
+   "id": "1d16e563b2aa",
+   "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Microhaematocrit_Centrifuge%3B_from_a_medical_laboratory_in_Abuja%2C_Nigeria.jpg/1280px-Microhaematocrit_Centrifuge%3B_from_a_medical_laboratory_in_Abuja%2C_Nigeria.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Frankincense Diala",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microhaematocrit_Centrifuge;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Microhaematocrit Centrifuge; from a medical laboratory in Abuja, Nigeria.jpg"
+   },
+   "tier": "official",
+   "topic": "false_claims",
+   "kind": "link",
+   "title": "FBI 'Most Wanted Fraudster' returned to Houston to face charges in $142M Medicare fraud scheme",
+   "summary": "Emylee Thai, a former Houston-area laboratory owner on the FBI's Most Wanted Fraudsters list, has been returned to Texas to face health care fraud conspiracy and kickback charges tied to a $142 million scheme.",
+   "impact": "Kickback-driven laboratory billing remains a priority for health care fraud prosecutors, keeping referral relationships and lab arrangements under scrutiny across the sector.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "medical laboratory test tubes"
+  },
+  {
+   "id": "bc3ff14ea7ec",
+   "url": "https://www.jdsupra.com/legalnews/colorado-adopts-ai-rules-covering-loan-4978489/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T20:17+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Colorado_State_Capitol_ceiling.jpg/1280px-Colorado_State_Capitol_ceiling.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Colorado_State_Capitol_ceiling.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Colorado State Capitol ceiling.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "Colorado adopts AI rules covering loan servicing and debt collection",
+   "summary": "On November 19 the Colorado Department of Law adopted rules implementing the state's Automated Decision-Making Technology Act and Chatbot Safety Act, with requirements reaching loan servicing and debt collection.",
+   "impact": "State AI rules are moving from statute to enforceable detail, adding sector-specific obligations for lenders and collectors that use automated decisions or chatbots.",
+   "industries": [
+    "financial_services",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Colorado State Capitol Denver"
+  },
+  {
+   "id": "942de73938e0",
+   "url": "https://www.jdsupra.com/legalnews/supreme-court-appears-divided-on-4689976/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:41+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Joe Ravi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Panorama of United States Supreme Court Building at Dusk.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Supreme Court appears divided on whether Title IX allows employees to sue for sex discrimination",
+   "summary": "The Supreme Court heard argument in Crowther v. Board of Regents of the University System of Georgia, which asks whether employees of federally funded schools may sue their employers for sex discrimination under Title IX.",
+   "impact": "A ruling for employees would open a second federal route for discrimination and retaliation claims against universities and schools, beyond Title VII's procedures.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "ruling",
+   "image_query": "United States Supreme Court Building"
+  },
+  {
+   "id": "f1ea8e6312d3",
+   "url": "https://www.jdsupra.com/legalnews/anti-discrimination-and-anti-harassment-5020183/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:26+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sacramento%2C-California---State-Capitol.jpg/1280px-Sacramento%2C-California---State-Capitol.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Andre m",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sacramento,-California---State-Capitol.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "California anti-discrimination and anti-harassment updates: 2026 year in review",
+   "summary": "Hinshaw & Culbertson reviews California's 2026 developments in anti-discrimination and anti-harassment law, as a new set of employment laws arrives with the new year.",
+   "impact": "California continues to set the pace on harassment and discrimination rules, so multistate employers' conduct policies and training often follow its changes.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "California State Capitol Sacramento"
+  },
+  {
+   "id": "54ff76642721",
+   "url": "https://www.amf-france.org/fr/actualites-publications/actualites/resilience-cyber-lamf-appelle-les-acteurs-financiers-sous-sa-supervision-accelerer-leur-transition?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-04T12:54+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "cybersecurity",
+   "kind": "link",
+   "title": "Cyber resilience: France's AMF urges supervised financial firms to speed up the move to post-quantum cryptography",
+   "summary": "France's financial markets regulator, the AMF, called on the financial firms it supervises to accelerate their transition to post-quantum cryptography as part of their cyber resilience.",
+   "impact": "Supervisors are turning post-quantum readiness into an expectation for regulated firms, adding a long-horizon technology risk to board-level resilience oversight.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "La Défense business district Paris"
+  },
+  {
+   "id": "4bc24cee591f",
+   "url": "https://www.corporatecomplianceinsights.com/drata-third-party-risk-management-2026/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-03T18:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   },
+   "tier": "press",
+   "topic": "third_party_risk",
+   "kind": "link",
+   "title": "State of Third-Party Risk Management 2026",
+   "summary": "A survey of 309 security leaders reports capacity limits and staffing gaps in third-party risk management, growing concern about third-party AI risk, and a push toward automation and continuous monitoring.",
+   "impact": "Third-party programmes are being stretched by vendor AI use while headcount stays flat, a gap regulators increasingly probe after supplier-driven failures.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "container cranes Port of Oakland"
+  },
+  {
+   "id": "66bf32ed09bf",
+   "url": "https://www.jdsupra.com/legalnews/noncompete-with-parent-company-may-not-1407278/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T22:28+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/The_reception_desk_%283818389638%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Kristin Dos Santos from Los Angeles, California, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_reception_desk_(3818389638).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "The reception desk (3818389638).jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Noncompete with parent company may not bind subsidiary company employee",
+   "summary": "Noncompetes are often included in equity grants from a parent company rather than the employee's actual employer; a recent analysis explains why such covenants may not bind a subsidiary's employee.",
+   "impact": "Group structures can undermine restrictive covenants, a recurring weak point when key staff leave and protection of confidential information is tested.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "office reception desk"
+  },
+  {
+   "id": "4df14200c6b9",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-04T11:34+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hofvijver_%28Court_Pond%29%2C_Binnenhof_%28Houses_of_Parliament%29%2C_The_Hague%2C_The_Netherlands.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ddoubleddutch",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hofvijver_(Court_Pond),_Binnenhof_(Houses_of_Parliament),_The_Hague,_The_Netherlands.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Hofvijver (Court Pond), Binnenhof (Houses of Parliament), The Hague, The Netherlands.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "Dutch data protection authority: alerting people to unclaimed benefits is good, but the bill needs to be clearer",
+   "summary": "The Dutch Benefits Service, formerly part of the tax administration, wants to tell people about allowances they may be missing. The data protection authority supports the aim but says the bill permitting it needs to be clearer.",
+   "impact": "Proactive government use of personal data still needs a precise legal basis, a principle that also shapes how organisations justify new data uses under GDPR.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "Binnenhof The Hague parliament"
+  },
+  {
+   "id": "1e8ce9649e47",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-seeks-feedback-on-proposed-changes-to-merger-filing-fees.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-03T19:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Place_du_Portage_model_1970.jpg/1280px-Place_du_Portage_model_1970.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Victoriaedwards",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_model_1970.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage model 1970.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "Competition Bureau seeks feedback on proposed changes to merger filing fees",
+   "summary": "Canada's Competition Bureau has opened a consultation on proposed changes to the fees charged for merger filings.",
+   "impact": "Merger review costs and process in Canada are being reset after recent Competition Act reforms, affecting deal planning for companies active in the Canadian market.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "proposal",
+   "image_query": "Place du Portage Gatineau"
+  },
+  {
+   "id": "e887d1bcbd61",
+   "url": "https://www.jdsupra.com/legalnews/california-s-workplace-rights-notice-is-4188154/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T19:32+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "California's workplace rights notice is an annual obligation, not a one-time task",
+   "summary": "Under California's Workplace Know Your Rights Act, the required employee rights notice must be distributed every year, along with a workable emergency-contact process; the first deadline has already passed.",
+   "impact": "Recurring notice duties are easy to miss after the first cycle, and California treats rights notices as a building block of retaliation and speak-up protections.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "office bulletin board notices",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "823c1e43b4ef",
+   "url": "https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-04T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Nairobi_City_Skyline.jpg/1280px-Nairobi_City_Skyline.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Raidarmax",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nairobi_City_Skyline.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Nairobi City Skyline.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "DOJ Fraud Division and FBI efforts lead to arrests in Kenya over 'ghost student' fraud scheme",
+   "summary": "The Justice Department, the FBI and Kenyan partners announced coordinated actions in Kenya against transnational networks that allegedly stole $1.8 million through a 'ghost student' fraud scheme.",
+   "impact": "Fake-applicant fraud against education programmes is drawing cross-border enforcement, a reminder that identity verification is a front-line fraud control.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Nairobi city skyline"
+  }
+ ],
+ "briefings": {
+  "c84fe235e32c": {
+   "headline": "DOJ sets out how prosecutors will judge corporate AI compliance",
+   "dek": "A new Justice Department memo folds AI oversight into its long-standing compliance-programme test and says delegating to AI is no defence.",
+   "body_md": "The U.S. Department of Justice has published guidance telling federal prosecutors how to judge the compliance programmes of companies that build, deploy or rely on advanced artificial intelligence. The memo, issued on December 3, 2026, applies the department's long-standing compliance-programme test to what the administration now calls \"Super Intelligence\" (SI), a label that covers the AI systems in use today and puts particular weight on agentic tools that act on their own.\n\nAccording to Seyfarth Shaw's summary, the document is titled *Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence*. The Attorney General sent it to DOJ component heads and U.S. Attorneys, and the department's Super Intelligence Task Force helped prepare it. The Record reports that the memo runs to nine pages and was accompanied by a statement from Associate Attorney General Stanley Woodward Jr.\n\nThe department says it is not creating a separate regime and disclaims any role as a general regulator of AI. The guidance supplements the Justice Manual's corporate-prosecution principles and the Evaluation of Corporate Compliance Programs, and states that it creates no new legal obligations. Prosecutors will ask the same three questions as before: whether a programme is well designed, adequately resourced and empowered, and working in practice.\n\nSeveral principles stand out. Using AI does not change the elements of an offence, and handing a task to an AI system does not protect a company or its staff. Companies are expected to be able to reconstruct both the human instructions and the system's actions. Technical uncertainty is not treated as a reason to delay disclosure. A risk-based programme can still earn credit even if misconduct occurs, and prosecutors will consider whether leadership understands the company's AI risks. The Record adds that unplanned AI behaviour alone does not create criminal liability. Credit for self-reporting and remediation remains governed by existing policies such as the Corporate Enforcement Policy, and civil tools including the False Claims Act can reach AI-related misconduct.\n\nThe guidance builds on the September 2026 White House Accord on Super Intelligence, under which six companies committed to four layers of controls. DOJ treats those layers as informative rather than mandatory. Clifford Chance notes the department's approach contrasts with how it has handled crypto, where policy was largely set through enforcement.\n\n### What this means for legal and compliance leaders\nThe 2024 update to the compliance-programme evaluation mentioned AI only in general terms. This memo gives prosecutors specific lines of inquiry, including AI inventories, changes in system autonomy, vendor diligence, incentives, testing and investigations. That shifts AI governance from a technology policy question to evidence that could affect charging decisions and resolution terms. The emphasis on reconstructing what an AI system did, and on prompt disclosure, ties AI oversight directly to investigations and self-reporting.\n\n### Questions you may hear\n- Could we show prosecutors which AI systems we use, what they are allowed to do and who answers for them?\n- If an AI agent caused a problem, could we reconstruct the instructions and actions behind it?\n- How does this guidance interact with self-disclosure credit under the Corporate Enforcement Policy?",
+   "sources": [
+    {
+     "title": "DOJ Applies Its Corporate Compliance Framework to Super Intelligence",
+     "publisher": "Seyfarth Shaw",
+     "url": "https://www.seyfarth.com/news-insights/doj-applies-its-corporate-compliance-framework-to-super-intelligence-what-companies-and-government-contractors-should-know.html"
+    },
+    {
+     "title": "DOJ guidance on corporate AI use",
+     "publisher": "The Record",
+     "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+    },
+    {
+     "title": "DOJ Guidance on Evaluation of Super Intelligence in Corporate Compliance Programs",
+     "publisher": "Clifford Chance",
+     "url": "https://www.cliffordchance.com/briefings/2026/12/doj-guidance-on-evaluation-of-super-intelligence-in-corporate-compliance-programs.html"
+    }
+   ],
+   "prompted_by": {
+    "title": "DOJ puts companies on notice with “game-changing” AI guidance",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/article/doj-puts-companies-notice-game-changing-ai-guidance"
+   }
+  },
+  "193b0a60d38d": {
+   "headline": "US export rule closes remote-access route to advanced AI chips",
+   "dek": "Commerce now requires licences for chips sent to data centres serving Chinese firms and flags five countries as diversion risks.",
+   "body_md": "The U.S. Commerce Department's Bureau of Industry and Security (BIS) has tightened export controls on advanced AI semiconductors, closing a route through which Chinese companies could use controlled chips by renting computing power in data centres outside China. The interim final rule, *Addressing Remote Access to Advanced Semiconductors*, was published in the Federal Register on November 19, 2026 and took effect immediately. Comments are due by January 19, 2027.\n\nThe centrepiece is a new data-centre end-use control. A licence is now required to export, re-export or transfer advanced chips and servers to a data centre that provides more than 12 million in aggregate total processing performance to companies headquartered in China, Macau or other Country Group D:5 destinations. Data centres already serving such customers have until February 17, 2027 to obtain a licence. BIS also clarified that its existing advanced-computing end-use control covers transactions made \"on behalf of\" covered companies.\n\nThe rule names Brazil, Indonesia, Malaysia, Singapore and Thailand as destinations posing a higher-than-normal risk of diversion, and adds licence requirements for advanced chips sent to or within them. Recipients headquartered or ultimately parented in the United States are exempt if the exporter files monthly reports. King & Spalding reports that the UAE was also added under a presumption of approval, and that BIS warned other countries could be designated.\n\nAt the same time, BIS formally rescinded most of the January 2025 AI Diffusion Rule, including its country tiers, model-weight controls and the Data Center Validated End User programme. Shipments under the old framework already en route may proceed if completed by December 21, 2026.\n\nDue diligence is built into the rule. When a foreign data centre fails to provide customer diligence information, BIS treats that as a red flag that presumptively gives the exporter \"knowledge\" of a prohibited end use. Licensing duties can also arise later, if a data centre's customer mix changes after the original export. BIS says those who have already violated the rules should submit a voluntary self-disclosure.\n\n### What this means for legal and compliance leaders\nExport controls are moving from tracking where hardware ships to tracking who uses it remotely. That puts cloud and data-centre customers inside the third-party risk perimeter of chipmakers, server makers, foundries and hyperscalers, and makes ownership tracing and ongoing monitoring of compute allocation part of sanctions-style compliance. The short transition windows and the explicit reference to self-disclosure give the rule an enforcement edge from day one.\n\n### Questions you may hear\n- Do any of our data-centre or cloud customers serve companies headquartered in China or other D:5 countries?\n- How would a change in a customer's end users trigger a new licensing duty?\n- What do the five new diversion-concern countries mean for our distributors and resellers?",
+   "sources": [
+    {
+     "title": "BIS Extends Chip Controls to Remote Access and Tightens License Requirements",
+     "publisher": "Mayer Brown",
+     "url": "https://mayerbrown.com/en/insights/publications/2026/11/bis-extends-chip-controls-to-remote-access-and-tightens-license-requirements"
+    },
+    {
+     "title": "BIS Issues Interim Final Rule Addressing Remote Access to American Super Intelligence Technology",
+     "publisher": "King & Spalding",
+     "url": "https://www.kslaw.com/Insights/Articles/BIS-Issues-Interim-Final-Rule-Addressing-Remote-Access-to-American-Super-Intelligence-Technology"
+    }
+   ],
+   "prompted_by": {
+    "title": "New BIS rule targets AI chips flowing to China through third countries",
+    "publisher": "Compliance Week",
+    "url": "https://www.complianceweek.com/regulatory-policy/new-bis-rule-targets-ai-chips-flowing-to-china-through-third-countries/"
+   }
+  },
+  "7fd1d2f296ce": {
+   "headline": "SEC fines Nasdaq $8 million for approving risky microcap IPOs",
+   "dek": "The exchange approved every one of 55 IPO applications it had itself flagged as high risk for volatile trading, the SEC found.",
+   "body_md": "The U.S. Securities and Exchange Commission has fined Nasdaq $8 million, finding that the exchange failed to follow its own listing rule when reviewing initial public offerings by small companies it had flagged as high risk.\n\nAccording to the SEC's order of December 4, 2026, between January 1, 2024 and December 12, 2025 Nasdaq assessed 55 IPO applications as presenting a \"high\" possibility of volatile trading shortly after listing, and approved all of them. Fifty-one of those issuers went on to complete their IPOs. The SEC found that Nasdaq read its discretionary authority under Listing Rule 5101 too narrowly and did not treat information it held about such risks as grounds to deny a listing. That amounted to a violation of Section 19(g)(1) of the Securities Exchange Act, which requires exchanges to comply with their own rules.\n\nReuters, in a report carried by Kitco, said the SEC pointed to information Nasdaq had about \"potentially concerning activity\" involving some broker-dealers and about potential future manipulation, and that some of the unnamed companies did see volatile trading after listing. SEC Chair Paul Atkins said exchanges are \"gatekeepers in our system.\"\n\nNasdaq agreed to a censure, a cease-and-desist order and the $8 million penalty, due within 14 days, without admitting or denying the findings. It also accepted two years of undertakings: annual reports to the SEC on staffing, training and resources for initial listing review, statistics on listing applications and records of approvals and denials, annual in-person meetings between senior management and SEC staff, and a certification of compliance at the end. Nasdaq said the SEC had not shown misconduct by any of the listed companies, that the case arose from \"differing views\" about its discretion under one rule, and that its commitment to market integrity is unchanged.\n\n### What this means for legal and compliance leaders\nThe case does not rest on fraud by the exchange. It rests on a gap between a written rule and how it was applied in practice, a theory that applies to any regulated firm whose procedures give it discretion to say no. The undertakings focus on resourcing, documentation and senior management engagement, the same elements regulators look at when judging whether a control function is real. The case also adds to scrutiny of small-cap listings that have been linked to rapid price swings.\n\n### Questions you may hear\n- If a regulator compared our written procedures with what we actually do, where would the gaps be?\n- How do we record the reasons when a high-risk application or onboarding is approved?\n- Do our control functions have the staffing and authority to say no?",
+   "sources": [
+    {
+     "title": "Order Instituting Proceedings: The Nasdaq Stock Market LLC (Release No. 34-107058)",
+     "publisher": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/files/litigation/admin/2026/34-107058.pdf"
+    },
+    {
+     "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+     "publisher": "Reuters via Kitco",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/nasdaq-pay-8-mln-settle-us-sec-charges-over-microcap-ipos"
+    }
+   ],
+   "prompted_by": {
+    "title": "SEC Fines Nasdaq $8M Over Microcap IPO Approvals",
+    "publisher": "Law360",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazBoWkJXUnR4OXlERFdyVVk2UzkyVjZJOTZmd0txTWpINTRWaW5HcUVSZElUR1Fsam82ZnV3YjVqRkpETENTc1VpZXFqWlB0RWpYUllCVFowbGxLVTlad2NPdGdVWVFtdkc5bzlhOFlUYU1UQXZXZnNKbHNvaGhseTVXWmhwUXI3QnZGMFBMYUtJb2s2TkJDSWF3TjBJZGNFWnow0gFWQVVfeXFMTUh3b0tPWjRKTllJeUlfWjZYekMxUGExUFg0c0FRTW1zdGtDaVlGQkFZdml1NTRiS1lkT2Y0S3h3SEVVVWFJVnhYaW5ZU0FDUkw2UUlxM0E?oc=5"
+   }
+  }
+ }
+}
