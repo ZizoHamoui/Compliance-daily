@@ -16413,5 +16413,182 @@
    }
   }
  ],
- "v2|office bulletin board notices": []
+ "v2|office bulletin board notices": [],
+ "v2|bur dubai skyline": [
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Deira_Skyline_on_8_May_2007.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Imre Solt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Deira_Skyline_on_8_May_2007.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Deira Skyline on 8 May 2007.jpg"
+   }
+  }
+ ],
+ "v2|stock exchange trading floor": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/London_Stock_Exchange_78gf221.jpg/1280px-London_Stock_Exchange_78gf221.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Gillfoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:London_Stock_Exchange_78gf221.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "London Stock Exchange 78gf221.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_05.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_05.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_05.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frankfurt Stock Exchange (Ank Kumar) 05.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_04.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_04.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_04.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frankfurt Stock Exchange (Ank Kumar) 04.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_08.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_08.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_08.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frankfurt Stock Exchange (Ank Kumar) 08.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frankfurt Stock Exchange (Ank Kumar) 03.jpg"
+   }
+  }
+ ],
+ "v2|fur auction warehouse": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Warehouse_of_Kopenhagen_Fur_%282%29.jpg/1280px-Warehouse_of_Kopenhagen_Fur_%282%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Vadeve ( talk ) 17:44, 13 February 2011 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warehouse_of_Kopenhagen_Fur_(2).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warehouse of Kopenhagen Fur (2).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Warehouse_of_Kopenhagen_Fur_%283%29.jpg/1280px-Warehouse_of_Kopenhagen_Fur_%283%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Vadeve ( talk ) 09:26, 15 February 2011 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warehouse_of_Kopenhagen_Fur_(3).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warehouse of Kopenhagen Fur (3).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mink_pelts_at_Kopenhagen_Fur_%281%29.jpg/1280px-Mink_pelts_at_Kopenhagen_Fur_%281%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Vadeve ( talk ) 20:11, 14 February 2011 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mink_pelts_at_Kopenhagen_Fur_(1).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Mink pelts at Kopenhagen Fur (1).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fox_pelts_at_Kopenhagen_Fur_%282%29.jpg/1280px-Fox_pelts_at_Kopenhagen_Fur_%282%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Vadeve ( talk ) 16:44, 14 February 2011 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fox_pelts_at_Kopenhagen_Fur_(2).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Fox pelts at Kopenhagen Fur (2).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fitch_pelts_at_Copenhagen_Fur_%282%29.jpg/1280px-Fitch_pelts_at_Copenhagen_Fur_%282%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Vadeve ( talk ) 18:10, 13 February 2011 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fitch_pelts_at_Copenhagen_Fur_(2).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Fitch pelts at Copenhagen Fur (2).jpg"
+   }
+  }
+ ],
+ "v2|kyiv city skyline": [
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_%288600769843%29.jpg/1280px-Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_%288600769843%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Jorge Láscar from Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_(8600769843).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Cathedral of the Dormition - Kiev Pechersk Lavra (8600769843).jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_%288600768875%29.jpg/1280px-Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_%288600768875%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Jorge Láscar from Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Dormition_-_Kiev_Pechersk_Lavra_(8600768875).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Cathedral of the Dormition - Kiev Pechersk Lavra (8600768875).jpg"
+   }
+  }
+ ]
 }
