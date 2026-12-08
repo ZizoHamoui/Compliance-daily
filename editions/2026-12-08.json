@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-08",
+ "lead_id": "9ffc018139b2",
+ "editor_note": "Foreign bribery is back in the headlines: the SEC's first FCPA case in two years, Bolloré's Paris trial over African ports, and Nvidia's search for a compliance chief under export-control scrutiny. Private-company fraud and EU AI-at-work fights round out the day.",
+ "bottom_line": [
+  {
+   "id": "9ffc018139b2",
+   "text": "The SEC settled its first FCPA case in two years: RR Donnelley pays $17.6 million over a Brazilian subsidiary's sales-agent scheme."
+  },
+  {
+   "id": "4b335b96be25",
+   "text": "Vincent Bolloré is on trial in Paris until 17 December over campaign services allegedly traded for Togo and Guinea port deals."
+  },
+  {
+   "id": "caede7fd0172",
+   "text": "Nvidia is hiring its first chief compliance officer, reporting to CEO Jensen Huang, amid congressional probes of AI chip diversion."
+  }
+ ],
+ "stat": {
+  "id": "9ffc018139b2",
+  "text": "$17.6 million: RR Donnelley's SEC settlement, the agency's first FCPA enforcement action in two years."
+ },
+ "podcast_brief": "## The day in one line\n\nForeign bribery dominates the day. The SEC brought its first FCPA case in two years, against a printer whose Brazilian unit used a sham sales agent. In Paris, Vincent Bolloré is on trial over port deals in Togo and Guinea. And Nvidia's search for its first chief compliance officer has raised a question every compliance leader knows well: who does the compliance chief really answer to?\n\n## Story 1 — SEC fines RR Donnelley $17.6 million in its first FCPA case in two years\n\n**The facts.**\n- On 3 December 2026 the SEC issued a settled cease-and-desist order against R.R. Donnelley & Sons, the Chicago marketing, packaging and printing company. The company pays $17,597,596: $13.04 million in disgorgement, about $1.56 million in prejudgment interest and a $3 million civil penalty.\n- Vendors were overpaid, part of the excess flowed to the shell agent, and the SEC says officials received cash, an apartment and a car.\n- The SEC found violations of the anti-bribery, books-and-records and internal accounting controls provisions of the Foreign Corrupt Practices Act. The company neither admitted nor denied the findings.\n- Compliance commentator Radical Compliance noted it is the SEC's first FCPA enforcement action in two years.\n- The conduct ran from 2010 to 2019 at a Brazilian subsidiary that printed standardised tests for INEP, an agency of Brazil's Ministry of Education. The subsidiary earned more than $13 million in net profit from those contracts.\n- According to the order, a local executive set up a shell company he controlled as a supposed sales agent, entitled to a 10% commission on all INEP business with no defined deliverables. No due diligence was done on it.\n- Red flags surfaced in 2011, 2012, 2015, 2016 and 2018, and the order says the company kept the relationships going despite FCPA warnings from internal and outside counsel. The subsidiary filed for bankruptcy liquidation in March 2019.\n\n**Background.**\n- The SEC's foreign-bribery docket went quiet after 2024, and many observers treated FCPA enforcement as largely paused. This case shows the books-and-records and internal-controls provisions are still being used.\n- The SEC credited cooperation: making staff available, sharing internal investigation findings, providing translated documents and presentations.\n- Remediation cited in the order includes a new global chief compliance officer, expanded expense monitoring, a larger internal audit team, updated anti-bribery policies and training, annual third-party FCPA testing and new vendor due diligence systems.\n- The order does not say whether the company self-reported.\n\n**Who's affected.**\n- Any company that sells to government agencies abroad through local agents or distributors, especially in education, publishing and printing, and public procurement more widely.\n- Compliance, internal audit and finance teams responsible for third-party onboarding and expense controls.\n\n**Why it matters.** This is a classic third-party bribery story: a sales agent with a fixed commission, no real work product and a link to a local executive. The striking detail is time. The order describes warning after warning across eight years that did not stop the relationship. It also shows that winding down a subsidiary does not close the exposure; the parent still paid back the profits years later.\n\n**How this comes up with a GC or CLO.** Many legal leaders have been asking whether FCPA risk still deserves the same budget. This case gives a concrete answer and a timeline: conduct that started in 2010 was resolved in late 2026. It will also come up when teams discuss what happens after red flags are raised but not acted on.\n\n**Questions a buyer might ask.**\n- How do companies show that red flags about an agent were investigated and closed, not just noted?\n- What does the SEC still expect from internal accounting controls now that FCPA enforcement has slowed?\n\n## Story 2 — Nvidia searches for its first chief compliance officer, reporting to Jensen Huang\n\n**The facts.**\n- Bloomberg reported on 7 December that Nvidia has hired a recruiter to find the company's first-ever chief compliance officer.\n- On 30 November Nvidia announced it was expanding its national security and export controls compliance programmes, with three new roles reporting directly to chief executive Jensen Huang: a chief compliance officer, a chief security officer and a vice president of global intelligence and national security.\n- Reuters reported that the compliance chief will report to Huang and the board, changing an earlier plan to route the role through a committee, and that Nvidia is considering external candidates.\n- Cloud providers outside the US that rent Nvidia chips must run \"Fleet Intelligence\", software the company says verifies chip location and authenticity across more than 100,000 chips.\n\n**Background.**\n- Congress is investigating alleged smuggling and diversion of Nvidia AI processors to China. Huang has said there is no evidence of diversion.\n- Huang left and returned to the company during a period of turmoil, and an independent board panel is still examining reports that foreign intelligence targeted him. Nvidia also created a board-level national security and export controls committee in November.\n- Compliance Week reported separately that a senior Justice Department official, Todd Blanche, defended Nvidia's compliance programme and placed the blame for chip diversion on third parties. We could not confirm the details of those remarks from free sources.\n\n**Who's affected.**\n- Semiconductor and technology companies subject to export controls, their distributors and cloud customers, and boards overseeing national-security risk.\n\n**Why it matters.** A company of Nvidia's size had no chief compliance officer until now, and the new role reports to the executive at the centre of the scrutiny. That makes compliance independence a public question rather than an internal design detail.\n\n**How this comes up with a GC or CLO.** Expect it in conversations about reporting lines and board access. It is also a vivid example of export-control risk moving from a trade team to the boardroom.\n\n**Questions a buyer might ask.**\n- Is a compliance chief who reports to the CEO independent enough for regulators?\n- How do companies prove resellers and cloud customers are not diverting controlled products?\n\n## Story 3 — Vincent Bolloré goes on trial in Paris over Togo and Guinea port bribery claims\n\n**The facts.**\n- French billionaire Vincent Bolloré, 74, went on trial before the Paris criminal court on 7 December; hearings are scheduled until 17 December.\n- He faces charges of corrupting a foreign public official in Togo between 2009 and 2011, and complicity in breach of trust in Togo and Guinea. Former group chief executive Gilles Alix and Havas international director Jean-Philippe Dorent are tried with him. Dorent denies the charges.\n- Investigating judges say Euro RSCG, then owned by Bolloré and now part of Havas, did campaign work in 2010 for Togo's Faure Gnassingbé and Guinea's Alpha Condé at below its value. Togo was billed about €100,000.\n- Around the same time, prosecutors say, the group's Lomé port concession was extended from 10 to 15 years, with tax benefits and permission for a third quay. In Guinea the case concerns the Conakry container terminal; some facts there are time-barred.\n\n**Background.**\n- The case began with a 2012 alert from France's financial intelligence unit. In 2021 the three men agreed a guilty-plea deal with a €375,000 fine, but the judge refused it. The company separately settled for €12 million.\n- Defence lawyers say a fair trial is impossible because the admissions from the rejected deal became public, and have gone to the European Court of Human Rights. Anticor and Sherpa are civil parties.\n\n**Who's affected.**\n- Companies operating ports, logistics, infrastructure and communications in Africa and other high-risk markets, and executives whose companies have already settled.\n\n**Why it matters.** The alleged bribe was not cash but discounted marketing services to a candidate. And a corporate settlement did not end personal exposure: a judge's refusal of a plea deal led to a public trial over conduct now 15 years old.\n\n**How this comes up with a GC or CLO.** It is a strong example when discussing in-kind benefits, political contributions and whether company resolutions protect individuals.\n\n**Questions a buyer might ask.**\n- Can marketing or consulting services to a politician count as a bribe?\n- Does a corporate settlement protect executives from prosecution?\n\n## Story 4 — SEC charges Uncle Nearest, its co-founders and former CFO over inflated revenue\n\n**The facts.**\n- The SEC charged Tennessee whiskey maker Uncle Nearest, co-founders Fawn and Keith Weaver and former CFO Michael Senzaki with raising more than $136 million from private investors by inflating revenue figures.\n\n**Background.**\n- The company was private, which shows the SEC's fraud rules still reach private fundraising.\n\n**Who's affected.**\n- Founders, finance chiefs and boards of privately funded companies.\n\n**Why it matters.** Personal charges against founders and a finance chief show that numbers given to investors carry individual liability.\n\n**How this comes up with a GC or CLO.** As an example of finance-function integrity and board oversight in a fast-growing private business.\n\n**Questions a buyer might ask.**\n- What controls stand behind the figures sent to investors?\n\n## Story 5 — OPM finalizes a form for federal employees to certify nondisclosure obligations\n\n**The facts.**\n- The Office of Personnel Management is finalizing an optional form federal agencies can use to have new and existing employees acknowledge and certify their nondisclosure obligations.\n\n**Background.**\n- Confidentiality pledges sit close to whistleblower law, which protects certain disclosures regardless of such agreements.\n\n**Who's affected.**\n- Federal agencies and contractors, and people who handle speak-up programmes.\n\n**Why it matters.** How confidentiality language treats protected disclosures is a recurring speak-up flashpoint, in government and in private employers' agreements.\n\n**How this comes up with a GC or CLO.** When teams discuss confidentiality agreements and whistleblower carve-outs.\n\n**Questions a buyer might ask.**\n- Do confidentiality certifications discourage reports to regulators?\n\n## Story 6 — EEOC adopts final rule on the federal-sector discrimination complaint process\n\n**The facts.**\n- The EEOC adopted a final rule changing how it oversees discrimination complaints by federal employees and job applicants under Title VII and related laws.\n\n**Background.**\n- The commission has been revising rules and guidance throughout 2026.\n\n**Who's affected.**\n- Federal agencies, their employees and applicants.\n\n**Why it matters.** Federal-sector process changes often signal the EEOC's wider thinking on investigations.\n\n**How this comes up with a GC or CLO.** As part of tracking where the EEOC is heading.\n\n**Questions a buyer might ask.**\n- Does this change how private-sector charges will be handled?\n\n## Story 7 — ESMA sanctions report places France's AMF among the toughest EU market regulators\n\n**The facts.**\n- After ESMA published its 2025 report on sanctions and administrative measures across the EU, France's AMF said the figures again place it among Europe's most demanding regulators.\n\n**Background.**\n- ESMA collects national regulators' enforcement data each year.\n\n**Who's affected.**\n- Investment firms, asset managers and listed companies in the EU.\n\n**Why it matters.** Large differences between national regulators mean the same misconduct can be punished very differently across the EU.\n\n**How this comes up with a GC or CLO.** In cross-border groups weighing where enforcement risk is highest.\n\n**Questions a buyer might ask.**\n- Which EU regulators impose the heaviest market sanctions?\n\n## Story 8 — France's AMF publishes a sector analysis of money-laundering and terrorist-financing risks\n\n**The facts.**\n- The AMF released a sector-level analysis of money-laundering and terrorist-financing risks, including in asset management.\n\n**Background.**\n- EU rules require supervisors to assess risks in the sectors they oversee.\n\n**Who's affected.**\n- Asset managers and other AMF-supervised firms.\n\n**Why it matters.** Supervisors' own risk maps become the yardstick for firms' AML risk assessments.\n\n**How this comes up with a GC or CLO.** When AML teams refresh their enterprise-wide risk assessment.\n\n**Questions a buyer might ask.**\n- Which asset-management activities does the regulator now see as highest risk?\n\n## Story 9 — Unions demand delay to the EU Quality Jobs Act over AI monitoring\n\n**The facts.**\n- Unions called for a delay to the EU's proposed Quality Jobs Act, warning it could allow very invasive AI monitoring of workers.\n\n**Background.**\n- AI use at work is already covered in part by the EU AI Act and GDPR.\n\n**Who's affected.**\n- Employers using AI to monitor or manage staff in the EU.\n\n**Why it matters.** Workplace monitoring is becoming a contested legislative fight, adding employment-law exposure to AI rules.\n\n**How this comes up with a GC or CLO.** When legal and HR leaders discuss monitoring tools and works-council consultations.\n\n**Questions a buyer might ask.**\n- How will EU law limit AI-based employee monitoring?\n\n## Story 10 — French regulators release PANAME, an open-source tool to test AI models for privacy leaks\n\n**The facts.**\n- France's CNIL, Inria, PEReN and ANSSI published the first version of PANAME, an open-source library to audit whether AI models memorise personal data, announced at an AI evaluation and security event on 7 December.\n\n**Background.**\n- European data protection authorities have debated whether trained models can contain personal data.\n\n**Who's affected.**\n- Companies training or deploying AI models in the EU.\n\n**Why it matters.** Regulators now have their own technical test for a GDPR question.\n\n**How this comes up with a GC or CLO.** In AI governance reviews of models trained on customer or employee data.\n\n**Questions a buyer might ask.**\n- Could a regulator test our models for memorised personal data?\n\n## Story 11 — 31 foreign nationals indicted in a $730 million ACA enrollment fraud scheme\n\n**The facts.**\n- Thirty-one foreign nationals were indicted in the Western District of Missouri over a conspiracy to defraud the federal government, health insurers, state insurance regulators and an online testing platform through Affordable Care Act enrollment.\n\n**Background.**\n- Enrollment fraud in subsidised health plans has been a Justice Department focus.\n\n**Who's affected.**\n- Insurers, brokers, enrollment platforms and licensing bodies.\n\n**Why it matters.** The scale points to weak identity and agent-licensing controls across the system.\n\n**How this comes up with a GC or CLO.** In healthcare and insurance conversations about agent oversight.\n\n**Questions a buyer might ask.**\n- How are brokers and agents verified?\n\n## Story 12 — Labor Department recovers $414,000 in back wages from an Oklahoma City jewelry retailer\n\n**The facts.**\n- The Labor Department recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers after finding minimum wage and overtime violations.\n\n**Background.**\n- The Wage and Hour Division continues routine investigations.\n\n**Who's affected.**\n- Retail and hourly-workforce employers.\n\n**Why it matters.** Wage-and-hour cases are a steady employment exposure, often triggered by worker complaints.\n\n**How this comes up with a GC or CLO.** As an example of how internal complaints become regulator cases.\n\n**Questions a buyer might ask.**\n- Are pay complaints tracked alongside other concerns?\n\n## Story 13 — Ukraine's allies vow to combat Russia's shadow fleet\n\n**The facts.**\n- Ukraine's allies pledged action against Russia's shadow fleet, vessels largely using third-country flags that emerged in 2022 to get around sanctions.\n\n**Background.**\n- Western sanctions and the oil price cap pushed Russian exports onto older, opaquely owned ships.\n\n**Who's affected.**\n- Shippers, insurers, commodity traders and banks.\n\n**Why it matters.** Maritime sanctions evasion remains a live third-party risk.\n\n**How this comes up with a GC or CLO.** In sanctions screening of vessels and counterparties.\n\n**Questions a buyer might ask.**\n- How do we screen vessel ownership and flag changes?\n\n## Story 14 — SEC charges an extradited Russian national in a $40 million fake CD scheme\n\n**The facts.**\n- The SEC charged Viacheslav Slabenko, a Russian national recently extradited to the US, over a long-running scheme using websites offering fake certificates of deposit.\n\n**Background.**\n- Impersonation of real banks online is a growing fraud pattern.\n\n**Who's affected.**\n- Banks and their customers.\n\n**Why it matters.** Fake-deposit sites keep brand impersonation on fraud teams' agendas.\n\n**How this comes up with a GC or CLO.** In financial-crime discussions about customer fraud.\n\n**Questions a buyer might ask.**\n- How quickly can impersonating sites be detected?\n",
+ "cards": [
+  {
+   "id": "9ffc018139b2",
+   "url": "https://www.radicalcompliance.com/2026/12/07/sec-fines-printer-17-6-million-on-fcpa-issues/",
+   "source": "Radical Compliance",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T16:28+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "SEC fines printer RR Donnelley $17.6 million on FCPA issues",
+   "summary": "The SEC filed its first FCPA enforcement action in two years, a $17.6 million settlement with specialty printer RR Donnelley over books-and-records violations at its Brazilian subsidiary.",
+   "impact": "The first SEC FCPA case since 2024 shows foreign-bribery enforcement is not dormant, and that subsidiary-level agent and accounting failures still reach the parent's books.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "printing press machine"
+  },
+  {
+   "id": "caede7fd0172",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "Nvidia searches outside for its first chief compliance officer, reporting to Jensen Huang",
+   "summary": "Nvidia is looking for its first chief compliance officer, one of three new roles reporting to CEO Jensen Huang, as Congress probes whether its AI chips are being diverted to China.",
+   "impact": "Where a new compliance chief reports, and who can fire them, has become a public governance question at one of the world's most valuable companies.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "rule",
+   "image_query": "Nvidia headquarters Santa Clara",
+   "source": "AI Briefing · Reuters via GV Wire",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nvidia_sign.jpg/1280px-Nvidia_sign.jpg",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T17:06+00:00",
+   "topic": "governance",
+   "storyline": "nvidia-ceo-board-probe",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Will Buckner",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Nvidia sign.jpg"
+   }
+  },
+  {
+   "id": "4b335b96be25",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "Vincent Bolloré goes on trial in Paris over Togo and Guinea port bribery claims",
+   "summary": "French billionaire Vincent Bolloré and two former executives are on trial in Paris until 17 December, accused of trading cheap election campaign services for port concessions in Togo and Guinea.",
+   "impact": "The case shows how marketing or consulting services given to politicians can be treated as bribes, and how a rejected plea deal can leave executives facing open trial years later.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Port of Lomé container terminal",
+   "source": "AI Briefing · Billionaires.Africa",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Port_de_Lom%C3%A9_02.jpg/1280px-Port_de_Lom%C3%A9_02.jpg",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-07T00:00+00:00",
+   "topic": "anti_bribery",
+   "storyline": "bollore-african-ports-trial",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Adoscam",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Port_de_Lom%C3%A9_02.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Port de Lomé 02.jpg"
+   }
+  },
+  {
+   "id": "0d9496c758b2",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T17:09+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lincoln_Heritage_Scenic_Highway_-_Bourbon_Barrels_in_a_Local_Warehouse_-_NARA_-_7720083.jpg/1280px-Lincoln_Heritage_Scenic_Highway_-_Bourbon_Barrels_in_a_Local_Warehouse_-_NARA_-_7720083.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Unknown author Unknown author or not provided",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Bourbon_Barrels_in_a_Local_Warehouse_-_NARA_-_7720083.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Lincoln Heritage Scenic Highway - Bourbon Barrels in a Local Warehouse - NARA - 7720083.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "SEC charges Uncle Nearest, its co-founders and former CFO over inflated revenue",
+   "summary": "The SEC charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki and Tennessee whiskey company Uncle Nearest with fraudulently raising more than $136 million from private investors by inflating revenue.",
+   "impact": "Private companies are not outside the SEC's reach: inflated figures given to private investors can bring fraud charges against founders and finance chiefs personally.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "whiskey barrels warehouse"
+  },
+  {
+   "id": "6a579d119463",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24894/acknowledgment-and-certification-of-federal-employee-nondisclosure-obligations",
+   "source": "Federal Register",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/U.S._Office_of_Personnel_Management_-_Theodore_Roosevelt_Federal_Building_%2855267117485%29.jpg/1280px-U.S._Office_of_Personnel_Management_-_Theodore_Roosevelt_Federal_Building_%2855267117485%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:U.S._Office_of_Personnel_Management_-_Theodore_Roosevelt_Federal_Building_(55267117485).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "U.S. Office of Personnel Management - Theodore Roosevelt Federal Building (55267117485).jpg"
+   },
+   "tier": "official",
+   "topic": "whistleblowing",
+   "kind": "link",
+   "title": "OPM finalizes form for federal employees to certify nondisclosure obligations",
+   "summary": "The Office of Personnel Management is finalizing an optional form federal agencies can use to have new and existing employees acknowledge and certify their nondisclosure obligations.",
+   "impact": "Formal confidentiality certifications sit close to whistleblower protections, and how the wording treats protected disclosures will be watched by speak-up advocates.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "rule",
+   "image_query": "Theodore Roosevelt Federal Building"
+  },
+  {
+   "id": "5c7c52d21a8a",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "EEOC adopts final rule changing the federal-sector discrimination complaint process",
+   "summary": "The EEOC adopted a final rule to change how it oversees the workplace discrimination complaint process for federal employees and job applicants under Title VII and other federal statutes.",
+   "impact": "Changes to how complaints are processed in the federal workforce often preview the EEOC's wider approach to investigations and remedies under the current commission.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "EEOC headquarters Washington"
+  },
+  {
+   "id": "8f8b13937364",
+   "url": "https://www.amf-france.org/fr/actualites-publications/actualites/publication-du-rapport-2025-de-lesma-sur-les-sanctions-et-mesures-administratives-lamf-affirme?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-07T15:38+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "ESMA's 2025 sanctions report places France's AMF among the toughest EU market regulators",
+   "summary": "Following ESMA's 2025 report on administrative sanctions and measures across the EU, France's AMF says the data again place it among Europe's most demanding regulators.",
+   "impact": "Wide gaps between national regulators' penalty records mean the same market misconduct can cost very differently depending on where in the EU it is sanctioned.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "La Défense business district"
+  },
+  {
+   "id": "3b98626a6367",
+   "url": "https://www.amf-france.org/fr/actualites-publications/publications/rapports-etudes-et-analyses/analyse-sectorielle-des-risques-de-blanchiment-de-capitaux-et-de-financement-du-terrorisme-1?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-07T08:54+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg/1280px-Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "JLPC",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Paris Palais Brongniart détail 2012.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "France's AMF publishes sector analysis of money-laundering and terrorist-financing risks",
+   "summary": "The AMF published a sectoral analysis of money-laundering and terrorist-financing risks, covering asset management among the sectors it supervises.",
+   "impact": "Supervisors' own sector risk assessments set the baseline examiners use, so firms' AML risk assessments are increasingly measured against them.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "Palais Brongniart Paris"
+  },
+  {
+   "id": "9f8557f0eb47",
+   "url": "https://www.rapporteur.com/news/unions-demand-delay-to-unacceptable-eu-job-law/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-07T03:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/European_Parliament_Library_-_Brussels_Reading_Room_1.jpg/1280px-European_Parliament_Library_-_Brussels_Reading_Room_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Frontifugg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_Library_-_Brussels_Reading_Room_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament Library - Brussels Reading Room 1.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "Unions demand delay to 'unacceptable' EU Quality Jobs Act over AI monitoring",
+   "summary": "Unions are calling for a delay to the EU's proposed Quality Jobs Act, warning it could expose workers to very invasive forms of AI monitoring.",
+   "impact": "Workplace AI monitoring is becoming a contested EU legislative issue, adding employment-law exposure to the AI Act obligations employers already track.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "European Parliament Brussels"
+  },
+  {
+   "id": "18f6393a6102",
+   "url": "https://www.cnil.fr/fr/paname",
+   "source": "CNIL (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Skyline_in_Paris%2C_12_July_2017.jpg/1280px-Skyline_in_Paris%2C_12_July_2017.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christer Gundersen",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_in_Paris,_12_July_2017.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Skyline in Paris, 12 July 2017.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "CNIL, Inria, PEReN and ANSSI release PANAME, an open-source tool to test AI models for privacy leaks",
+   "summary": "France's CNIL, Inria, PEReN and ANSSI published PANAME, an open-source library for auditing whether AI models have memorised personal data, launched at an AI evaluation and security day on 7 December.",
+   "impact": "Regulators building their own tests for AI memorisation signals that GDPR scrutiny of trained models is moving from principle to technical checks.",
+   "industries": [
+    "tech",
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Paris server room"
+  },
+  {
+   "id": "ee05fefa1aa5",
+   "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Richard_Bolling_Federal_Building_and_Federal_Courthouse%2C_Kansas_City%2C_Missouri_%2844441256054%29.jpg/1280px-Richard_Bolling_Federal_Building_and_Federal_Courthouse%2C_Kansas_City%2C_Missouri_%2844441256054%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Richard_Bolling_Federal_Building_and_Federal_Courthouse,_Kansas_City,_Missouri_(44441256054).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Richard Bolling Federal Building and Federal Courthouse, Kansas City, Missouri (44441256054).jpg"
+   },
+   "tier": "official",
+   "topic": "false_claims",
+   "kind": "link",
+   "title": "31 foreign nationals indicted in $730 million ACA enrollment fraud scheme",
+   "summary": "Thirty-one foreign nationals were indicted in the Western District of Missouri over a conspiracy to defraud the federal government, health insurers, state insurance regulators and an online testing platform in ACA enrollment.",
+   "impact": "Enrollment fraud at this scale puts pressure on insurers, brokers and enrollment platforms to show their agent and identity controls work.",
+   "industries": [
+    "healthcare",
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Kansas City federal courthouse"
+  },
+  {
+   "id": "773860c2a7d0",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
+   "source": "U.S. Department of Labor",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Oklahoma_City_Skyline_at_night%2C_far.jpg/1280px-Oklahoma_City_Skyline_at_night%2C_far.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Spatms",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oklahoma_City_Skyline_at_night,_far.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Oklahoma City Skyline at night, far.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Labor Department recovers $414,000 in back wages from Oklahoma City jewelry retailer",
+   "summary": "The Labor Department recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers after finding violations of federal minimum wage and overtime laws.",
+   "impact": "Wage-and-hour findings remain a steady source of employment exposure, and recoveries for more than 100 workers often begin with employee complaints.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Oklahoma City skyline"
+  },
+  {
+   "id": "185d01101c34",
+   "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-04T15:13+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Oil_Tanker_in_North_Sea_3928.jpg/1280px-Oil_Tanker_in_North_Sea_3928.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ImagePerson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_in_North_Sea_3928.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Oil Tanker in North Sea 3928.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Ukraine's allies vow to combat Russia's shadow fleet",
+   "summary": "Ukraine's allies pledged to act against Russia's shadow fleet, the vessels that largely use third-country flags and emerged in 2022 as Moscow sought to get around sanctions.",
+   "impact": "Shadow-fleet pressure keeps maritime sanctions evasion a live third-party risk for shippers, insurers, traders and the banks financing them.",
+   "industries": [
+    "financial_services",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "oil tanker at sea"
+  },
+  {
+   "id": "dfee031c8b38",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07T17:58+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "SEC charges extradited Russian national in $40 million fake CD investment scheme",
+   "summary": "The SEC charged Viacheslav Slabenko, a Russian national recently extradited to the United States, over his alleged role in a long-running scheme using websites that offered fake certificates of deposit.",
+   "impact": "Fake-deposit websites that imitate real banks keep impersonation fraud on the agenda for financial institutions' fraud and brand-protection teams.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "bank building facade"
+  }
+ ],
+ "storylines": {
+  "bollore-african-ports-trial": "Vincent Bolloré's African ports corruption trial"
+ },
+ "briefings": {
+  "caede7fd0172": {
+   "headline": "Nvidia searches outside for its first chief compliance officer, reporting to Jensen Huang",
+   "dek": "The chipmaker's new compliance, security and national-security posts all report to its CEO, as Congress examines alleged diversion of AI chips to China.",
+   "body_md": "Nvidia is searching outside the company for its first chief compliance officer, part of a set of new executive roles announced at the end of November as US lawmakers press the chipmaker over whether its most advanced AI processors are reaching China.\n\nOn 30 November Nvidia said it was expanding its national security and export controls compliance programmes. Three new posts will report directly to chief executive Jensen Huang: a chief compliance officer, a chief security officer and a vice president of global intelligence and national security. Reuters, as carried by GV Wire, reported that the compliance chief will report to Huang and the board, a change from an earlier plan to route the role through a committee, and that Nvidia is evaluating external candidates. Earlier in November the company created a board-level committee to oversee national security and export controls.\n\nNvidia says the programme will run across customer, partner, sales, operations and finance teams worldwide. According to Tom's Hardware, cloud providers outside the US that rent its chips must deploy \"Fleet Intelligence\", software that verifies where chips are and whether they are genuine; Nvidia says it tracks more than 100,000 chips. The company says it does not put hidden tracking devices in its products.\n\n### Background\nThe moves come amid House and Senate inquiries into alleged smuggling and diversion of Nvidia GPUs, and after a period of turmoil in which Huang left and returned to the company while an independent panel examines reports that foreign intelligence targeted him. Huang has said there is no evidence of chip diversion. S&P Global Ratings has warned of a possible downgrade, citing leadership succession, tighter export controls and the diversion allegations.\n\nThe reporting line has drawn criticism. One governance expert quoted by Reuters said the real test is who has authority to \"hire, fire and determine compensation\". A Notre Dame professor called the role likely more ceremonial than substantive.\n\n### What this means for legal and compliance leaders\nNvidia's case puts the independence of the compliance function, normally an internal design question, into public view. US enforcement guidance has long asked whether compliance has autonomy, resources and direct access to the board; a compliance chief who reports to the chief executive at the centre of the scrutiny will be judged against that standard. The episode also shows export controls moving from a trade-team issue to a board-level risk, with customer-location verification becoming part of the control environment.\n\n### Questions you may hear\n- Is a chief compliance officer who reports to the CEO, rather than the board, independent enough to satisfy regulators?\n- How do companies show that third parties and resellers are not diverting controlled products?\n- What does board oversight of export-control risk look like in practice?",
+   "sources": [
+    {
+     "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "publisher": "GV Wire (Reuters)",
+     "url": "https://gvwire.com/2026/11/30/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+    },
+    {
+     "title": "Nvidia announces expanded national security and export controls compliance programs",
+     "publisher": "Tom's Hardware",
+     "url": "https://tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo"
+    }
+   ],
+   "prompted_by": {
+    "title": "Nvidia Hires Recruiter to Find Firm’s First-Ever Chief Compliance Officer",
+    "publisher": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN0ZhV0ZMeDRpOFdEaTVxb0tWVmRqOExuSk9tTzV0ZDFWNWFORWxfZTFUS1M5THlhYTZRUDJIUVBoVlkxNWRQU0xQeXhqU24xUDFpT2J0V2N1a1ZmckF0Q09pa1g0OThFVWljdEF6QUVMSnBBUWJMWVVrbEQ5Q2JicE02TWxKRFJ5TzgxOXEwUnNSNk9jenBFUDZJZVpDQVFZeUY5RWMweDM4X3NjenZ2b1hGMnhwcHpBZlZPQ1o0RTBZeTYyNDlz?oc=5"
+   }
+  },
+  "4b335b96be25": {
+   "headline": "Vincent Bolloré goes on trial in Paris over Togo and Guinea port bribery claims",
+   "dek": "Prosecutors say discounted campaign work for two West African presidents helped the Bolloré group secure port concessions.",
+   "body_md": "French billionaire Vincent Bolloré went on trial in Paris on 7 December, accused of helping his group win port business in West Africa by giving cut-price election campaign services to two presidents. The hearings before the Paris criminal court are scheduled to run until 17 December.\n\nBolloré, 74, faces charges of corrupting a foreign public official in Togo between 2009 and 2011 and complicity in breach of trust in Togo and Guinea. Two others are tried with him: Gilles Alix, a former chief executive of the Bolloré group, and Jean-Philippe Dorent, an international director at the communications group Havas, who denies the charges. For corruption, the maximum penalty is ten years in prison.\n\n### The allegations\nInvestigating judges say Euro RSCG, then owned by Bolloré and now part of Havas, provided communications work for the 2010 campaigns of Togo's Faure Gnassingbé and Guinea's Alpha Condé, including posters, press relations and interview preparation, at below its true value. Togo was billed about €100,000. Around the same time, prosecutors say, the group's Lomé port concession was extended from 10 to 15 years, it received tax benefits and it won the right to build a third quay. In Conakry, the investigation concerns the award of the container terminal after a competitor that had won the tender was excluded; some of those facts are time-barred.\n\n### A long road to court\nThe case began with an April 2012 alert from France's financial intelligence unit, and a judicial investigation opened in 2013. In 2021 Bolloré, Alix and Dorent agreed to a guilty-plea procedure with a €375,000 fine, but the judge refused to approve it; the company separately settled for €12 million. Judges ordered the trial in March 2026. Defence lawyers argue a fair trial is now impossible because the admissions made for the rejected plea deal became public, and they have taken that complaint to the European Court of Human Rights. France's top court rejected a request to move the case in July. Anti-corruption groups Anticor and Sherpa are civil parties.\n\n### What this means for legal and compliance leaders\nThe case is a reminder that bribery does not require cash: discounted services to a candidate or official can be the \"advantage\" prosecutors pursue. It also shows the limits of negotiated outcomes for individuals. A company resolution did not end personal exposure, and a judge's refusal of a plea deal turned an expected settlement into a public trial more than a decade after the conduct.\n\n### Questions you may hear\n- Can marketing, consulting or in-kind services to a politician be treated as a bribe?\n- Does a corporate settlement protect executives from prosecution?\n- How do French courts treat plea deals and corporate settlements in foreign-bribery cases?",
+   "sources": [
+    {
+     "title": "French billionaire Vincent Bolloré goes on trial over Togo port bribery charges",
+     "publisher": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/06/french-billionaire-vincent-bollore-goes-on-trial-over-togo-port-bribery-charges/"
+    },
+    {
+     "title": "Procès Bolloré jugé à Paris dès lundi dans l'affaire des ports africains",
+     "publisher": "AFP via stephanelarue.com",
+     "url": "https://stephanelarue.com/proces-bollore-juge-a-paris-des-lundi-dans-laffaire-des-ports-africains/"
+    },
+    {
+     "title": "French tycoon Vincent Bolloré to stand trial in African ports corruption case",
+     "publisher": "Africanews",
+     "url": "https://www.africanews.com/2026/03/20/french-tycoon-vincent-bollore-to-stand-trial-in-african-ports-corruption-case/"
+    }
+   ],
+   "prompted_by": {
+    "title": "Shipping billionaire Bolloré begins trial over Togo, Guinea bribery claims",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/article/shipping-billionaire-bollore-begins-trial-over-togo-guinea-bribery-claims"
+   }
+  }
+ }
+}
