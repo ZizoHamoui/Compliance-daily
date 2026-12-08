@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T12:32:56+00:00",
+ "count": 30,
+ "by_region": {
+  "US": 9,
+  "EU": 15
+ },
+ "paywalled": 6,
+ "items": [
+  {
+   "id": "5c7c52d21a8a",
+   "title": "EEOC Adopts Final Rule to Improve Workplace Discrimination Complaint Process for Federal Employees and Applicants",
+   "snippet": "WASHINGTON — Under Title VII of the Civil Rights Act of 1964 and other federal employment discrimination statutes, the U.S. Equal Employment Opportunity Commission (EEOC) oversees the workplace discrimination complaint process for federal employees and applicants. Today, the…",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 20.48,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "9ffc018139b2",
+   "title": "SEC Fines Printer $17.6 Million on FCPA Issues",
+   "snippet": "Miracles never cease! The Securities and Exchange Commission filed its first FCPA enforcement action in two years last week, a $17.6 million settlement with speciality printer RR Donnelley for books-and-records violations that happened at its Brazilian subsidiary in the 2010s.…",
+   "url": "https://www.radicalcompliance.com/2026/12/07/sec-fines-printer-17-6-million-on-fcpa-issues/",
+   "paywall_url": "",
+   "source": "Radical Compliance",
+   "source_id": "radical",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T16:28+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "anti_bribery"
+   ],
+   "score": 14.82,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "773860c2a7d0",
+   "title": "US Department of Labor recovers $414K in back wages for 110 employees denied full pay by Oklahoma City-based jewelry retailer",
+   "snippet": "OKLAHOMA CITY – The U.S. Department of Labor has recovered $414,072 in back wages for 110 employees of Huntington Fine Jewelers Inc. after an investigation found the retailer violated federal minimum wage and overtime laws. The department’s Wage and Hour Division investigated…",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261207",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 13.95,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "dfee031c8b38",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "snippet": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "paywall_url": "",
+   "source": "U.S. SEC",
+   "source_id": "sec-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T17:58+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 13.48,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Courthouse_Polk_County_Texas.jpg/1280px-Courthouse_Polk_County_Texas.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jim Evans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Courthouse_Polk_County_Texas.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Courthouse Polk County Texas.jpg"
+   }
+  },
+  {
+   "id": "0d9496c758b2",
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "snippet": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "paywall_url": "",
+   "source": "U.S. SEC",
+   "source_id": "sec-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T17:09+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 13.48,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg/1280px-Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Huggums537",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hall_County_Courthouse_Memphis,_Texas,_United_States.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Hall County Courthouse Memphis, Texas, United States.jpg"
+   }
+  },
+  {
+   "id": "6a579d119463",
+   "title": "Acknowledgment and Certification of Federal Employee Nondisclosure Obligations",
+   "snippet": "The Office of Personnel Management (OPM) is finalizing an Optional Form (referred to interchangeably as the \"Form\" or \"Certification\") that Federal agencies may use to have new and existing employees acknowledge and certify their nondisclosure obligations. The Form expressly…",
+   "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24894/acknowledgment-and-certification-of-federal-employee-nondisclosure-obligations",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T05:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 8.6,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   }
+  },
+  {
+   "id": "8f8b13937364",
+   "title": "Publication du rapport 2025 de l'ESMA sur les sanctions et mesures administratives : l'AMF affirme à nouveau sa place parmi les régulateurs les plus exigeants",
+   "snippet": "Actualité Sanctions & transactions Europe & international Publication du rapport 2025 de l'ESMA sur les sanctions et mesures administratives : l'AMF affirme à nouveau sa place parmi les régulateurs les plus exigeants",
+   "url": "https://www.amf-france.org/fr/actualites-publications/actualites/publication-du-rapport-2025-de-lesma-sur-les-sanctions-et-mesures-administratives-lamf-affirme?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "paywall_url": "",
+   "source": "AMF (France)",
+   "source_id": "amf-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-07T15:38+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 8.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   }
+  },
+  {
+   "id": "3b98626a6367",
+   "title": "Analyse sectorielle des risques de blanchiment de capitaux et de financement du terrorisme",
+   "snippet": "Rapport / étude Lutte anti blanchiment Gestion d'actifs Analyse sectorielle des risques de blanchiment de capitaux et de financement du terrorisme",
+   "url": "https://www.amf-france.org/fr/actualites-publications/publications/rapports-etudes-et-analyses/analyse-sectorielle-des-risques-de-blanchiment-de-capitaux-et-de-financement-du-terrorisme-1?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "paywall_url": "",
+   "source": "AMF (France)",
+   "source_id": "amf-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-07T08:54+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 8.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Towards_Nanterre_%40_Grande_Arche_%40_La_D%C3%A9fense_%40_Paris_%2835053726941%29.jpg/1280px-Towards_Nanterre_%40_Grande_Arche_%40_La_D%C3%A9fense_%40_Paris_%2835053726941%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Guilhem Vellut from Paris, France",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Towards_Nanterre_@_Grande_Arche_@_La_D%C3%A9fense_@_Paris_(35053726941).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Towards Nanterre @ Grande Arche @ La Défense @ Paris (35053726941).jpg"
+   }
+  },
+  {
+   "id": "b4b73f058596",
+   "title": "AI and codebreaking: Europe’s race against the clock",
+   "snippet": "As AI accelerates codebreaking research, Europe must urgently replace today’s encryption",
+   "url": "https://www.rapporteur.com/opinion/ai-and-codebreaking-europes-race-against-the-clock/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "9b8e9b3b4ef5",
+   "title": "THE HACK: EU rules for workplace ‘brain data’",
+   "snippet": "In today's edition: Product Act, AI agents, space law",
+   "url": "https://www.rapporteur.com/news/the-hack-eu-rules-for-workplace-brain-data/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T09:08+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "cybersecurity",
+    "ai_governance"
+   ],
+   "score": 6.57,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Corner_view_of_desks%2C_office%2C_Mary_McLeod_Bethune_Council_House_NHS.jpg/1280px-Corner_view_of_desks%2C_office%2C_Mary_McLeod_Bethune_Council_House_NHS.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ser Amantio di Nicolao",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corner_view_of_desks,_office,_Mary_McLeod_Bethune_Council_House_NHS.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Corner view of desks, office, Mary McLeod Bethune Council House NHS.jpg"
+   }
+  },
+  {
+   "id": "1f18ec410ea2",
+   "title": "EU to combat AI-generated antisemitism",
+   "snippet": "Hate spreads quickly – but so can hope, says Ursula von der Leyen",
+   "url": "https://www.rapporteur.com/news/eu-to-combat-ai-generated-antisemitism/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T09:30+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "67d7e5f855b2",
+   "title": "NATO taking AI encryption risk ‘very seriously’: Rutte",
+   "snippet": "US security agencies last week called for rapid upgrades to encryption systems",
+   "url": "https://www.rapporteur.com/news/nato-taking-ai-encryption-risk-very-seriously-rutte/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T16:50+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christopher Bowns",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Virginia Tech - data center.jpg"
+   }
+  },
+  {
+   "id": "e0132a40cd93",
+   "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+   "snippet": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
+   "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims",
+    "enforcement"
+   ],
+   "score": 3.89,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "ee05fefa1aa5",
+   "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+   "snippet": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company.",
+   "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims"
+   ],
+   "score": 2.88,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   }
+  },
+  {
+   "id": "fccaf28d5e51",
+   "title": "US Department of Labor, IRS, Pension Benefit Guaranty Corp. release information for annual benefits plan report/return filings",
+   "snippet": "WASHINGTON – The U.S. Department of Labor today announced that its Employee Benefits Security Administration joined the Internal Revenue Service and Pension Benefit Guaranty Corp. in releasing informational copies of the 2026 Form 5500, Form 5500-SF, IRS Form 5500-EZ, IRS Form…",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 2.42,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(55256126078).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (55256126078).jpg"
+   }
+  },
+  {
+   "id": "cc74cf6f9a9e",
+   "title": "THE HACK: Estonia urges quantum safe digital wallets",
+   "snippet": "In today's edition: merger rules, Meta’s Muse, CSAR trilogue",
+   "url": "https://www.rapporteur.com/news/the-hack-estonia-urges-quantum-safe-digital-wallets/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T07:38+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "139 Server Room 01.jpg"
+   }
+  },
+  {
+   "id": "3f18fd0feee5",
+   "title": "Flip by China averts UN climate science shutdown",
+   "snippet": "Timeline for publication of key IPCC reports remains undecided, however",
+   "url": "https://www.rapporteur.com/news/flip-by-china-averts-un-climate-science-shutdown/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-04T13:45+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg/1280px-Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg"
+   }
+  },
+  {
+   "id": "c828962c8ffb",
+   "title": "US intervention sinks deal to slash global shipping emissions",
+   "snippet": "Talks in London end with last year's provisional net-zero deal dead in the water",
+   "url": "https://www.rapporteur.com/news/us-intervention-sinks-deal-to-slash-global-shipping-emissions/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-04T13:09+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Afsluitdijk_-_wind_turbines.jpg/1280px-Afsluitdijk_-_wind_turbines.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Denkrahm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_-_wind_turbines.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Afsluitdijk - wind turbines.jpg"
+   }
+  },
+  {
+   "id": "9f8557f0eb47",
+   "title": "Unions demand delay to ‘unacceptable’ EU job law",
+   "snippet": "Quality Jobs Act could subject workers to ‘very invasive’ forms of AI monitoring",
+   "url": "https://www.rapporteur.com/news/unions-demand-delay-to-unacceptable-eu-job-law/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 1.76,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Data_center_roof.jpg/1280px-Data_center_roof.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Data center roof.jpg"
+   }
+  },
+  {
+   "id": "03d71afe5b8c",
+   "title": "Press release - MEPs reshape Commission plan for EU carbon market after 2030",
+   "snippet": "On Monday, Parliament’s Environment Committee backed EU emissions trading system reform to strengthen EU competitiveness and deliver on the 2040 climate target. Committee on the Environment, Public Health and Food Safety Source : © European Union, 2026 - EP",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/",
+   "paywall_url": "",
+   "source": "European Parliament",
+   "source_id": "ep-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T18:33+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 1.6,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/1280px-European_Parliament_building_Brussels_3.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament building Brussels 3.jpg"
+   }
+  },
+  {
+   "id": "185d01101c34",
+   "title": "Ukraine’s allies vow to combat Russia’s shadow fleet",
+   "snippet": "The vessels, largely using the flags of third countries, emerged in 2022 as Moscow sought to overcome sanctions",
+   "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-04T15:13+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 1.6,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   }
+  },
+  {
+   "id": "18f6393a6102",
+   "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "snippet": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les…",
+   "url": "https://www.cnil.fr/fr/paname",
+   "paywall_url": "",
+   "source": "CNIL (France)",
+   "source_id": "cnil-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 1.17,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Skyline_in_Paris%2C_12_July_2017.jpg/1280px-Skyline_in_Paris%2C_12_July_2017.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christer Gundersen",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_in_Paris,_12_July_2017.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Skyline in Paris, 12 July 2017.jpg"
+   }
+  },
+  {
+   "id": "28ff254c7b8a",
+   "title": "Capitals set to reject EU carbon levy on medium-haul flights",
+   "snippet": "Compromise proposal on ETS reform would also exempt 43% of factories from conditions linked to free emissions allowances",
+   "url": "https://www.rapporteur.com/news/capitals-set-to-reject-eu-carbon-levy-on-medium-haul-flights/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T10:34+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 0.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Barn_wind_turbines_0504.jpg/1280px-Barn_wind_turbines_0504.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dori",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Barn_wind_turbines_0504.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Barn wind turbines 0504.jpg"
+   }
+  },
+  {
+   "id": "296b5e09781b",
+   "title": "EXCLUSIVE: Costa floats dropping ETS tax from new EU budget",
+   "snippet": "The controversial carbon emissions tax is opposed by countries including Poland and Italy",
+   "url": "https://www.rapporteur.com/news/exclusive-costa-floats-dropping-ets-tax-from-new-eu-budget/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T18:41+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 0.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Wind_Turbines_and_Power_Lines%2C_East_Sussex%2C_England_-_April_2009.jpg/1280px-Wind_Turbines_and_Power_Lines%2C_East_Sussex%2C_England_-_April_2009.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_Turbines_and_Power_Lines,_East_Sussex,_England_-_April_2009.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind Turbines and Power Lines, East Sussex, England - April 2009.jpg"
+   }
+  },
+  {
+   "id": "caede7fd0172",
+   "title": "Nvidia Hires Recruiter to Find Firm’s First-Ever Chief Compliance Officer",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN0ZhV0ZMeDRpOFdEaTVxb0tWVmRqOExuSk9tTzV0ZDFWNWFORWxfZTFUS1M5THlhYTZRUDJIUVBoVlkxNWRQU0xQeXhqU24xUDFpT2J0V2N1a1ZmckF0Q09pa1g0OThFVWljdEF6QUVMSnBBUWJMWVVrbEQ5Q2JicE02TWxKRFJ5TzgxOXEwUnNSNk9jenBFUDZJZVpDQVFZeUY5RWMweDM4X3NjenZ2b1hGMnhwcHpBZlZPQ1o0RTBZeTYyNDlz?oc=5",
+   "source": "Bloomberg.com",
+   "source_id": "gn-tprm",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T17:06+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 17.5,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "fc5e414eabf5",
+   "title": "Blanche defends Nvidia compliance program, blames third parties for chip diversion",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/technology/blanche-defends-nvidia-compliance-program-blames-third-parties-for-chip-diversion/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T22:53+00:00",
+   "topic": "enforcement_policy",
+   "tags": [
+    "enforcement_policy",
+    "governance"
+   ],
+   "score": 15.5,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "ed59efdb8ec9",
+   "title": "SEC Strikes First FCPA Settlement Since 2024 With Illinois Printing Company",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFVhTThnUElwNjZxOWVkYlhUZVU3YWJWRlJta0h6U2Vadm9ZMFp5WlFaVjVKV0ctWEZnSVdGMEpwTDJ5YXRyQ3cwNVE3Zk9URkpmRXY2RGlYdERGMWlDQzBkdDRNanV5b0lUYi1TdUl4QzFyVEhsQTdVTHZTZ240cXY2WTFHUXo5SjlCbTYxSjF1eDFncHdHdjRvVnlLRkQ4Vmh2SDRObzN5clZGNUpWM09R?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-tprm",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T20:45+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "anti_bribery"
+   ],
+   "score": 12.96,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "6b51db82dc2e",
+   "title": "Justices Won't Review Rejection Of Tax Whistleblower Claims",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFFEbk1iM2k3S2VhYUIzMy01eFdMa3NtSFlhaWtiMk4xcXZRZjJTV1NUbEowNlR2SjJNaTJmWVp6cnp2eE5TOUVsbUtZNl8zOVI2ZVVkTU9nT1lWcXZwQVpLdUxSWVpQMTdnZlZBTzdRZXBIdmVsUTZ1NjJOdnM3WEFiY1FrcHpPREhDN21CcDgwX2gyTG9kNWl6Y19BMnc3cml2aUxOZFRnQWRzUGpkbVBqZzcwUm1aV0Y2SGhn0gFoQVVfeXFMTUhxVkZRVkhUVk1uVEFNQmNLdGZGcUF5ellzWGxMVkl4bF9kWGRETk9kWnRsVXpxbzhTcGFMSi1vWnVYSHdOZ2FFMW83NjRTdlhWSEhJSmhfbE92V1dVXzZrLXJDbHVZSmE?oc=5",
+   "source": "Law360",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T23:02+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 12.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "4b335b96be25",
+   "title": "Shipping billionaire Bolloré begins trial over Togo, Guinea bribery claims",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/shipping-billionaire-bollore-begins-trial-over-togo-guinea-bribery-claims",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T15:53+00:00",
+   "topic": "anti_bribery",
+   "tags": [
+    "anti_bribery",
+    "enforcement"
+   ],
+   "score": 10.44,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "5f5d2198954e",
+   "title": "Supreme Court Denies TMX Petitions Over $52M Pa. Fine",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSERjRnV3QnhiRE5ndDN1amlsUFdlb3BYdnRFVUtXdzVKbHEzTUMtV1VDRUZqRGRfUUdnLW10Rm1xV19WM0NlM0hhUzNLTlZ0LTJxVnJSRGR3N0s4V200WE1zQ1FEWXVDaG5wYjA5WTJTaXdXbXVuR2Frclo2Y1ZLLVhuS09ILXZKdm9xMllTb3BEMTh1NzJxbXVfTFZzSHAyWTEzNnFRajV5NDRwTW9v0gFWQVVfeXFMT280OWhLY1haMk9nbW5Iakt4cmlXX3R0QlZIVHA5TnpHWWNuWGl3anRMQnU3N0JxSHh5d0FfMlpqRmN2Q3BvcnY0OXJlaUIwVjJwd0ZocVE?oc=5",
+   "source": "Law360",
+   "source_id": "gn-ca",
+   "region": "CA",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T15:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 9.6,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
