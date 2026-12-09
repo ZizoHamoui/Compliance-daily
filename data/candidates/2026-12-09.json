@@ -1,0 +1,1239 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T12:32:52+00:00",
+ "count": 45,
+ "by_region": {
+  "US": 16,
+  "EU": 17,
+  "CA": 4
+ },
+ "paywalled": 8,
+ "items": [
+  {
+   "id": "9c9b8bd65d1b",
+   "title": "Smithfield Foods to Pay $225,000 to Settle EEOC Age Discrimination Lawsuit",
+   "snippet": "ATLANTA — Smithfield Foods, Inc. and Smithfield Fresh Meats Sales Corporation, a Smithfield, Virginia-based pork processing business, will pay $225,000 and furnish other equitable relief to settle an age discrimination lawsuit filed by the U.S. Equal Employment Opportunity…",
+   "url": "https://www.eeoc.gov/newsroom/smithfield-foods-pay-225000-settle-eeoc-age-discrimination-lawsuit",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 24.51,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "37ee94b68716",
+   "title": "EEOC Sues Horseshoe Casino Operator for National Origin and Race Discrimination",
+   "snippet": "INDIANAPOLIS — Centaur Acquisition, LLC violated federal law when it denied non-Asian employees access to certain clients, incentives, and bonus compensation because of their race and national origin, the U.S. Equal Employment Opportunity Commission (EEOC) charged in a lawsuit…",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-sues-horseshoe-casino-operator-national-origin-and-race-discrimination",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 22.5,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Corner_view_of_desks%2C_office%2C_Mary_McLeod_Bethune_Council_House_NHS.jpg/1280px-Corner_view_of_desks%2C_office%2C_Mary_McLeod_Bethune_Council_House_NHS.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ser Amantio di Nicolao",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corner_view_of_desks,_office,_Mary_McLeod_Bethune_Council_House_NHS.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Corner view of desks, office, Mary McLeod Bethune Council House NHS.jpg"
+   }
+  },
+  {
+   "id": "75671c8e4436",
+   "title": "EEOC Approves Final Rule Rescinding Uniform Guidelines on Employee Selection Procedures",
+   "snippet": "WASHINGTON — The U.S. Equal Employment Opportunity Commission (EEOC) today voted 2-1 to approve a final rule rescinding the selection standards contained in the Uniform Guidelines on Employee Selection Procedures (Uniform Guidelines), codified by the EEOC at 29 C.F.R. Part 1607.…",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 20.48,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Big_Desk_Home_Office_Carrollton_New_Orleans.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Big_Desk_Home_Office_Carrollton_New_Orleans.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Big Desk Home Office Carrollton New Orleans.jpg"
+   }
+  },
+  {
+   "id": "f112c15d7811",
+   "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+   "snippet": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export…",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 20.16,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "d0add6a1bae6",
+   "title": "O’Reilly Auto Parts to Pay $150,000 in EEOC Disability Discrimination Suit",
+   "snippet": "DETROIT — O’Reilly Auto Enterprises, L.L.C., doing business as O’Reilly Auto Parts, a national auto parts retailer with more than 6,500 stores throughout the United States, Puerto Rico, Mexico and Canada, will pay $150,000 and provide other relief to settle a disability…",
+   "url": "https://www.eeoc.gov/newsroom/oreilly-auto-parts-pay-150000-eeoc-disability-discrimination-suit",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 18.85,
+   "paywalled": false,
+   "image": "",
+   "image_credit": null
+  },
+  {
+   "id": "b75bee7d6af1",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "snippet": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "paywall_url": "",
+   "source": "U.S. SEC",
+   "source_id": "sec-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:10+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 16.6,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "75767fceca94",
+   "title": "Promoting Employee Accountability",
+   "snippet": "The Office of Personnel Management (OPM) is issuing final regulations to improve the accountability of employees for poor performance and misconduct by streamlining the administrative procedures used by agencies to take performance-based and adverse actions. This rule also…",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T05:00+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "employment_law"
+   ],
+   "score": 14.31,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   }
+  },
+  {
+   "id": "962e4bc5a35c",
+   "title": "EEOC Rescinds Annual Race and Sex Reporting Requirements",
+   "snippet": "WASHINGTON — The U.S. Equal Employment Opportunity Commission (EEOC) voted today 2-1 to approve a final rule rescinding the requirement for employers and other covered entities to file an annual report with the EEOC summarizing aggregate data on their employees’ race and sex…",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 12.56,
+   "paywalled": false,
+   "image": "",
+   "image_credit": null
+  },
+  {
+   "id": "58ea1c1cf77d",
+   "title": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
+   "snippet": "Today, the Department of Justice filed a lawsuit against the State of Washington, Governor Bob Ferguson, Attorney General Nick Brown, and other state officials, alleging unconstitutional efforts to regulate federal law enforcement officers. The lawsuit challenges measures that…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 11.52,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   }
+  },
+  {
+   "id": "13353cd7e344",
+   "title": "Statement by Executive Vice-President Virkkunen and Commissioner McGrath ahead of International Anti-Corruption Day",
+   "snippet": "European Commission Statement Brussels, 08 Dec 2026 On International Anti-Corruption Day, we reaffirm our commitment to preventing and fighting corruption in all its forms, and to strengthening a culture of integrity, transparency and accountability.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:39+00:00",
+   "topic": "anti_bribery",
+   "tags": [
+    "anti_bribery",
+    "governance"
+   ],
+   "score": 11.52,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   }
+  },
+  {
+   "id": "034cb4563e48",
+   "title": "Justice Department Finds Nashville Engaged in Racial Discrimination Through Contracting Program",
+   "snippet": "The Department of Justice announced today its findings that the Metropolitan Government of Nashville and Davidson County (Metro) has engaged, and continues to engage, in discrimination on the basis of race, color, and national origin against non-minority owned businesses through…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-finds-nashville-engaged-racial-discrimination-through-contracting-program",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 10.56,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building.jpg"
+   }
+  },
+  {
+   "id": "faa4d56f9abb",
+   "title": "DOJ’s AI Guidance Is a Warning Shot",
+   "snippet": "New memo outlines board of directors’ role in AI governance The post DOJ’s AI Guidance Is a Warning Shot appeared first on Corporate Compliance Insights .",
+   "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/",
+   "paywall_url": "",
+   "source": "Corporate Compliance Insights",
+   "source_id": "cci",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T18:46+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "governance"
+   ],
+   "score": 10.5,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "f8b76d2a207f",
+   "title": "2026: The Year Corporate Governance Entered the Mainstream",
+   "snippet": "Catching up with the top compliance, ethics, governance & risk stories of the year The post 2026: The Year Corporate Governance Entered the Mainstream appeared first on Corporate Compliance Insights .",
+   "url": "https://www.corporatecomplianceinsights.com/year-corporate-governance-entered-mainstream-top-grc-stories-2026/",
+   "paywall_url": "",
+   "source": "Corporate Compliance Insights",
+   "source_id": "cci",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-09T12:00+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 10.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   }
+  },
+  {
+   "id": "b7a822bbcea0",
+   "title": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
+   "snippet": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory Sandbox (DARS) geopend.…",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling",
+   "paywall_url": "",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "source_id": "ap-nl",
+   "region": "EU",
+   "lang": "nl",
+   "tier": "official",
+   "published": "2026-12-09T07:18+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "cd510b52d3af",
+   "title": "Moldovan defence minister quits over procurement corruption allegations",
+   "snippet": "Anatolie Nosatîi said he alerted the National Anti-Corruption Centre (CNA) in early 2026",
+   "url": "https://www.rapporteur.com/news/moldovan-defence-minister-quits-over-procurement-corruption-allegations/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T13:27+00:00",
+   "topic": "anti_bribery",
+   "tags": [
+    "anti_bribery"
+   ],
+   "score": 7.68,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/One_stands_out_002_2025_01_01.jpg/1280px-One_stands_out_002_2025_01_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Friedrich Haag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "One stands out 002 2025 01 01.jpg"
+   }
+  },
+  {
+   "id": "ae72e54d1044",
+   "title": "EU’s AI Opportunity: Building Economic Power From the Bottom Up [Promoted Content]",
+   "snippet": "Europe's 450 million consumers are an overlooked strategic asset in the AI race. By recognising a right to digital delegation and enabling independent agents to aggregate demand, Europe could build a competitive, demand-side AI ecosystem before platforms entrench their power.",
+   "url": "https://www.rapporteur.com/opinion/eus-ai-opportunity-building-economic-power-from-the-bottom-up/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T13:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christopher Bowns",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Virginia Tech - data center.jpg"
+   }
+  },
+  {
+   "id": "b4b73f058596",
+   "title": "AI and codebreaking: Europe’s race against the clock",
+   "snippet": "As AI accelerates codebreaking research, Europe must urgently replace today’s encryption",
+   "url": "https://www.rapporteur.com/opinion/ai-and-codebreaking-europes-race-against-the-clock/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Data_center_roof.jpg/1280px-Data_center_roof.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Data center roof.jpg"
+   }
+  },
+  {
+   "id": "9b8e9b3b4ef5",
+   "title": "THE HACK: EU rules for workplace ‘brain data’",
+   "snippet": "In today's edition: Product Act, AI agents, space law",
+   "url": "https://www.rapporteur.com/news/the-hack-eu-rules-for-workplace-brain-data/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T09:08+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "cybersecurity",
+    "ai_governance"
+   ],
+   "score": 6.57,
+   "paywalled": false,
+   "image": "",
+   "image_credit": null
+  },
+  {
+   "id": "89316617462b",
+   "title": "DSO Entity reshapes its governance to reflect the expansion into gas and hydrogen [Promoted Content]",
+   "snippet": "A larger Board, new leadership roles and two sector-specific Councils make the association’s response to its broader mandate The mandate of DSO Entity now extends beyond electricity to cover natural gas and hydrogen distribution, following the adoption of Regulation (EU)…",
+   "url": "https://www.rapporteur.com/opinion/dso-entity-reshapes-its-governance-to-reflect-the-expansion-into-gas-and-hydrogen/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-09T06:00+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 6.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg/1280px-Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Surrender_table,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Singapore Surrender table, Singapore History Gallery, National Museum of Singapore - 20151125-01.jpg"
+   }
+  },
+  {
+   "id": "ab7f4605328e",
+   "title": "Ribera puts EU antitrust crosshairs on AI agents",
+   "snippet": "Competition chief warns more investigations are on the way",
+   "url": "https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T11:54+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Brazil_data_center_of_the_Wikimedia_Foundation.png/1280px-Brazil_data_center_of_the_Wikimedia_Foundation.png",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Arzhel Younsi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brazil_data_center_of_the_Wikimedia_Foundation.png",
+    "provider": "Wikimedia Commons",
+    "title": "Brazil data center of the Wikimedia Foundation.png"
+   }
+  },
+  {
+   "id": "1f18ec410ea2",
+   "title": "EU to combat AI-generated antisemitism",
+   "snippet": "Hate spreads quickly – but so can hope, says Ursula von der Leyen",
+   "url": "https://www.rapporteur.com/news/eu-to-combat-ai-generated-antisemitism/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T09:30+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/1280px-PDC_server_room.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Esquilo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "PDC server room.jpg"
+   }
+  },
+  {
+   "id": "67d7e5f855b2",
+   "title": "NATO taking AI encryption risk ‘very seriously’: Rutte",
+   "snippet": "US security agencies last week called for rapid upgrades to encryption systems",
+   "url": "https://www.rapporteur.com/news/nato-taking-ai-encryption-risk-very-seriously-rutte/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-07T16:50+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Computer%2C_server_room%2C_engineer_Fortepan_76098.jpg/1280px-Computer%2C_server_room%2C_engineer_Fortepan_76098.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "FOTO:Fortepan — ID 76098 : Adományozó/Donor: Erdei Katalin. archive copy at the ",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer,_server_room,_engineer_Fortepan_76098.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Computer, server room, engineer Fortepan 76098.jpg"
+   }
+  },
+  {
+   "id": "090a40c09899",
+   "title": "IRS Whistleblowers Receive Record-Setting $310 Million Award",
+   "snippet": "The attorneys for three IRS whistleblowers report that their clients were awarded a record-setting amount, receiving the maximum 30% payout, from the IRS Whistleblower Office. The whistleblowers will share over $310 million for reporting a complex offshore tax evasion scheme…",
+   "url": "https://whistleblowersblog.org/corporate-whistleblowers/tax-whistleblowers/irs-whistleblowers-receive-record-setting-310-million-award/",
+   "paywall_url": "",
+   "source": "Whistleblower Network News",
+   "source_id": "wnn",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T17:48+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 5.0,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Pea_Whistle.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Zephyris at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pea Whistle.jpg"
+   }
+  },
+  {
+   "id": "691b9f967fd4",
+   "title": "Competition Bureau warns Spring Financial about deceptive marketing concerns",
+   "snippet": "The Competition Bureau conducted an unannounced visit to Spring Financial Inc.’s headquarters in Vancouver to raise concerns about potentially deceptive marketing practices and encourage the company to review its marketing activities and ensure compliance with the Competition…",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html",
+   "paywall_url": "",
+   "source": "Competition Bureau Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T18:07+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 4.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Place_du_Portage_model_1970.jpg/1280px-Place_du_Portage_model_1970.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Victoriaedwards",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_model_1970.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage model 1970.jpg"
+   }
+  },
+  {
+   "id": "a5cf910529af",
+   "title": "Competition Bureau obtains court order in investigation of GFL's acquisition of SECURE",
+   "snippet": "The Competition Bureau has obtained a court order to advance its investigation into GFL Environmental Inc.'s (GFL) acquisition of SECURE Waste Infrastructure Corp.",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-obtains-court-order-in-investigation-of-gfls-acquisition-of-secure.html",
+   "paywall_url": "",
+   "source": "Competition Bureau Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T13:31+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 4.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Place_du_Portage_I_et_II.jpg/1280px-Place_du_Portage_I_et_II.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jeangagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_I_et_II.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage I et II.jpg"
+   }
+  },
+  {
+   "id": "bb78c5ae69d6",
+   "title": "News release: Privacy Commissioner of Canada appears before Standing Committee on Canadian Heritage on Bill C-34, the Safe Social Media Act",
+   "snippet": "News release",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261208/",
+   "paywall_url": "",
+   "source": "Privacy Commissioner of Canada",
+   "source_id": "opc",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T05:00+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.9,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   }
+  },
+  {
+   "id": "e0132a40cd93",
+   "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+   "snippet": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns.",
+   "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims",
+    "enforcement"
+   ],
+   "score": 3.89,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Plato inscription - 2714.jpg"
+   }
+  },
+  {
+   "id": "3fe6b3337033",
+   "title": "FCAC is renewing the National Financial Literacy Strategy to meet Canadians’ changing needs",
+   "snippet": "The Financial Consumer Agency of Canada (FCAC) is renewing the National Financial Literacy Strategy (National Strategy), bringing together organizations from across sectors to share their expertise and contribute to improving Canadians’ financial well-being.",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/fcac-is-renewing-the-national-financial-literacy-strategy-to-meet-canadians-changing-needs.html",
+   "paywall_url": "",
+   "source": "Financial Consumer Agency of Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T13:30+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 3.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parliament_Hill_from_the_Ottawa_River.JPG/1280px-Parliament_Hill_from_the_Ottawa_River.JPG",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Óðinn",
+    "license": "CC BY-SA 2.5 ca",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill from the Ottawa River.JPG"
+   }
+  },
+  {
+   "id": "fd7e7e74404e",
+   "title": "Commissioner Roswall's speech at the event ‘Beyond Conventional Supply: Alternative Water Sources as a Climate Resilience Strategy'",
+   "snippet": "European Commission Speech Abu Dhabi, 09 Dec 2026 Ladies and gentlemen, Water is no longer abundant, predictable, or guaranteed. Across Europe, water scarcity is a growing structural challenge – driven by clima...",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2778",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T10:04+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 2.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building (DSCF7542-DSCF7548).jpg"
+   }
+  },
+  {
+   "id": "c4666bcd07ad",
+   "title": "THE HACK: EU hits impasse on ‘chat control’",
+   "snippet": "In today's edition: AI antitrust, cloud sovereignty & gatekeepers",
+   "url": "https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-09T07:59+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "ai_governance"
+   ],
+   "score": 2.54,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "139 Server Room 01.jpg"
+   }
+  },
+  {
+   "id": "777774fcd822",
+   "title": "US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries",
+   "snippet": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today issued a historic final regulation increasing potential retirement investment options for more than 90 million Americans. The final rule, Fiduciary Duties in Selecting Designated…",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 2.42,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "fccaf28d5e51",
+   "title": "US Department of Labor, IRS, Pension Benefit Guaranty Corp. release information for annual benefits plan report/return filings",
+   "snippet": "WASHINGTON – The U.S. Department of Labor today announced that its Employee Benefits Security Administration joined the Internal Revenue Service and Pension Benefit Guaranty Corp. in releasing informational copies of the 2026 Form 5500, Form 5500-SF, IRS Form 5500-EZ, IRS Form…",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261207",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 2.42,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(55256126078).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (55256126078).jpg"
+   }
+  },
+  {
+   "id": "393553713617",
+   "title": "EU court upholds decision against Meta’s targeted ad policies",
+   "snippet": "Privacy body's 2023 decision forced Meta to allow EU users to refuse consent",
+   "url": "https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-09T11:10+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 2.08,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Padlock_with_chain.jpg/1280px-Padlock_with_chain.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock with chain.jpg"
+   }
+  },
+  {
+   "id": "948f59f134b5",
+   "title": "L'Autorité des marchés financiers publie les enseignements des compositions administratives du premier semestre 2026",
+   "snippet": "Actualité Sanctions & transactions L'Autorité des marchés financiers publie les enseignements des compositions administratives du premier semestre 2026",
+   "url": "https://www.amf-france.org/fr/actualites-publications/actualites/lautorite-des-marches-financiers-publie-les-enseignements-des-compositions-administratives-du?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "paywall_url": "",
+   "source": "AMF (France)",
+   "source_id": "amf-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-08T13:29+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 2.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   }
+  },
+  {
+   "id": "cf474d76621e",
+   "title": "Hansen pushes EU farm reinsurance against climate risks",
+   "snippet": "Commission warns of billions in farm losses and little insurance",
+   "url": "https://www.rapporteur.com/news/hansen-pushes-eu-farm-reinsurance-against-climate-risks/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T15:16+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg/1280px-Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg"
+   }
+  },
+  {
+   "id": "cc74cf6f9a9e",
+   "title": "THE HACK: Estonia urges quantum safe digital wallets",
+   "snippet": "In today's edition: merger rules, Meta’s Muse, CSAR trilogue",
+   "url": "https://www.rapporteur.com/news/the-hack-estonia-urges-quantum-safe-digital-wallets/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-08T07:38+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Server_Room_%2822397102849%29.jpg/1280px-Server_Room_%2822397102849%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Carl Lender from Sunrise, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Server Room (22397102849).jpg"
+   }
+  },
+  {
+   "id": "03d71afe5b8c",
+   "title": "Press release - MEPs reshape Commission plan for EU carbon market after 2030",
+   "snippet": "On Monday, Parliament’s Environment Committee backed EU emissions trading system reform to strengthen EU competitiveness and deliver on the 2040 climate target. Committee on the Environment, Public Health and Food Safety Source : © European Union, 2026 - EP",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/",
+   "paywall_url": "",
+   "source": "European Parliament",
+   "source_id": "ep-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-07T18:33+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 1.6,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/1280px-European_Parliament_building_Brussels_3.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament building Brussels 3.jpg"
+   }
+  },
+  {
+   "id": "f24a84ff11f5",
+   "title": "Block agrees to pay $964M to settle DOJ charges of inadequate AML",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/financial-services/block-agrees-to-pay-964m-to-settle-doj-charges-of-inadequate-aml/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T21:35+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "aml_sanctions",
+    "enforcement_policy"
+   ],
+   "score": 21.7,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "8107b9ee2b2e",
+   "title": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVhpS3NZM3ZxeXhDR29zYWE5b0x0T3dLMmlsWmx2S3hlZFJLcXN4OS01ejg3cEV5UHFhUzZscldJM1FSR3FoWXJoWk1aOU1aQ2dTWkFCbDkxZzJicThEOGRlZWRMb1ZsWVh3V281STNZdVpxcjRtTHplUERNQzNna0l2OU9hNlhOYUhkNTlUTU5iYUIwdVhoalc2Y19nMXlZVVBnSWMwMXZCYW16WFJGTQ?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T13:00+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 21.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "5c8dd458ba08",
+   "title": "OFSI fines UK school over fees linked to sanctioned Russian",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/just-sanctions/article/ofsi-fines-uk-school-over-fees-linked-sanctioned-russian",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T15:55+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "aml_sanctions"
+   ],
+   "score": 17.5,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "14d62053fd18",
+   "title": "Alejandra Montenegro Almonte shares her views on AI, supply chains and shifting enforcement priorities in latest podcast",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/alejandra-montenegro-almonte-shares-her-views-ai-supply-chains-and-shifting-enforcement-priorities-in-latest-podcast",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T17:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "ai_governance",
+    "third_party_risk"
+   ],
+   "score": 17.16,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "bd83cb159080",
+   "title": "Rising U.S. Tariff Enforcement: $630 Million in Penalties, Transshipment Targeted",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVTQzbUJ2ZkRvLU5TSkhHcnF1VU1TX3J4d3dSYTFrWTJuZmFzcDVjWGFVZTUzejNmdTd0Qi1NclVCT09NNDJPa3dYeVhfVzZxNENBTmMzd1VpZXdPZ0YyS3o2bUpRYzZmaHUzZXgzcUpMVkQ4NEVDdnJuellSejhPTEF6X2JsbEtuYWlUNEduWlBzNU1BNmM1Z2FpQTRMeHhRb0diN3g4QkFTQ3JkY2ZiNnZGdEI?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-ca",
+   "region": "CA",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T20:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 16.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "fc5e414eabf5",
+   "title": "Blanche defends Nvidia compliance program, blames third parties for chip diversion",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/technology/blanche-defends-nvidia-compliance-program-blames-third-parties-for-chip-diversion/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T22:53+00:00",
+   "topic": "enforcement_policy",
+   "tags": [
+    "enforcement_policy",
+    "governance"
+   ],
+   "score": 15.5,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "ed59efdb8ec9",
+   "title": "SEC Strikes First FCPA Settlement Since 2024 With Illinois Printing Company",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMFVhTThnUElwNjZxOWVkYlhUZVU3YWJWRlJta0h6U2Vadm9ZMFp5WlFaVjVKV0ctWEZnSVdGMEpwTDJ5YXRyQ3cwNVE3Zk9URkpmRXY2RGlYdERGMWlDQzBkdDRNanV5b0lUYi1TdUl4QzFyVEhsQTdVTHZTZ240cXY2WTFHUXo5SjlCbTYxSjF1eDFncHdHdjRvVnlLRkQ4Vmh2SDRObzN5clZGNUpWM09R?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-tprm",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T20:45+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "anti_bribery"
+   ],
+   "score": 12.96,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "6b51db82dc2e",
+   "title": "Justices Won't Review Rejection Of Tax Whistleblower Claims",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05RzRUT0o2Q2gtaGlMUVpQNFJYU0RmNUZyRUxHQ20yQkxrckdmbFVRVng0UXowOEs0NHVXRk53WU5sOHlQZ3lhUUx0UzhURDFfb1R0cEdn0gFWQVVfeXFMTTlHNFRPSjZDaC1oaUxRWlA0UlhTRGY1RnJFTEdDbTJCTGtyR2ZsVVFWeDRRejA4SzQ0dVdGTndZTmw4eVBneWFRTHRTOFREMV9vVHRwR2c?oc=5",
+   "source": "Law360",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-07T23:02+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 12.0,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
