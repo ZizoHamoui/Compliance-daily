@@ -1,0 +1,870 @@
+{
+ "date": "2026-12-10",
+ "lead_id": "090a40c09899",
+ "editor_note": "A record $310 million IRS whistleblower award leads a day shaped by insiders and intermediaries: AI-server diversion charges, sanctions-busting claims against JCB, DOJ's AI governance expectations and a sweeping EEOC rollback.",
+ "bottom_line": [
+  {
+   "id": "090a40c09899",
+   "text": "Three IRS whistleblowers will share over $310 million, the maximum 30% award, for exposing an offshore tax evasion scheme."
+  },
+  {
+   "id": "f112c15d7811",
+   "text": "A superseding indictment adds a defendant to charges of diverting Nvidia-powered servers to China, keeping AI-chip export controls in focus."
+  },
+  {
+   "id": "75671c8e4436",
+   "text": "The EEOC voted 2-1 to rescind the Uniform Guidelines on employee selection and, separately, annual race and sex reporting."
+  }
+ ],
+ "stat": {
+  "id": "090a40c09899",
+  "text": "$310 million: the record IRS whistleblower award shared by three tipsters, at the 30% statutory maximum, for exposing offshore tax evasion."
+ },
+ "podcast_brief": "## The day in one line\n\nToday is about insiders and intermediaries. A record tax whistleblower award shows what reporting misconduct can be worth, while new charges over AI-server diversion and sanctions-busting claims against a British manufacturer show how much risk travels through resellers and distributors. In the background, Washington keeps rewriting the rulebook, from AI governance expectations at the Justice Department to a broad rollback at the EEOC.\n\n## Story 1 — A record $310 million award for IRS whistleblowers\n\n**The facts.**\n- Attorneys for three whistleblowers say their clients were awarded more than $310 million by the IRS Whistleblower Office, reported on 8 December by Whistleblower Network News.\n- The award is the maximum 30% share the law allows, which implies the government collected roughly a billion dollars from the matter.\n- The tips concerned what the lawyers describe as a complex offshore tax evasion scheme. The taxpayer has not been publicly named.\n\n**Background.**\n- The IRS programme pays mandatory awards of 15% to 30% of proceeds collected when the disputed amount exceeds $2 million, under section 7623(b) of the tax code, created in 2006.\n- In September 2024, three whistleblowers shared about $74 million after the IRS collected $263 million in a case that began as a possible securities matter and turned into a tax case. That was billed as historic at the time; today's figure is more than four times larger.\n\n**Who's affected.**\n- Banks, wealth managers and advisers who build or service offshore structures.\n- Multinationals and closely held businesses with cross-border tax arrangements.\n- Tax, finance and internal audit staff.\n\n**Why it matters.** Award programmes work by changing the economics of silence. A payout of this size, spread across three people, will be noticed by every accountant and private banker who has ever had doubts about a client structure. Like the SEC and CFTC programmes, it signals that inside information can be worth life-changing sums. That raises the stakes on whether concerns are heard internally first, and on whether employees trust the internal route at all.\n\n**How this comes up with a GC or CLO.** Legal leaders tend to hear about cases like this as a board question: could this happen here, and would we find out before the IRS did? It also lands with tax directors, who rarely think of themselves as part of the speak-up programme.\n\n**Questions a buyer might ask.**\n- How many of our concerns come from finance and tax staff, and what happens to them after they are raised?\n- If an employee went outside first, how would we know, and what would it cost us?\n- Do our anti-retaliation protections reach people who report tax matters rather than classic fraud?\n\n## Story 2 — New charges in the plot to divert Nvidia-powered servers to China\n\n**The facts.**\n- On 8 December the Justice Department unsealed a superseding indictment charging Shuwei \"Sam\" Shao with conspiring alongside Yih-Shyan \"Wally\" Liaw, Ruei-Tsang \"Steven\" Chang and others.\n- Prosecutors allege the group diverted high-performance computer servers built around advanced Nvidia technology to China in breach of U.S. export controls.\n\n**Background.**\n- Liaw, a co-founder of server maker Super Micro Computer, was first charged in March 2026 with two others; press coverage at the time described a scheme worth about $2.5 billion, and he left the company's board.\n- Separately, trade press reported this week that Attorney General Todd Blanche defended Nvidia's own compliance programme and placed the blame for chip diversion on third parties. Those remarks have not been independently confirmed here.\n\n**Who's affected.** Chip designers, server makers, distributors and cloud providers, plus export-control and trade compliance teams.\n\n**Why it matters.** The case is a textbook example of diversion through the supply chain: the product is legal to sell, but it does not end up where the paperwork says. Every new defendant shows prosecutors following the chain of intermediaries, and it underlines that end-use checks on resellers carry real legal weight.\n\n**How this comes up with a GC or CLO.** Tech general counsel are likely to raise this when discussing distributor oversight and what \"knowing your customer's customer\" means in practice.\n\n**Questions a buyer might ask.**\n- How would we spot a reseller whose orders don't match its stated business?\n- Who owns end-use checks when sales run through partners rather than directly?\n\n## Story 3 — DOJ's AI guidance and the board's role\n\n**The facts.**\n- Corporate Compliance Insights calls new Justice Department guidance a warning shot, saying the memo sets out the role boards of directors play in AI governance.\n- The guidance came from DOJ's Super Intelligence Task Force in early December. DOJ says prosecutors will use it when evaluating the compliance programmes of companies that build, deploy or use advanced AI.\n\n**Background.**\n- Associate Deputy Attorney General Stephen Weiss, who co-chairs the task force, said participants should scope agent authority, monitor impact in real time and welcome independent testing.\n- The guidance builds on DOJ's long-standing framework for evaluating corporate compliance programmes, which has asked about AI risk since 2024.\n\n**Who's affected.** Any company using AI in decisions that touch customers, markets or regulated activity, and the boards that oversee them.\n\n**Why it matters.** Once prosecutors have written questions, those questions become the de facto standard. AI oversight moves from a technology issue to a factor in charging decisions and penalty outcomes.\n\n**How this comes up with a GC or CLO.** Expect this in board education sessions and in conversations about who in the company actually owns AI risk.\n\n**Questions a buyer might ask.**\n- What would we show a prosecutor to prove the board oversees AI?\n- Do we have an inventory of where AI agents act on our behalf?\n\n## Story 4 — JCB faces Russia sanctions-busting claims\n\n**The facts.** A television investigation alleged that hundreds of millions of euros worth of construction equipment made by British firm JCB has reached Russia since UK sanctions began; the claims were described as \"incredibly serious\".\n**Background.** Diversion through third countries has been the main sanctions-evasion route since 2022.\n**Who's affected.** Manufacturers selling through dealer networks.\n**Why it matters.** Allegations alone can cause reputational damage, and authorities often follow media reports.\n**How this comes up with a GC or CLO.** As a distributor-oversight case study.\n**Questions a buyer might ask.** How far down our dealer chain can we see?\n\n## Story 5 — EEOC rescinds the Uniform Guidelines on selection procedures\n\n**The facts.** The EEOC voted 2-1 to rescind the selection standards in the Uniform Guidelines on Employee Selection Procedures, at 29 C.F.R. Part 1607.\n**Background.** The guidelines have shaped how employers validate hiring tests for decades. This continues a broader EEOC rollback.\n**Who's affected.** HR, talent acquisition and employment counsel.\n**Why it matters.** It removes a familiar benchmark for defending hiring tools, including AI screening.\n**How this comes up with a GC or CLO.** In questions about defending hiring algorithms.\n**Questions a buyer might ask.** What standard do we now use to validate selection tools?\n\n## Story 6 — EEOC ends annual race and sex reporting\n\n**The facts.** In a separate 2-1 vote, the EEOC rescinded the requirement for employers to file annual reports of aggregate race and sex workforce data.\n**Background.** The reports have been a fixture of U.S. employer compliance for decades.\n**Who's affected.** Employers that filed the reports and their HR analytics teams.\n**Why it matters.** It changes what workforce data organisations routinely collect.\n**How this comes up with a GC or CLO.** Through questions on whether to keep collecting the data.\n**Questions a buyer might ask.** Which internal reports relied on this data?\n\n## Story 7 — SEC charges 34 in cross-border fraud sweep\n\n**The facts.** The SEC charged 26 individuals and 8 foreign and U.S.-based entities in actions targeting cross-border fraud affecting U.S. investors.\n**Background.** The agency has made foreign-linked fraud an explicit priority.\n**Who's affected.** Issuers, underwriters, auditors and brokers tied to overseas markets.\n**Why it matters.** Coordinated sweeps raise expectations for gatekeepers.\n**How this comes up with a GC or CLO.** In diligence discussions on foreign-linked clients.\n**Questions a buyer might ask.** Which of our clients would draw this scrutiny?\n\n## Story 8 — EU court backs decision against Meta's targeted ads\n\n**The facts.** An EU court upheld a privacy regulator's 2023 decision forcing Meta to let EU users refuse consent to targeted advertising.\n**Background.** Meta had relied on contract and legitimate interest arguments.\n**Who's affected.** Ad-funded platforms and data-driven marketers.\n**Why it matters.** It confirms consent as the basis for behavioural ads in the EU.\n**How this comes up with a GC or CLO.** In marketing data reviews.\n**Questions a buyer might ask.** What legal basis do we rely on?\n\n## Story 9 — Whistleblowers and global corruption\n\n**The facts.** Marking International Anti-Corruption Day on 9 December, Whistleblower Network News examined how whistleblowers expose corruption.\n**Background.** The UN Convention against Corruption was adopted in 2003.\n**Who's affected.** Any organisation with anti-bribery exposure.\n**Why it matters.** Insiders remain a leading way bribery is detected.\n**How this comes up with a GC or CLO.** When linking speak-up to anti-corruption programmes.\n**Questions a buyer might ask.** How many bribery concerns reach us internally?\n\n## Story 10 — EU liability rules and pharma record-keeping\n\n**The facts.** New EU disclosure rules could expose pharmaceutical companies' internal communications to greater scrutiny in liability cases.\n**Background.** The EU has updated its product liability regime.\n**Who's affected.** Pharma and life sciences companies.\n**Why it matters.** Internal emails become potential evidence.\n**How this comes up with a GC or CLO.** In records-retention discussions.\n**Questions a buyer might ask.** Could we produce our records quickly?\n\n## Story 11 — Dutch AI regulatory sandbox opens\n\n**The facts.** Dutch supervisors opened the Dutch AI Regulatory Sandbox, offering expert guidance to developers of innovative AI systems.\n**Background.** The EU AI Act requires member states to set up sandboxes.\n**Who's affected.** AI developers in the Netherlands.\n**Why it matters.** It offers early insight into how regulators read the AI Act.\n**How this comes up with a GC or CLO.** As part of AI Act readiness talks.\n**Questions a buyer might ask.** Would we qualify?\n\n## Story 12 — EU antitrust turns to AI agents\n\n**The facts.** EU competition chief Teresa Ribera signalled more antitrust investigations involving AI agents.\n**Background.** Brussels is already applying several digital laws to AI.\n**Who's affected.** Large platforms and AI developers.\n**Why it matters.** Competition law becomes another AI front.\n**How this comes up with a GC or CLO.** In AI product strategy reviews.\n**Questions a buyer might ask.** Do our AI tools favour our own products?\n\n## Story 13 — UK probe into Meta's Muse AI on WhatsApp\n\n**The facts.** The UK competition authority is investigating whether Meta favoured its Muse AI assistant on WhatsApp.\n**Background.** Meta launched the assistant in Britain weeks ago.\n**Who's affected.** Platforms embedding AI assistants.\n**Why it matters.** UK regulators are acting early on AI.\n**How this comes up with a GC or CLO.** Alongside the EU story.\n**Questions a buyer might ask.** Is UK scrutiny matching the EU's?\n\n## Story 14 — CNIL formal notice to France's tax administration\n\n**The facts.** France's CNIL publicly ordered the public accounts ministry to secure its files after breaches at tax and land registry services.\n**Background.** The order followed CNIL investigations.\n**Who's affected.** Public bodies and large data holders.\n**Why it matters.** Even state bodies face public pressure.\n**How this comes up with a GC or CLO.** In security governance discussions.\n**Questions a buyer might ask.** Would we survive a public notice?\n\n## Story 15 — Dutch regulator: access requests ignored\n\n**The facts.** About 2,000 complaints a year to the Dutch authority involve privacy-rights violations, mostly unanswered access requests.\n**Background.** Access is a core GDPR right.\n**Who's affected.** Every organisation holding personal data.\n**Why it matters.** It is a common, avoidable complaint.\n**How this comes up with a GC or CLO.** In privacy operations reviews.\n**Questions a buyer might ask.** How fast do we answer access requests?\n\n## Story 16 — French AMF publishes settlement lessons\n\n**The facts.** France's markets regulator published lessons from first-half 2026 administrative settlements.\n**Background.** Settlements are an alternative to sanctions proceedings.\n**Who's affected.** Regulated financial firms in France.\n**Why it matters.** It shows the failings supervisors keep finding.\n**How this comes up with a GC or CLO.** In benchmarking discussions.\n**Questions a buyer might ask.** Do those failings exist here?\n\n## Story 17 — European Product Act proposed\n\n**The facts.** The European Commission proposed a European Product Act to strengthen enforcement against unsafe and non-compliant products, including online sales.\n**Background.** It would simplify existing product rules.\n**Who's affected.** Manufacturers, importers and marketplaces.\n**Why it matters.** It raises product-compliance stakes.\n**How this comes up with a GC or CLO.** In EU market-access planning.\n**Questions a buyer might ask.** Which products would be affected?\n\n## Story 18 — Moldovan defence minister resigns\n\n**The facts.** Defence minister Anatolie Nosatîi resigned over procurement corruption allegations, saying he alerted the anti-corruption centre in early 2026.\n**Background.** Defence procurement is a high-risk area.\n**Who's affected.** Defence suppliers.\n**Why it matters.** Supplier integrity is under scrutiny.\n**How this comes up with a GC or CLO.** As a public-sector risk example.\n**Questions a buyer might ask.** How do we vet government tenders?\n\n## Story 19 — EEOC sues Horseshoe Casino operator\n\n**The facts.** The EEOC says Centaur Acquisition denied non-Asian employees access to certain clients, incentives and bonuses based on race and national origin.\n**Background.** The case is at the lawsuit stage.\n**Who's affected.** Employers with commission or client-assignment schemes.\n**Why it matters.** Pay and client access can be discrimination risks.\n**How this comes up with a GC or CLO.** In compensation design reviews.\n**Questions a buyer might ask.** Who decides client assignments?\n\n## Story 20 — Smithfield settles age discrimination case\n\n**The facts.** Smithfield Foods will pay $225,000 and provide equitable relief to settle an EEOC age discrimination suit.\n**Background.** The EEOC brought the lawsuit in Atlanta.\n**Who's affected.** Large employers.\n**Why it matters.** Age claims keep producing settlements.\n**How this comes up with a GC or CLO.** In workforce-decision reviews.\n**Questions a buyer might ask.** Do we track age in layoffs?\n\n## Story 21 — O'Reilly Auto Parts settles disability case\n\n**The facts.** O'Reilly Auto Parts, with more than 6,500 stores, will pay $150,000 to settle an EEOC disability discrimination suit.\n**Background.** The case was handled from Detroit.\n**Who's affected.** Retail chains.\n**Why it matters.** Accommodation failures remain common.\n**How this comes up with a GC or CLO.** In accommodation process discussions.\n**Questions a buyer might ask.** How consistent are our accommodations?\n\n## Story 22 — Competition Bureau visits Spring Financial\n\n**The facts.** Canada's Competition Bureau made an unannounced visit to Spring Financial's Vancouver headquarters over possibly deceptive marketing.\n**Background.** The Bureau urged a review of marketing practices.\n**Who's affected.** Consumer lenders.\n**Why it matters.** It is a visible enforcement signal.\n**How this comes up with a GC or CLO.** In marketing claim reviews.\n**Questions a buyer might ask.** Who approves our ads?\n\n## Story 23 — Court order in GFL–SECURE probe\n\n**The facts.** The Competition Bureau obtained a court order advancing its investigation of GFL Environmental's acquisition of SECURE Waste Infrastructure.\n**Background.** The Bureau has stronger powers after recent reforms.\n**Who's affected.** Acquirers in Canada.\n**Why it matters.** Deal risk continues after closing.\n**How this comes up with a GC or CLO.** In M&A planning.\n**Questions a buyer might ask.** Could a closed deal be reopened?\n\n## Story 24 — Privacy Commissioner on the Safe Social Media Act\n\n**The facts.** Canada's Privacy Commissioner appeared before the Commons heritage committee on Bill C-34, the Safe Social Media Act.\n**Background.** The bill is in committee.\n**Who's affected.** Platforms operating in Canada.\n**Why it matters.** It shapes how online safety meets privacy.\n**How this comes up with a GC or CLO.** In Canadian regulatory tracking.\n**Questions a buyer might ask.** Would the bill apply to us?\n\n## Story 25 — The year governance went mainstream\n\n**The facts.** Corporate Compliance Insights reviewed 2026: a CEO scandal, a war that closed the Strait of Hormuz, a retooled DOJ and ungoverned AI growth.\n**Background.** It is a year-end editorial review.\n**Who's affected.** Compliance, ethics and risk professionals.\n**Why it matters.** Governance became a boardroom topic.\n**How this comes up with a GC or CLO.** In year-end planning.\n**Questions a buyer might ask.** What changed for us this year?\n",
+ "cards": [
+  {
+   "id": "090a40c09899",
+   "url": "https://whistleblowersblog.org/corporate-whistleblowers/tax-whistleblowers/irs-whistleblowers-receive-record-setting-310-million-award/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T17:48+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg/1280px-Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sign for the Internal Revenue Service building Washington DC 2025-02-07 13-21-52 1.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "title": "IRS whistleblowers receive record-setting $310 million award",
+   "summary": "Three IRS whistleblowers will share more than $310 million, the maximum 30% payout, for reporting a complex offshore tax evasion scheme, according to their attorneys.",
+   "impact": "A record tax award shows how large insider payouts have become, raising the stakes of how companies receive, escalate and resolve internal concerns before they reach regulators.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Internal Revenue Service building Washington",
+   "kind": "link",
+   "storyline": "whistleblower-rewards"
+  },
+  {
+   "id": "f112c15d7811",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Superseding indictment charges three in plot to divert Nvidia-powered servers to China",
+   "summary": "A superseding indictment charges Shuwei \"Sam\" Shao with conspiring with Yih-Shyan \"Wally\" Liaw, Ruei-Tsang \"Steven\" Chang and others to divert high-performance servers with Nvidia technology to China in violation of U.S. export controls.",
+   "impact": "The case keeps AI-chip diversion through resellers and intermediaries at the centre of export-control enforcement, sharpening scrutiny of third-party and end-use controls in tech supply chains.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "computer server rack data center",
+   "kind": "link"
+  },
+  {
+   "id": "faa4d56f9abb",
+   "url": "https://www.corporatecomplianceinsights.com/doj-ai-guidance-warning-shot/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T18:46+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "DOJ's AI guidance is a warning shot for boards",
+   "summary": "Corporate Compliance Insights says a new Justice Department memo outlines the board of directors' role in governing artificial intelligence.",
+   "impact": "Prosecutors now have a framework for judging AI oversight, making board-level AI governance part of how a compliance programme is assessed when misconduct occurs.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Robert F. Kennedy Department of Justice Building",
+   "kind": "link",
+   "storyline": "doj-ai-enforcement"
+  },
+  {
+   "id": "5dd0d9c9c29b",
+   "url": "https://www.rapporteur.com/news/uk-firm-jcb-faces-incredibly-serious-russia-sanctions-busting-claims/",
+   "source": "Euractiv",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-09T12:16+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/JCB_3CX%2C_Ungarische_%C3%96ffentliche_Stra%C3%9Fe_GmbH%2C_2024_Moh%C3%A1cs.jpg/1280px-JCB_3CX%2C_Ungarische_%C3%96ffentliche_Stra%C3%9Fe_GmbH%2C_2024_Moh%C3%A1cs.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Globetrotter19",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JCB_3CX,_Ungarische_%C3%96ffentliche_Stra%C3%9Fe_GmbH,_2024_Moh%C3%A1cs.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "JCB 3CX, Ungarische Öffentliche Straße GmbH, 2024 Mohács.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "title": "UK firm JCB faces 'incredibly serious' Russia sanctions-busting claims",
+   "summary": "A television programme alleged that hundreds of millions of euros worth of construction equipment has reached Russia since Britain imposed sanctions on Moscow.",
+   "impact": "Diversion allegations against a household-name manufacturer show how dealer and distributor networks can become a sanctions exposure and a reputational crisis at once.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "JCB backhoe loader construction site",
+   "kind": "link"
+  },
+  {
+   "id": "75671c8e4436",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Woodward_and_Lothrop_Service_Warehouse.jpg/1280px-Woodward_and_Lothrop_Service_Warehouse.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Woodward_and_Lothrop_Service_Warehouse.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Woodward and Lothrop Service Warehouse.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "title": "EEOC votes to rescind Uniform Guidelines on Employee Selection Procedures",
+   "summary": "The EEOC voted 2-1 to approve a final rule rescinding the selection standards in the Uniform Guidelines on Employee Selection Procedures, codified at 29 C.F.R. Part 1607.",
+   "impact": "Removing a decades-old benchmark for hiring tests changes the reference point employers have used to defend selection tools, including AI-driven screening.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "EEOC headquarters building Washington",
+   "kind": "link",
+   "storyline": "eeoc-guidance-rollback"
+  },
+  {
+   "id": "962e4bc5a35c",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-rescinds-annual-race-and-sex-reporting-requirements",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "title": "EEOC rescinds annual race and sex reporting requirements",
+   "summary": "The EEOC voted 2-1 to approve a final rule rescinding the requirement for employers and other covered entities to file annual reports summarising aggregate data on employees' race and sex.",
+   "impact": "Ending the annual workforce demographic filing reshapes the data employers have long gathered for federal reporting and the internal analytics built on it.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "office workers open plan office",
+   "kind": "link",
+   "storyline": "eeoc-guidance-rollback"
+  },
+  {
+   "id": "b75bee7d6af1",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:10+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Seattle_%28WA%2C_USA%29%2C_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg/1280px-Seattle_%28WA%2C_USA%29%2C_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_(WA,_USA),_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Seattle (WA, USA), HomeStreet Bank Headquarters -- 2022 -- 1454.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "SEC charges 26 individuals and 8 entities in cross-border fraud push",
+   "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a series of enforcement actions against cross-border fraud and other misconduct affecting U.S. investors and markets.",
+   "impact": "A coordinated sweep signals the SEC is prioritising foreign-linked fraud, raising diligence expectations for gatekeepers, issuers and intermediaries tied to overseas markets.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "SEC headquarters building Washington",
+   "kind": "link"
+  },
+  {
+   "id": "393553713617",
+   "url": "https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-09T11:10+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Court of Justice of the European Union Luxembourg 01.jpg"
+   },
+   "tier": "press",
+   "topic": "privacy",
+   "title": "EU court upholds decision against Meta's targeted ad policies",
+   "summary": "An EU court upheld a privacy regulator's 2023 decision that forced Meta to let EU users refuse consent to targeted advertising.",
+   "impact": "The ruling cements consent as the legal basis for behavioural advertising in the EU, closing off arguments many data-driven businesses relied upon.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "ruling",
+   "image_query": "Court of Justice of the European Union Luxembourg",
+   "kind": "link",
+   "storyline": "meta-digital-services-act"
+  },
+  {
+   "id": "35e13feea189",
+   "url": "https://whistleblowersblog.org/uncategorized/how-whistleblowers-help-expose-global-corruption/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-09T15:49+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/United_Nations_Office_at_Vienna_%28UNOV%29_Austria_Ank_Kumar_Infosys_Limited_2014_03.jpg/1280px-United_Nations_Office_at_Vienna_%28UNOV%29_Austria_Ank_Kumar_Infosys_Limited_2014_03.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:United_Nations_Office_at_Vienna_(UNOV)_Austria_Ank_Kumar_Infosys_Limited_2014_03.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "United Nations Office at Vienna (UNOV) Austria Ank Kumar Infosys Limited 2014 03.jpg"
+   },
+   "tier": "press",
+   "topic": "anti_bribery",
+   "title": "How whistleblowers help expose global corruption",
+   "summary": "Marking the 23rd International Anti-Corruption Day on 9 December, Whistleblower Network News looks at the role whistleblowers play in exposing corruption, two decades after the UN Convention against Corruption was adopted.",
+   "impact": "The anniversary frames insiders as a central detection channel for bribery, reinforcing why speak-up programmes sit at the core of anti-corruption frameworks.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "United Nations Office at Vienna",
+   "kind": "link"
+  },
+  {
+   "id": "8691575038d1",
+   "url": "https://www.rapporteur.com/news/new-eu-liability-rules-to-pressure-pharma-on-record-keeping/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-10T11:13+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   },
+   "tier": "press",
+   "topic": "governance",
+   "title": "New EU liability rules to pressure pharma on record-keeping",
+   "summary": "Pharmaceutical companies could face greater scrutiny of their internal communications under new EU disclosure rules in product liability cases.",
+   "impact": "Wider disclosure obligations turn internal emails and records into potential evidence, putting document retention and communications discipline under a brighter light.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "pharmaceutical laboratory production line",
+   "kind": "link"
+  },
+  {
+   "id": "b7a822bbcea0",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-09T07:18+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Binnenhof%2C_The_Hague_-hu-1806.jpg/1280px-Binnenhof%2C_The_Hague_-hu-1806.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Hubertl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Binnenhof,_The_Hague_-hu-1806.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Binnenhof, The Hague -hu-1806.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "title": "Dutch regulators open AI regulatory sandbox for innovative developers",
+   "summary": "From today, AI developers can get expert guidance from Dutch supervisors while building innovative AI systems, after the Dutch AI Regulatory Sandbox (DARS) was opened by the state secretary for digital economy.",
+   "impact": "National sandboxes are a building block of EU AI Act implementation, offering early, supervised insight into how regulators will read the rules.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Binnenhof The Hague",
+   "kind": "link"
+  },
+  {
+   "id": "ab7f4605328e",
+   "url": "https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-08T11:54+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "Ribera puts EU antitrust crosshairs on AI agents",
+   "summary": "EU competition chief Teresa Ribera warned that more investigations are on the way as the Commission turns its antitrust attention to AI agents.",
+   "impact": "Competition scrutiny adds another regulatory front to AI deployment in Europe, alongside the AI Act and data protection law.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "Berlaymont building Brussels",
+   "kind": "link"
+  },
+  {
+   "id": "f25b2288505a",
+   "url": "https://www.rapporteur.com/news/uk-antitrust-watchdog-probes-if-meta-favoured-muse-on-whatsapp/",
+   "source": "Euractiv",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-09T16:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/London_City_skyline_from_DLR_over_Canary_Wharf.jpg/1280px-London_City_skyline_from_DLR_over_Canary_Wharf.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:London_City_skyline_from_DLR_over_Canary_Wharf.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "London City skyline from DLR over Canary Wharf.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "UK competition watchdog probes whether Meta favoured Muse AI on WhatsApp",
+   "summary": "The UK's competition authority is investigating whether Meta favoured its Muse AI assistant on WhatsApp, weeks after launching the assistant in Britain.",
+   "impact": "The probe shows AI assistants built into dominant platforms are drawing early regulatory attention in the UK as well as the EU.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "London city skyline Canary Wharf",
+   "kind": "link"
+  },
+  {
+   "id": "fc897af6d328",
+   "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+   "source": "CNIL (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-10T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Paris_Pont_de_Bercy_%26_Finanzminsterium_2.jpg/1280px-Paris_Pont_de_Bercy_%26_Finanzminsterium_2.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paris_Pont_de_Bercy_%26_Finanzminsterium_2.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Paris Pont de Bercy & Finanzminsterium 2.jpg"
+   },
+   "tier": "official",
+   "topic": "cybersecurity",
+   "title": "CNIL issues formal notice to France's public finances directorate over data security",
+   "summary": "After investigating data breaches at the tax and land registry services, France's CNIL publicly ordered the public accounts ministry to secure its files.",
+   "impact": "A public formal notice against a major state body shows the CNIL is willing to name and pressure large organisations over repeated security failings.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Bercy Ministry of Finance Paris",
+   "kind": "link"
+  },
+  {
+   "id": "d9cff1ca1b54",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-10T07:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Padlock_with_chain.jpg/1280px-Padlock_with_chain.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock with chain.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "Dutch DPA: government and companies ignore people seeking access to their data",
+   "summary": "About 2,000 of the complaints the Dutch data protection authority receives each year concern organisations violating privacy rights, mostly when they fail to respond to requests to access personal data.",
+   "impact": "Unanswered access requests remain one of the most common privacy complaints, making subject-request handling a recurring source of regulatory exposure.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "analyst",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Hague city centre office buildings",
+   "kind": "link"
+  },
+  {
+   "id": "948f59f134b5",
+   "url": "https://www.amf-france.org/fr/actualites-publications/actualites/lautorite-des-marches-financiers-publie-les-enseignements-des-compositions-administratives-du?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-08T13:29+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "title": "French AMF publishes lessons from first-half 2026 settlements",
+   "summary": "France's financial markets regulator published the lessons drawn from administrative settlements (compositions administratives) concluded in the first half of 2026.",
+   "impact": "Regulator-published lessons from settlements give a rare view of the control failings supervisors keep finding at regulated firms.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "La Défense Paris business district",
+   "kind": "link"
+  },
+  {
+   "id": "2e5b912c5d7d",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-09T23:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_-_Port_of_Rotterdam_-_2017_-_3.jpg/1280px-Shipping_container_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AgainErick",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shipping_container_-_Port_of_Rotterdam_-_2017_-_3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Shipping container - Port of Rotterdam - 2017 - 3.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Commission proposes European Product Act to tighten product safety enforcement",
+   "summary": "The European Commission adopted a proposal for a European Product Act to strengthen enforcement against unsafe and non-compliant products reaching EU markets, including those sold online.",
+   "impact": "A single product framework with stronger enforcement raises product-compliance stakes for manufacturers, importers and online marketplaces selling into the EU.",
+   "industries": [
+    "manufacturing_energy",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "proposal",
+   "image_query": "shipping containers port of Rotterdam",
+   "kind": "link"
+  },
+  {
+   "id": "cd510b52d3af",
+   "url": "https://www.rapporteur.com/news/moldovan-defence-minister-quits-over-procurement-corruption-allegations/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-08T13:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/House_of_government%2C_Moldova_%28188774596%29.jpg/1280px-House_of_government%2C_Moldova_%28188774596%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Guttorm Flatabø from Sogndal, Norway",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:House_of_government,_Moldova_(188774596).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "House of government, Moldova (188774596).jpg"
+   },
+   "tier": "press",
+   "topic": "anti_bribery",
+   "title": "Moldovan defence minister quits over procurement corruption allegations",
+   "summary": "Moldovan defence minister Anatolie Nosatîi resigned over procurement corruption allegations, saying he had alerted the National Anti-Corruption Centre in early 2026.",
+   "impact": "Defence procurement remains a high-risk channel for corruption, and suppliers to such ministries face heightened integrity scrutiny.",
+   "industries": [
+    "public_sector",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "Chisinau government building Moldova",
+   "kind": "link"
+  },
+  {
+   "id": "37ee94b68716",
+   "url": "https://www.eeoc.gov/newsroom/eeoc-sues-horseshoe-casino-operator-national-origin-and-race-discrimination",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Buffalo_Tunder_Casino_Gaming_Floor.jpg/1280px-Buffalo_Tunder_Casino_Gaming_Floor.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Daniellemanieri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Buffalo_Tunder_Casino_Gaming_Floor.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Buffalo Tunder Casino Gaming Floor.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "title": "EEOC sues Horseshoe Casino operator over race and national origin discrimination",
+   "summary": "The EEOC says Centaur Acquisition, LLC denied non-Asian employees access to certain clients, incentives and bonus compensation because of their race and national origin.",
+   "impact": "The suit shows how access to clients and bonus pools can itself be a discrimination exposure, not only hiring and firing decisions.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "casino gaming floor",
+   "kind": "link"
+  },
+  {
+   "id": "9c9b8bd65d1b",
+   "url": "https://www.eeoc.gov/newsroom/smithfield-foods-pay-225000-settle-eeoc-age-discrimination-lawsuit",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ostankino_meat_processing_plant._Administrative_building.jpg/1280px-Ostankino_meat_processing_plant._Administrative_building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Bezik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ostankino_meat_processing_plant._Administrative_building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Ostankino meat processing plant. Administrative building.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "title": "Smithfield Foods to pay $225,000 to settle EEOC age discrimination lawsuit",
+   "summary": "Smithfield Foods and Smithfield Fresh Meats Sales Corporation will pay $225,000 and provide other equitable relief to settle an EEOC age discrimination lawsuit.",
+   "impact": "Age claims continue to produce settlements with programme-level relief, keeping workforce decisions involving older employees under enforcement attention.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "meat processing plant",
+   "kind": "link"
+  },
+  {
+   "id": "d0add6a1bae6",
+   "url": "https://www.eeoc.gov/newsroom/oreilly-auto-parts-pay-150000-eeoc-disability-discrimination-suit",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Auto_Parts_Store.jpg/1280px-Auto_Parts_Store.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Auto_Parts_Store.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Auto Parts Store.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "title": "O'Reilly Auto Parts to pay $150,000 in EEOC disability discrimination suit",
+   "summary": "O'Reilly Auto Parts, a retailer with more than 6,500 stores, will pay $150,000 and provide other relief to settle an EEOC disability discrimination lawsuit.",
+   "impact": "Disability accommodation failures at large store networks remain a steady source of EEOC settlements and injunctive obligations.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "auto parts store shelves",
+   "kind": "link"
+  },
+  {
+   "id": "691b9f967fd4",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-08T18:07+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Skyline_of_Vancouver%2C_BC.jpg/1280px-Skyline_of_Vancouver%2C_BC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_BC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Skyline of Vancouver, BC.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Competition Bureau warns Spring Financial about deceptive marketing concerns",
+   "summary": "The Competition Bureau made an unannounced visit to Spring Financial's Vancouver headquarters to raise concerns about potentially deceptive marketing and urge the company to review its marketing for Competition Act compliance.",
+   "impact": "An unannounced visit is an unusual, visible step that signals the Bureau's growing focus on consumer lending marketing claims.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Vancouver downtown skyline",
+   "kind": "link"
+  },
+  {
+   "id": "a5cf910529af",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-obtains-court-order-in-investigation-of-gfls-acquisition-of-secure.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-08T13:31+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg/1280px-Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Recology Lodal Garbage Truck 14425 in San Francisco.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Competition Bureau obtains court order in probe of GFL's acquisition of SECURE",
+   "summary": "The Competition Bureau obtained a court order to advance its investigation into GFL Environmental's acquisition of SECURE Waste Infrastructure Corp.",
+   "impact": "Court-ordered information demands show the Bureau using its strengthened powers to examine completed deals, extending merger risk after closing.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "garbage truck waste collection",
+   "kind": "link"
+  },
+  {
+   "id": "bb78c5ae69d6",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261208/",
+   "source": "Privacy Commissioner of Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-08T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "Privacy Commissioner of Canada appears before committee on Bill C-34, the Safe Social Media Act",
+   "summary": "Canada's Privacy Commissioner appeared before the House of Commons Standing Committee on Canadian Heritage on Bill C-34, the Safe Social Media Act.",
+   "impact": "The commissioner's evidence feeds into how online-safety legislation will interact with privacy obligations for platforms operating in Canada.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "Parliament Hill Ottawa",
+   "kind": "link"
+  },
+  {
+   "id": "f8b76d2a207f",
+   "url": "https://www.corporatecomplianceinsights.com/year-corporate-governance-entered-mainstream-top-grc-stories-2026/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-09T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg/1280px-Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Surrender_table,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Singapore Surrender table, Singapore History Gallery, National Museum of Singapore - 20151125-01.jpg"
+   },
+   "tier": "press",
+   "topic": "governance",
+   "title": "2026: the year corporate governance entered the mainstream",
+   "summary": "Corporate Compliance Insights reviews 2026's defining stories, from a CEO scandal and a war that closed the Strait of Hormuz to a retooled DOJ and an AI boom no one can quite govern.",
+   "impact": "A year-end review captures how geopolitical shocks, enforcement shifts and AI pressure pushed governance and compliance into boardroom conversations.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "boardroom conference table",
+   "kind": "link"
+  }
+ ],
+ "briefings": {}
+}
