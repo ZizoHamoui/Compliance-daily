@@ -17716,5 +17716,373 @@
    }
   }
  ],
- "v2|boardroom conference table": []
+ "v2|boardroom conference table": [],
+ "v2|cash app payment smartphone": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/1280px-Mobile_Payment.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Richard Tanzer Fotografie / VeroPay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Mobile Payment.jpg"
+   }
+  }
+ ],
+ "v2|croydon town centre buildings": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Croydon_skyline.JPG/1280px-Croydon_skyline.JPG",
+   "credit": {
+    "kind": "commons",
+    "author": "Pafcool2",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Croydon_skyline.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Croydon skyline.JPG"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Skyline_of_Croydon.JPG/1280px-Skyline_of_Croydon.JPG",
+   "credit": {
+    "kind": "commons",
+    "author": "Pafcool2",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Croydon.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Skyline of Croydon.JPG"
+   }
+  }
+ ],
+ "v2|cruise ship at sea": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg/1280px-White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "White Sea–Baltic Canal. Cruise ship A. S. Popov P7120615 2200.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Margaritaville_at_sea_paradise_cruise_ship.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Mdawsonmargaritaville",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Margaritaville_at_sea_paradise_cruise_ship.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Margaritaville at sea paradise cruise ship.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/A_cruise_ship_near_Kochi_sea_mouth.jpg/1280px-A_cruise_ship_near_Kochi_sea_mouth.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Rangan Datta Wiki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_cruise_ship_near_Kochi_sea_mouth.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "A cruise ship near Kochi sea mouth.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Anthem_of_the_Seas_%28ship%2C_2015%29_at_Liverpool_2021-6.jpg/1280px-Anthem_of_the_Seas_%28ship%2C_2015%29_at_Liverpool_2021-6.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Rodhullandemu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anthem_of_the_Seas_(ship,_2015)_at_Liverpool_2021-6.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Anthem of the Seas (ship, 2015) at Liverpool 2021-6.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vision_of_The_Seas_cruise_ship_by_Royal_Caribbean_International%2C_in_Alaska.jpg/1280px-Vision_of_The_Seas_cruise_ship_by_Royal_Caribbean_International%2C_in_Alaska.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Matthew T Rader",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vision_of_The_Seas_cruise_ship_by_Royal_Caribbean_International,_in_Alaska.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Vision of The Seas cruise ship by Royal Caribbean International, in Alaska.jpg"
+   }
+  }
+ ],
+ "v2|manhattan federal courthouse new york": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ken Lund from Reno, Nevada, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Daniel Patrick Moynihan U.S. Courthouse, Manhattan, New York (7237347688).jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Neo-Classical_-_New_York%2C_NY_-_US_Federal_Courthouse_%284%29.jpg/1280px-Neo-Classical_-_New_York%2C_NY_-_US_Federal_Courthouse_%284%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Bmzuckerman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Neo-Classical_-_New_York,_NY_-_US_Federal_Courthouse_(4).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Neo-Classical - New York, NY - US Federal Courthouse (4).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NYC_-New_York_County_Courthouse_-_Daniel_Patrick_Moynihan_US_Courthouse_-_panoramio.jpg/1280px-NYC_-New_York_County_Courthouse_-_Daniel_Patrick_Moynihan_US_Courthouse_-_panoramio.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "giggel",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NYC_-New_York_County_Courthouse_-_Daniel_Patrick_Moynihan_US_Courthouse_-_panoramio.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "NYC -New York County Courthouse - Daniel Patrick Moynihan US Courthouse - panoramio.jpg"
+   }
+  }
+ ],
+ "v2|sausage factory production line": [],
+ "v2|bercy ministry building paris": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG/1280px-Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG",
+   "credit": {
+    "kind": "commons",
+    "author": "Dinkum",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Bercy - Ministère de l'Economie et des Finances 4.JPG"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ministere-des-Finances-et-V3.jpg/1280px-Ministere-des-Finances-et-V3.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Pline",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ministere-des-Finances-et-V3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Ministere-des-Finances-et-V3.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rue_Bercy_-_Paris_XII_%28FR75%29_-_2021-05-26_-_4.jpg/1280px-Rue_Bercy_-_Paris_XII_%28FR75%29_-_2021-05-26_-_4.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_Bercy_-_Paris_XII_(FR75)_-_2021-05-26_-_4.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Rue Bercy - Paris XII (FR75) - 2021-05-26 - 4.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pont_de_Bercy%2C_Paris_23_December_2021.jpg/1280px-Pont_de_Bercy%2C_Paris_23_December_2021.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Pierre Blaché from Paris, France",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pont_de_Bercy,_Paris_23_December_2021.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pont de Bercy, Paris 23 December 2021.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Entrep%C3%B4ts_de_Bercy%2C_Paris_-_View_from_Rue_des_Pirogues-de-Bercy_03.jpg/1280px-Entrep%C3%B4ts_de_Bercy%2C_Paris_-_View_from_Rue_des_Pirogues-de-Bercy_03.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Poulpy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4ts_de_Bercy,_Paris_-_View_from_Rue_des_Pirogues-de-Bercy_03.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Entrepôts de Bercy, Paris - View from Rue des Pirogues-de-Bercy 03.jpg"
+   }
+  }
+ ],
+ "v2|military aircraft hangar": [
+  {
+   "score": 2,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pilots_Walking_Towards_Aircraft_Hangar%2C_Randolph_Field_%2811825947764%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Robert Yarnall Richie",
+    "license": "No restrictions",
+    "license_url": "https://www.flickr.com/commons/usage/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pilots_Walking_Towards_Aircraft_Hangar,_Randolph_Field_(11825947764).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pilots Walking Towards Aircraft Hangar, Randolph Field (11825947764).jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/An_aerial_view_of_a_destroyed_aircraft_hangar_in_the_aftermath_of_Operation_Desert_Storm_-_DPLA_-_623e1c3ca90e3181455e5cdc7b3f4604.jpeg/1280px-An_aerial_view_of_a_destroyed_aircraft_hangar_in_the_aftermath_of_Operation_Desert_Storm_-_DPLA_-_623e1c3ca90e3181455e5cdc7b3f4604.jpeg",
+   "credit": {
+    "kind": "commons",
+    "author": "Department of Defense. American Forces Information Service. Defense Visual Infor",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_a_destroyed_aircraft_hangar_in_the_aftermath_of_Operation_Desert_Storm_-_DPLA_-_623e1c3ca90e3181455e5cdc7b3f4604.jpeg",
+    "provider": "Wikimedia Commons",
+    "title": "An aerial view of a destroyed aircraft hangar in the aftermath of Operation Desert Storm - DPLA - 623e1c3ca90e3181455e5cdc7b3f4604.jpeg"
+   }
+  }
+ ],
+ "v2|nashville metro courthouse": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Unified_Flood_Preparedness_Program_Press_Conference_%285448885941%29.jpg/1280px-Unified_Flood_Preparedness_Program_Press_Conference_%285448885941%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "U.S. Army Corps of Engineers Nashville District",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unified_Flood_Preparedness_Program_Press_Conference_(5448885941).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Unified Flood Preparedness Program Press Conference (5448885941).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Unified_Flood_Preparedness_Program_Press_Conference_%285449495632%29.jpg/1280px-Unified_Flood_Preparedness_Program_Press_Conference_%285449495632%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "U.S. Army Corps of Engineers Nashville District",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unified_Flood_Preparedness_Program_Press_Conference_(5449495632).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Unified Flood Preparedness Program Press Conference (5449495632).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Unified_Flood_Preparedness_Program_Press_Conference_%285449499588%29.jpg/1280px-Unified_Flood_Preparedness_Program_Press_Conference_%285449499588%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "U.S. Army Corps of Engineers Nashville District",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unified_Flood_Preparedness_Program_Press_Conference_(5449499588).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Unified Flood Preparedness Program Press Conference (5449499588).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Unified_Flood_Preparedness_Program_Press_Conference_%285448889389%29.jpg/1280px-Unified_Flood_Preparedness_Program_Press_Conference_%285448889389%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "U.S. Army Corps of Engineers Nashville District",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unified_Flood_Preparedness_Program_Press_Conference_(5448889389).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Unified Flood Preparedness Program Press Conference (5448889389).jpg"
+   }
+  }
+ ],
+ "v2|container port cargo ship": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/1280px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "MAERSK HANOI Container Ship (Port Koper SIKOP, 2023).jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Cargo_ship_Susan_Borchard_at_Port_of_Barcelona_container_terminal_-_6_Oct._2011.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Matthew Gee",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cargo_ship_Susan_Borchard_at_Port_of_Barcelona_container_terminal_-_6_Oct._2011.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Cargo ship Susan Borchard at Port of Barcelona container terminal - 6 Oct. 2011.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Port_bow_view_of_the_Russian_merchant_container_ship_CHITA_underway._The_ship_has_numerous_commercial_vehicles_as_deck_cargo_-_DPLA_-_e120d3e0e4cf053032385cc8b2eca1fe.jpeg/1280px-thumbnail.jpeg",
+   "credit": {
+    "kind": "commons",
+    "author": "Department of Defense. American Forces Information Service. Defense Visual Infor",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Port_bow_view_of_the_Russian_merchant_container_ship_CHITA_underway._The_ship_has_numerous_commercial_vehicles_as_deck_cargo_-_DPLA_-_e120d3e0e4cf053032385cc8b2eca1fe.jpeg",
+    "provider": "Wikimedia Commons",
+    "title": "Port bow view of the Russian merchant container ship CHITA underway. The ship has numerous commercial vehicles as deck cargo - DPLA - e120d3e0e4cf053032385cc8b2eca1fe.jpeg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cargo_ship_Primero_-_ENI_02327462_-_moored_at_Eurogate_Container_Terminal_Hamburg-9463.jpg/1280px-Cargo_ship_Primero_-_ENI_02327462_-_moored_at_Eurogate_Container_Terminal_Hamburg-9463.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cargo_ship_Primero_-_ENI_02327462_-_moored_at_Eurogate_Container_Terminal_Hamburg-9463.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Cargo ship Primero - ENI 02327462 - moored at Eurogate Container Terminal Hamburg-9463.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Atlantic_Monaco_cargo_ship_at_the_port_of_Marseille%2C_France.jpg/1280px-Atlantic_Monaco_cargo_ship_at_the_port_of_Marseille%2C_France.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Charles",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Monaco_cargo_ship_at_the_port_of_Marseille,_France.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Atlantic Monaco cargo ship at the port of Marseille, France.jpg"
+   }
+  }
+ ]
 }

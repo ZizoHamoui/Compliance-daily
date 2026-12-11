@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-11",
+ "lead_id": "f24a84ff11f5",
+ "editor_note": "Block's $964 million money-laundering deal, a school fined for sanctions breaches and a cruise-line pollution settlement all show programmes falling behind the business, as the Justice Department restaffs its foreign bribery unit for 2027.",
+ "bottom_line": [
+  {
+   "id": "f24a84ff11f5",
+   "text": "Block agreed a roughly $964 million deferred prosecution deal over Cash App's anti-money laundering failures, about $764 million after credits."
+  },
+  {
+   "id": "8eeb457af82c",
+   "text": "The Justice Department is nearly doubling its FCPA prosecutor team and planning more foreign bribery cases in 2027."
+  },
+  {
+   "id": "5c8dd458ba08",
+   "text": "OFSI fined a London private school £140,000 for accepting fees from relatives of a sanctioned Russian over four years."
+  }
+ ],
+ "stat": {
+  "id": "f24a84ff11f5",
+  "text": "169,000: Cash App's backlog of unreviewed monitoring alerts by 2020, up from about 18,000 in 2018, per New York regulators."
+ },
+ "podcast_brief": "## The day in one line\n\nThree very different organisations, a fintech giant, a London private school and the world's largest cruise operator, are each paying for compliance programmes that did not keep up with the business. Meanwhile the Justice Department is restaffing its foreign bribery unit for a busier 2027.\n\n## Story 1 — Block's $964 million deal over Cash App's money-laundering controls\n\n**The facts.**\n- Block, the company behind Cash App and Square, has agreed a deferred prosecution agreement with the US Justice Department over its anti-money laundering programme. Trade press reported the agreement on 8 December.\n- The gross figure is about $964 million. Block says credits of roughly $200 million for earlier regulatory settlements bring the net payment to about $764 million, which it had already set aside at the end of September.\n- The charge that would be deferred is a failure to maintain an effective anti-money laundering programme under the Bank Secrecy Act. The deferral runs for three years; if Block meets its obligations, prosecutors would ask the court to dismiss the charge.\n- Block's November quarterly filing described the deal as an agreement in principle that still needed final sign-off and court approval, and warned the final cost could exceed what it had accrued. Reports this week describe the company as having agreed to pay, but the precise final terms, including whether there is a monitor, have not been confirmed in a public Justice Department release that we could check.\n\n**Background.**\n- The Justice Department began looking at Cash App's controls in 2023, after a short-seller report accused the platform of weak customer checks. The SEC ran its own inquiry and closed it in March 2026 without recommending action.\n- In April 2025, New York's financial regulator fined Block $40 million and required an independent monitor. It found weaknesses in customer due diligence and in transaction monitoring for both ordinary money transfers and bitcoin. Cash App's backlog of unreviewed monitoring alerts rose from about 18,000 in 2018 to more than 169,000 by 2020.\n- Other actions followed: an $80 million settlement with a group of state financial regulators in 2025, a Consumer Financial Protection Bureau order over fraud protections, and a $45 million settlement with dozens of state attorneys general in 2026.\n\n**Who's affected.**\n- Fintech, payments and crypto companies that onboard consumers at scale.\n\n**Why it matters.** This is among the largest Bank Secrecy Act resolutions with a technology-led payments company, and it shows prosecutors applying bank-style expectations to apps that grew faster than their controls. The story is not one rogue transaction but a programme that fell behind: alerts piled up, customer checks lagged, and multiple regulators stepped in before prosecutors did.\n\n**How this comes up with a GC or CLO.** Legal leaders at fast-growing companies are likely to use Block as the cautionary example of compliance capacity lagging growth, especially the alert backlog figure.\n\n**Questions a buyer might ask.**\n- How would we know if our own alert or case backlog was growing faster than our team could clear it?\n- What does a deferred prosecution agreement usually require of a company during the three years?\n- How do prosecutors credit penalties already paid to other regulators for the same conduct?\n\n## Story 2 — The Justice Department plans an FCPA ramp-up\n\n**The facts.**\n- The compliance publication Radical Compliance reported on 10 December that the Justice Department is hiring more prosecutors for its Foreign Corrupt Practices Act work, nearly doubling the team in the coming weeks, with more hires planned after that.\n- According to the report, the department intends to put the new prosecutors to work in 2027 on a stepped-up pipeline of foreign bribery cases.\n\n**Background.**\n- In early 2025, an executive order paused new FCPA enforcement while the department reviewed its approach. In June 2025 new guidelines narrowed the focus to cases tied to cartels, harm to US competitors, national security and serious misconduct.\n- Over the following months, press reports described the FCPA unit shrinking as prosecutors left, and new corporate resolutions slowed sharply.\n\n**Who's affected.**\n- Companies that rely on agents, distributors and joint-venture partners in higher-risk markets.\n- Legal and compliance leaders who scaled back anti-bribery investment during the enforcement pause.\n\n**Why it matters.** Staffing is one of the clearest signals of enforcement intent. A near-doubling of the team after a lean period suggests the slowdown in foreign bribery cases was temporary and that 2027 could bring more investigations and resolutions.\n\n**How this comes up with a GC or CLO.** General counsel who heard that FCPA enforcement was over are likely to ask whether that view still holds. Compliance officers may cite this report when arguing that third-party due diligence and investigations capacity cannot be cut back.\n\n**Questions a buyer might ask.**\n- Which kinds of bribery cases is the department most likely to prioritise under its narrower guidelines?\n- Does more staffing change how valuable self-disclosure is?\n\n## Story 3 — UK sanctions office fines a private school £140,000\n\n**The facts.**\n- The UK's Office of Financial Sanctions Implementation, OFSI, fined the Russell School Trust, which runs Royal Russell School in Croydon, £140,000. The penalty notice is dated 17 November and was published on 8 December.\n- Between June 2020 and April 2024, the school accepted ten payments totalling about £192,000 from relatives of a person under an asset freeze. The payments covered fees for three children that the sanctioned person and their spouse were contractually liable for.\n- OFSI found this made funds available for the sanctioned person's benefit, breaching both the older EU-derived Ukraine sanctions rules and the UK's own post-Brexit Russia sanctions regulations. Press reports identify the person as a former governor of Russian-annexed Sevastopol; OFSI's notice does not name them.\n\n**Background.**\n- In April 2020 the school's bank flagged a deposit as possibly linked to the sanctioned person. The school said the payer was a relative, and the bank released the money. OFSI itself then contacted the school, explained the rules and suggested legal advice.\n- The school kept taking payments for about four years, treated the bank's processing as reassurance, signed new contracts for the younger children in 2022, and had no written due diligence policy until 2024.\n- It reported to OFSI in July 2024, but only after its bank and law enforcement had begun investigating. OFSI rated the case as serious. It started at £200,000, lower than usual because of the school's charitable work, and gave 10% off for disclosure, rather than the maximum 30%, because the report was late and poor, plus 20% for settling.\n\n**Who's affected.**\n- Schools, universities, charities, property firms, luxury retailers and professional services firms that serve wealthy international clients.\n\n**Why it matters.** The case shows that an asset freeze can be breached without the sanctioned person ever sending money: a relative paying their bills is enough. It also shows how heavily OFSI weighs warnings that were raised and ignored, here from both the bank and OFSI itself.\n\n**How this comes up with a GC or CLO.** Legal leaders outside financial services may raise this as evidence that sanctions are not only a banking problem.\n\n**Questions a buyer might ask.**\n- Does our screening look at who is paying, not just who we contract with?\n- How much credit does a voluntary disclosure earn if it comes after an investigation has started?\n\n## Story 4 — Carnival settles nationwide Clean Water Act violations\n\n**The facts.** The Justice Department and EPA announced a settlement with Carnival Corporation and its subsidiaries over alleged nationwide Clean Water Act violations by cruise ships that illegally discharged wastewater in US coastal waters.\n\n**Background.** Carnival has a long environmental compliance history: its Princess line pleaded guilty to pollution offences in 2016, and the group paid $20 million in 2019 for violating the probation that followed.\n\n**Who's affected.** Shipping, cruise and other companies with dispersed operations.\n\n**Why it matters.** Repeat cases test whether a compliance programme actually changes behaviour across a global fleet.\n\n**How this comes up with a GC or CLO.** It is a ready example of how past probation history shapes how regulators read new violations.\n\n**Questions a buyer might ask.**\n- How do we show that environmental controls work on every site, not just on paper?\n\n## Story 5 — A new Health Care Fraud Task Force in Manhattan\n\n**The facts.** The Justice Department formed a Health Care Fraud Task Force in the Southern District of New York, pairing the US Attorney's Office with the National Fraud Enforcement Division's Health Care Fraud Section.\n\n**Background.** It is the newest location in the department's network of specialised health care fraud teams.\n\n**Who's affected.** Hospitals, clinics, pharmacies, equipment suppliers and billing firms in the New York area.\n\n**Why it matters.** A dedicated unit in such a prominent district means more data-driven investigations of billing patterns.\n\n**How this comes up with a GC or CLO.** Health care legal teams are likely to see it as a sign of more subpoenas and False Claims Act exposure locally.\n\n**Questions a buyer might ask.**\n- What kinds of billing patterns do these task forces typically look for first?\n\n## Story 6 — Viscofan USA pays $382,500 to settle discrimination charges\n\n**The facts.** Sausage-casing maker Viscofan USA agreed to pay $382,500 to resolve EEOC charges of race, national origin, age and disability discrimination.\n\n**Background.** The EEOC has been withdrawing guidance this year, but it continues to resolve individual charges.\n\n**Who's affected.** Manufacturers and employers with large hourly workforces.\n\n**Why it matters.** Workplace-conduct complaints remain a live source of legal cost even as federal policy shifts.\n\n**How this comes up with a GC or CLO.** Employment counsel may cite it to show that enforcement has not stopped.\n\n**Questions a buyer might ask.**\n- How do we spot patterns in internal complaints before they become agency charges?\n\n## Story 7 — Dutch regulator doubles its AI rights-assessment pilot\n\n**The facts.** Since November, 23 organisations have been testing the fundamental rights impact assessment for AI systems with the Dutch data protection authority, which more than doubled the pilot's size because of strong interest.\n\n**Background.** The EU AI Act requires certain deployers of high-risk AI to carry out these assessments.\n\n**Who's affected.** Public bodies, banks, insurers and employers using AI in decisions about people.\n\n**Why it matters.** Early regulator pilots will shape what a credible assessment looks like.\n\n**How this comes up with a GC or CLO.** Legal teams preparing for the AI Act may ask what regulators expect these assessments to contain.\n\n**Questions a buyer might ask.**\n- Who inside the organisation should own an AI rights assessment?\n\n## Story 8 — Canada sanctions Iranian officials and entities\n\n**The facts.** Foreign Affairs Minister Anita Anand announced sanctions on five Iranian individuals and two state-directed entities under Canada's Iran regulations for gross and widespread human rights violations.\n\n**Background.** Canada's government links the listings to Iran's repression of protests, including those in January 2026.\n\n**Who's affected.** Banks, payment firms and exporters screening against Canadian lists.\n\n**Why it matters.** Each listing adds to screening duties and to overlap with US and UK Iran measures.\n\n**How this comes up with a GC or CLO.** Compliance teams may raise how quickly new listings reach their screening tools.\n\n**Questions a buyer might ask.**\n- How fast do new government listings flow into our screening?\n\n## Story 9 — French watchdog faults tax authority over data breach\n\n**The facts.** France's data protection authority found GDPR and security failings at the tax authority after a breach last summer that affected more than 700,000 individuals and businesses.\n\n**Background.** The finding follows an investigation into how the breach happened.\n\n**Who's affected.** Public bodies and organisations holding large volumes of sensitive personal data.\n\n**Why it matters.** Regulators are applying the same security standards to government as to companies.\n\n**How this comes up with a GC or CLO.** Privacy leaders may use it as an example of access-control gaps turning into legal findings.\n\n**Questions a buyer might ask.**\n- What did the regulator say the tax authority got wrong?\n\n## Story 10 — Canada's privacy regulator closes PowerSchool case\n\n**The facts.** The Privacy Commissioner of Canada said it is satisfied with the enhanced security measures PowerSchool adopted after a cyberattack.\n\n**Background.** The education-software provider had suffered a cyberattack.\n\n**Who's affected.** Technology vendors serving schools and the institutions that rely on them.\n\n**Why it matters.** It shows a major breach case closed through remediation commitments.\n\n**How this comes up with a GC or CLO.** It is a reference point for how vendors are judged after incidents.\n\n**Questions a buyer might ask.**\n- What would a regulator expect from us if a key vendor were breached?\n\n## Story 11 — Dual citizen charged over defence services to China's military\n\n**The facts.** Augusto Borys Reyes Cuenca, a US and Ecuadorian citizen, was arrested in Ecuador on a US extradition request and charged with providing defence services to the Chinese military and with money laundering.\n\n**Background.** Export-control cases tied to China remain a Justice Department priority.\n\n**Who's affected.** Aerospace, defence and technology exporters.\n\n**Why it matters.** Defence services can be exported through knowledge and training, not only goods.\n\n**How this comes up with a GC or CLO.** Export-control teams may cite it when discussing staff and contractor activity abroad.\n\n**Questions a buyer might ask.**\n- Do our controls cover services and know-how, not just shipments?\n\n## Story 12 — French markets regulator fines an adviser and its manager\n\n**The facts.** The AMF's enforcement committee fined a financial investment adviser and its manager a total of €380,000.\n\n**Background.** French regulators routinely sanction both firms and their leaders.\n\n**Who's affected.** Investment advisers and their managers.\n\n**Why it matters.** Personal penalties reinforce individual accountability.\n\n**How this comes up with a GC or CLO.** It is an example of managers being sanctioned alongside firms.\n\n**Questions a buyer might ask.**\n- When do regulators pursue individuals as well as the firm?\n\n## Story 13 — Justice Department finds Nashville contracting programme discriminatory\n\n**The facts.** The Justice Department found that Nashville's metropolitan government discriminated against non-minority-owned businesses through its contracting programme.\n\n**Background.** Federal agencies have been challenging diversity programmes throughout the year.\n\n**Who's affected.** Public bodies and their contractors.\n\n**Why it matters.** Supplier-diversity commitments now face legal scrutiny.\n\n**How this comes up with a GC or CLO.** Procurement and legal teams may revisit supplier-diversity language.\n\n**Questions a buyer might ask.**\n- Could our supplier programmes face similar challenges?\n\n## Story 14 — Labor Department finalises 401(k) investment selection rule\n\n**The facts.** The Labor Department issued a final rule on fiduciary duties when selecting investment options for 401(k) plans, saying it broadens options for more than 90 million Americans.\n\n**Background.** Plan fiduciaries have long faced lawsuits over investment choices.\n\n**Who's affected.** Every employer that sponsors a 401(k) plan.\n\n**Why it matters.** It reshapes the process plan committees follow.\n\n**How this comes up with a GC or CLO.** Benefits counsel may raise it in governance discussions.\n\n**Questions a buyer might ask.**\n- How should committees document investment choices?\n\n## Story 15 — EU tightens enforcement on cheap e-commerce goods\n\n**The facts.** The EU is stepping up enforcement on cheap foreign goods sold online, funded through fees on online sales.\n\n**Background.** Brussels has been pressing large online marketplaces over product safety.\n\n**Who's affected.** Online marketplaces and their sellers.\n\n**Why it matters.** More funded enforcement means more checks on product supply chains.\n\n**How this comes up with a GC or CLO.** Marketplace legal teams may ask how the fees will work.\n\n**Questions a buyer might ask.**\n- Who pays the fees, the marketplace or the seller?\n\n",
+ "cards": [
+  {
+   "id": "f24a84ff11f5",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "Block agrees $964 million Justice Department deal over Cash App money-laundering controls",
+   "summary": "Block, owner of Cash App and Square, has agreed a deferred prosecution agreement worth about $964 million gross, about $764 million after credits, over allegations it failed to maintain an effective anti-money laundering programme.",
+   "impact": "One of the largest Bank Secrecy Act resolutions with a fintech, it ties rapid customer growth and unworked monitoring alerts directly to criminal exposure for the company.",
+   "industries": [
+    "financial_services",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Cash App payment smartphone",
+   "source": "AI Briefing · Block securities filings",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/1280px-Mobile_Payment.jpg",
+   "region": "US",
+   "lang": "en",
+   "topic": "aml_sanctions",
+   "published": "2026-12-08",
+   "storyline": "block-cash-app-aml",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Richard Tanzer Fotografie / VeroPay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Mobile Payment.jpg"
+   }
+  },
+  {
+   "id": "8eeb457af82c",
+   "url": "https://www.radicalcompliance.com/2026/12/10/justice-dept-plans-fcpa-ramp-up/",
+   "source": "Radical Compliance",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-10T17:35+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement_policy",
+   "kind": "link",
+   "title": "Justice Department plans FCPA ramp-up",
+   "summary": "The Justice Department is hiring more FCPA prosecutors, nearly doubling the team in the coming weeks with more hires to follow, and plans a stepped-up pipeline of foreign bribery cases in 2027.",
+   "impact": "After a year of reduced foreign bribery enforcement, more prosecutors signals renewed corporate exposure for bribery through agents and intermediaries heading into 2027.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "rule",
+   "image_query": "Robert F. Kennedy Department of Justice Building"
+  },
+  {
+   "id": "5c8dd458ba08",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "UK sanctions office fines private school £140,000 over fees linked to sanctioned Russian",
+   "summary": "OFSI fined the trust behind Royal Russell School £140,000 after it accepted ten payments totalling about £192,000 from relatives of a sanctioned person to cover that person's school-fee obligations between 2020 and 2024.",
+   "impact": "The case extends sanctions enforcement to schools and charities and shows OFSI penalising ignored red flags and third-party payments that settle a designated person's debts.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Croydon town centre buildings",
+   "source": "AI Briefing · OFSI penalty notice",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Croydon_skyline.JPG/1280px-Croydon_skyline.JPG",
+   "region": "UK",
+   "lang": "en",
+   "topic": "aml_sanctions",
+   "published": "2026-12-08",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Pafcool2",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Croydon_skyline.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Croydon skyline.JPG"
+   }
+  },
+  {
+   "id": "3aed0b79320d",
+   "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-10T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg/1280px-White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:White_Sea%E2%80%93Baltic_Canal._Cruise_ship_A._S._Popov_P7120615_2200.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "White Sea–Baltic Canal. Cruise ship A. S. Popov P7120615 2200.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "Carnival settles nationwide Clean Water Act violations over cruise-ship wastewater discharges",
+   "summary": "The Justice Department and EPA announced a settlement with Carnival Corporation, operator of the world's largest cruise fleet, and its subsidiaries over alleged nationwide Clean Water Act violations from illegal wastewater discharges in US coastal waters.",
+   "impact": "A repeat environmental case against a company with a past compliance-probation history underlines how regulators measure whether programmes change conduct across a global fleet.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "cruise ship at sea"
+  },
+  {
+   "id": "c738aa105446",
+   "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-10T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/1280px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ken Lund from Reno, Nevada, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Daniel Patrick Moynihan U.S. Courthouse, Manhattan, New York (7237347688).jpg"
+   },
+   "tier": "official",
+   "topic": "false_claims",
+   "kind": "link",
+   "title": "Justice Department and SDNY launch Health Care Fraud Task Force in Manhattan",
+   "summary": "The Justice Department formed a Health Care Fraud Task Force in the Southern District of New York, a partnership between the US Attorney's Office and the National Fraud Enforcement Division's Health Care Fraud Section, its newest location.",
+   "impact": "Adding a dedicated health-care fraud unit in the country's most prominent federal district widens enforcement reach over providers, suppliers and billing practices in the region.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Manhattan federal courthouse New York"
+  },
+  {
+   "id": "0a5f2579ec82",
+   "url": "https://www.eeoc.gov/newsroom/viscofan-usa-pay-382500-resolve-federal-race-and-national-origin-discrimination-charges",
+   "source": "U.S. EEOC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-10T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Viscofan USA to pay $382,500 to resolve race and national origin discrimination charges",
+   "summary": "Sausage casing manufacturer Viscofan USA agreed to pay $382,500 to resolve pending charges of race, national origin, age and disability discrimination filed with the EEOC, the agency announced.",
+   "impact": "Even as the EEOC narrows its guidance, it continues to resolve discrimination charges against manufacturers, keeping workplace-conduct complaints a live source of legal exposure.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "sausage factory production line",
+   "storyline": "eeoc-guidance-rollback"
+  },
+  {
+   "id": "16bfc6ef14fa",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-10T15:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Hague_Government_and_business_buildings_1.JPG/1280px-The_Hague_Government_and_business_buildings_1.JPG",
+   "image_credit": {
+    "kind": "commons",
+    "author": "me",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Hague_Government_and_business_buildings_1.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "The Hague Government and business buildings 1.JPG"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "kind": "link",
+   "title": "Dutch data regulator more than doubles pilot on AI fundamental rights impact assessments",
+   "summary": "Since November, 23 organisations have been testing the fundamental rights impact assessment (FRIA) for AI systems with the Dutch data protection authority, which has more than doubled the number of participants because of strong interest.",
+   "impact": "FRIAs are an EU AI Act duty for certain high-risk deployers, and early regulator pilots are shaping what a credible assessment will look like.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "rule",
+   "image_query": "The Hague government buildings"
+  },
+  {
+   "id": "66bc22b9db40",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-additional-sanctions-against-iranian-individuals-and-entities.html",
+   "source": "Global Affairs Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-10T21:50+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lester_B._Pearson_Building_%E2%80%93_Ottawa%2C_ON_%E2%80%93_%282018-05-27%29.jpeg/1280px-Lester_B._Pearson_Building_%E2%80%93_Ottawa%2C_ON_%E2%80%93_%282018-05-27%29.jpeg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ryan Sharpe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lester_B._Pearson_Building_%E2%80%93_Ottawa,_ON_%E2%80%93_(2018-05-27).jpeg",
+    "provider": "Wikimedia Commons",
+    "title": "Lester B. Pearson Building – Ottawa, ON – (2018-05-27).jpeg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Canada sanctions five Iranian individuals and two state-directed entities over human rights abuses",
+   "summary": "Foreign Affairs Minister Anita Anand announced sanctions on five Iranian individuals and two state-directed entities under the Special Economic Measures (Iran) Regulations for their involvement in gross and widespread human rights violations.",
+   "impact": "Each new Canadian listing extends screening obligations for banks and exporters and adds to the growing overlap between Canadian, US and UK Iran sanctions.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Lester B. Pearson Building Ottawa"
+  },
+  {
+   "id": "c7b8bb154cdc",
+   "url": "https://www.rapporteur.com/news/french-watchdog-finds-gdpr-and-security-failings-at-tax-authority/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-10T12:15+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG/1280px-Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dinkum",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Bercy - Ministère de l'Economie et des Finances 4.JPG"
+   },
+   "tier": "press",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "French watchdog finds GDPR and security failings at tax authority after data breach",
+   "summary": "France's data protection authority found GDPR and security failings at the country's tax authority following last summer's data breach, which affected more than 700,000 individuals and businesses.",
+   "impact": "Regulators are holding public bodies to the same breach-security standards as companies, and a breach of this scale shows how access-control gaps become legal findings.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Bercy ministry building Paris"
+  },
+  {
+   "id": "dfebbaac6ae2",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261210/",
+   "source": "Privacy Commissioner of Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-10T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Acer_desktop_computers_in_computer_classroom_of_Baozhong_Junior_High_School_20121009.jpg/1280px-Acer_desktop_computers_in_computer_classroom_of_Baozhong_Junior_High_School_20121009.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "褒忠國中 雲端網",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Acer_desktop_computers_in_computer_classroom_of_Baozhong_Junior_High_School_20121009.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Acer desktop computers in computer classroom of Baozhong Junior High School 20121009.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "Privacy Commissioner of Canada satisfied with PowerSchool's security measures after cyberattack",
+   "summary": "Canada's Privacy Commissioner said it is satisfied with the enhanced security measures PowerSchool put in place following a cyberattack.",
+   "impact": "The outcome shows the regulator closing a major breach case through remediation commitments, a template for how third-party technology providers are judged after incidents.",
+   "industries": [
+    "tech",
+    "public_sector"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "ruling",
+   "image_query": "school classroom computers"
+  },
+  {
+   "id": "987458b609e1",
+   "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-10T12:00+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pilots_Walking_Towards_Aircraft_Hangar%2C_Randolph_Field_%2811825947764%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Robert Yarnall Richie",
+    "license": "No restrictions",
+    "license_url": "https://www.flickr.com/commons/usage/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pilots_Walking_Towards_Aircraft_Hangar,_Randolph_Field_(11825947764).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pilots Walking Towards Aircraft Hangar, Randolph Field (11825947764).jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Dual US-Ecuadorian citizen charged with providing defense services to Chinese military and money laundering",
+   "summary": "Augusto Borys Reyes Cuenca, a 49-year-old US and Ecuadorian citizen, was arrested in Ecuador on a US extradition request and faces charges of providing defense services to the Chinese military and money laundering.",
+   "impact": "Export-control prosecutions tied to China remain a Justice Department priority, keeping defense-services rules and intermediaries on the radar of aerospace and defense compliance teams.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "military aircraft hangar"
+  },
+  {
+   "id": "23d13ea1db75",
+   "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-un-conseiller-en-investissements-financiers-et-son-14?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-11T08:06+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg/1280px-Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "JLPC",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Paris Palais Brongniart détail 2012.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "French markets regulator fines investment adviser and its manager €380,000",
+   "summary": "The AMF Enforcement Committee sanctioned a financial investment adviser and its manager with penalties totalling €380,000.",
+   "impact": "Personal penalties for a firm's manager alongside the firm itself reflect regulators' continuing focus on individual accountability in investment advice.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Palais Brongniart Paris"
+  },
+  {
+   "id": "034cb4563e48",
+   "url": "https://www.justice.gov/opa/pr/justice-department-finds-nashville-engaged-racial-discrimination-through-contracting-program",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Unified_Flood_Preparedness_Program_Press_Conference_%285448885941%29.jpg/1280px-Unified_Flood_Preparedness_Program_Press_Conference_%285448885941%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "U.S. Army Corps of Engineers Nashville District",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unified_Flood_Preparedness_Program_Press_Conference_(5448885941).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Unified Flood Preparedness Program Press Conference (5448885941).jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Justice Department finds Nashville discriminated against non-minority businesses in contracting programme",
+   "summary": "The Justice Department found that Nashville's Metropolitan Government has engaged, and continues to engage, in discrimination on the basis of race, colour and national origin against non-minority owned businesses through its contracting programme.",
+   "impact": "The finding extends federal scrutiny of diversity programmes into public procurement, putting supplier-diversity commitments of contractors and their customers under closer legal review.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Nashville Metro Courthouse"
+  },
+  {
+   "id": "777774fcd822",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261208",
+   "source": "U.S. Department of Labor",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-08T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg/1280px-Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Department of Labor sign Washington DC 2025-02-04 12-38-46.jpg"
+   },
+   "tier": "official",
+   "topic": "governance",
+   "kind": "link",
+   "title": "Labor Department finalizes rule on 401(k) fiduciaries' investment selection",
+   "summary": "The Labor Department's Employee Benefits Security Administration issued a final rule on fiduciary duties in selecting designated investment alternatives, which it says increases potential retirement investment options for more than 90 million Americans.",
+   "impact": "The rule reshapes the process duties of plan fiduciaries, a board-level governance and litigation exposure for every employer sponsoring a 401(k) plan.",
+   "industries": [
+    "all",
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "rule",
+   "image_query": "Frances Perkins Building Washington"
+  },
+  {
+   "id": "918fcba4ce6d",
+   "url": "https://www.rapporteur.com/news/eu-tightens-screws-on-cheap-foreign-ecommerce-goods/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-10T12:33+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/1280px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "MAERSK HANOI Container Ship (Port Koper SIKOP, 2023).jpg"
+   },
+   "tier": "press",
+   "topic": "third_party_risk",
+   "kind": "link",
+   "title": "EU tightens enforcement on cheap foreign e-commerce goods",
+   "summary": "The EU is tightening controls on cheap foreign goods sold online, with enforcement of its product rules to be funded through fees on online sales.",
+   "impact": "Fee-funded enforcement gives EU product-safety regulators new resources, raising exposure for marketplaces and the suppliers that sell through them.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "proposal",
+   "image_query": "container port cargo ship"
+  }
+ ],
+ "briefings": {
+  "f24a84ff11f5": {
+   "headline": "Block agrees $964 million Justice Department deal over Cash App money-laundering controls",
+   "dek": "A three-year deferred prosecution agreement caps a string of regulatory actions over the payments app's compliance programme.",
+   "body_md": "Block, Inc., the company behind Cash App and Square, has agreed to resolve a long-running Justice Department investigation into its anti-money laundering controls through a deferred prosecution agreement with a gross value of about $964 million, according to the company's securities filings and reporting this week.\n\nUnder the arrangement described in Block's quarterly filing, the Justice Department would defer for three years a charge that Block failed to maintain an effective anti-money laundering programme, in violation of the Bank Secrecy Act. If Block meets its obligations over that period, prosecutors would ask for the charge to be dismissed. Block has said that credits of about $200 million for earlier regulatory resolutions bring the net payment down to roughly $764 million, the amount it had set aside as of 30 September 2026. The company first disclosed an agreement in principle in its November filing and warned that the final terms required sign-off by all parties and court approval, and could cost more than the amount it had accrued.\n\n### Background\n\nThe Justice Department has been examining Cash App's controls since 2023, after a short-seller report alleged weak customer checks on the platform. The SEC opened a parallel inquiry and closed it in March 2026 without recommending enforcement action.\n\nThe criminal resolution follows a series of civil and regulatory actions over the same period. In April 2025, New York's Department of Financial Services ordered Block to pay $40 million and appoint an independent monitor after finding weaknesses in customer due diligence and transaction monitoring for both fiat and bitcoin activity. The regulator found that Cash App's backlog of unreviewed monitoring alerts had grown from about 18,000 in 2018 to more than 169,000 by 2020. Other 2025 actions included an $80 million settlement with a group of state financial regulators and a Consumer Financial Protection Bureau order over fraud protections, followed in 2026 by a $45 million settlement with state attorneys general. Commentators have noted it is not yet clear which of these earlier payments make up the credit.\n\n### What this means for legal and compliance leaders\n\nThe case is one of the largest Bank Secrecy Act resolutions against a fintech company, and it shows the Justice Department treating a payments app's compliance programme with the same seriousness it has applied to banks. The core allegation is not a single bad transaction but a programme that did not keep pace with rapid customer growth, a pattern visible in the alert backlog. The resolution also illustrates how regulators and prosecutors now credit earlier penalties for the same conduct, so the headline figure and the net cost can differ sharply. For companies growing quickly in regulated markets, the case links product expansion, onboarding controls and monitoring capacity directly to criminal exposure.\n\n### Questions you may hear\n\n- How did an alert backlog that size go unaddressed for so long, and who was told?\n- Does a deferred prosecution agreement with a fintech bring a monitor or new reporting duties?\n- How do prosecutors decide how much credit to give for earlier regulatory penalties?",
+   "sources": [
+    {
+     "title": "Block's $764 Million Bank Secrecy Act Deal: When a Fintech Grows Faster Than Its Controls",
+     "publisher": "Corruption, Crime & Compliance (Volkov Law)",
+     "url": "https://blog.volkovlaw.com/2026/11/blocks-764-million-bank-secrecy-act-deal-when-a-fintech-grows-faster-than-its-controls/"
+    },
+    {
+     "title": "Block Reaches $964M DOJ Deal Over AML Compliance Lapses",
+     "publisher": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/block-reaches-964m-doj-deal-over-aml-compliance-lapses"
+    },
+    {
+     "title": "Block Inc. Agrees to Pay $964 Million to Resolve Justice Department Anti-Money Laundering Charges",
+     "publisher": "WiseVoter",
+     "url": "https://wisevoter.com/world/us/2026/12/08/block-inc-pays-964-million-doj-aml-case"
+    }
+   ],
+   "prompted_by": {
+    "title": "Block agrees to pay $964M to settle DOJ charges of inadequate AML",
+    "publisher": "Compliance Week",
+    "url": "https://www.complianceweek.com/financial-services/block-agrees-to-pay-964m-to-settle-doj-charges-of-inadequate-aml/"
+   }
+  },
+  "5c8dd458ba08": {
+   "headline": "UK sanctions office fines private school £140,000 over fees linked to sanctioned Russian",
+   "dek": "OFSI says the school ignored warnings and kept taking fee payments from a designated person's relatives for four years.",
+   "body_md": "The UK's Office of Financial Sanctions Implementation (OFSI) has fined a private school in Croydon £140,000 for accepting school fees that benefited a person subject to Russia-related sanctions, in a case that extends sanctions enforcement well beyond banks and trading firms.\n\nAccording to OFSI's penalty notice, dated 17 November 2026 and published on 8 December, the Russell School Trust, which runs Royal Russell School, took ten payments totalling £192,039.87 between June 2020 and April 2024. The payments came from family members of an unnamed designated person and covered fees for three children, which the designated person and their spouse were contractually liable to pay. OFSI found that by invoicing and accepting these payments, the school made funds available for the designated person's benefit, breaching both the earlier EU-derived Ukraine sanctions regulations and the UK's post-Brexit Russia sanctions regulations.\n\n### How the breach happened\n\nIn April 2020 the school's bank flagged a deposit as possibly linked to the sanctioned individual. The school told the bank the payer was a family member, and the payment was released. OFSI then contacted the school, explained the asset-freeze rules and suggested it might take legal advice. The school nonetheless continued to accept payments for about four years, treated the bank's processing of the money as a sign that it was compliant, and signed further contracts for the younger children in 2022. It had no written due diligence policy until 2024.\n\nThe school reported the payments to OFSI in July 2024, but only after its bank and law enforcement had begun investigating. OFSI rated the case as serious, citing the value, the repeated breaches, the fact that Russia sanctions are a strategic priority and the school's failure to understand the rules. It set a baseline penalty of £200,000, below its usual level for that rating because of the school's charitable purpose, then gave a 10% discount for disclosure, rather than the maximum 30%, because the initial report was late and of poor quality, plus 20% for settling.\n\n### What this means for legal and compliance leaders\n\nThe case shows that third-party payments can breach an asset freeze when they settle a sanctioned person's debts, even if that person never sends money. It also shows the weight OFSI places on red flags that were raised and ignored: here, both the bank's query and OFSI's own contact. Commentators have pointed out that OFSI's language about the school \"failing to prevent\" payments has no basis in a specific UK offence, but it signals how the regulator views organisations that leave screening and escalation to their banks.\n\n### Questions you may hear\n\n- Does our screening cover people who pay on behalf of a customer, not just the customer?\n- How much is a voluntary disclosure worth if it comes after an investigation has started?\n- Would a bank processing a payment ever count as clearance in OFSI's eyes?",
+   "sources": [
+    {
+     "title": "Penalty notice: Russell School Trust (Royal Russell School)",
+     "publisher": "OFSI, HM Treasury",
+     "url": "https://assets.publishing.service.gov.uk/media/6b17c1604a06f5749bebde6a/Royal_Russell_School_Penalty.pdf"
+    },
+    {
+     "title": "UK – OFSI imposes fine of £140,000 on a school for taking funds which benefited a designated person",
+     "publisher": "Duane Morris",
+     "url": "https://blogs.duanemorris.com/europeansanctionsenforcement/2026/12/08/uk-ofsi-imposes-fine-of-140000-on-a-school-for-taking-funds-which-benefited-a-designated-person/"
+    },
+    {
+     "title": "British private school fined £140,000 for taking tuition from sanctioned former Sevastopol governor",
+     "publisher": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/08/ft-british-private-school-fined-140-000-for-taking-tuition-from-the-sanctioned-former-governor-of-russian-annexed-sevastopol"
+    }
+   ],
+   "prompted_by": {
+    "title": "OFSI fines UK school over fees linked to sanctioned Russian",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/just-sanctions/article/ofsi-fines-uk-school-over-fees-linked-sanctioned-russian"
+   }
+  }
+ }
+}
