@@ -1,0 +1,1293 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T12:33:02+00:00",
+ "count": 46,
+ "by_region": {
+  "US": 11,
+  "CA": 11,
+  "UK": 2,
+  "EU": 14
+ },
+ "paywalled": 8,
+ "items": [
+  {
+   "id": "bc2792eb8d97",
+   "title": "Appeals Court Upholds False Claims Act Whistleblower Provisions",
+   "snippet": "On September 1, the Eleventh Circuit issued an opinion upholding the constitutionality of the False Claims Act. The Court’s decision preserves the right of private citizens with knowledge of fraud against the government to file a qui tam lawsuit on the government’s behalf. These…",
+   "url": "https://whistleblowersblog.org/false-claims-qui-tam-news/appeals-court-upholds-false-claims-act-whistleblower-provisions/",
+   "paywall_url": "",
+   "source": "Whistleblower Network News",
+   "source_id": "wnn",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T17:29+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims",
+    "whistleblowing"
+   ],
+   "score": 23.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg/1280px-Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "W.carter",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Corridor on the second level - NÄL hospital 1.jpg"
+   }
+  },
+  {
+   "id": "d0d0930caf4f",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "snippet": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "paywall_url": "",
+   "source": "Federal Reserve Board",
+   "source_id": "frb-enf",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T16:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "employment_law"
+   ],
+   "score": 15.95,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Marriner S. Eccles Federal Reserve Board Building.jpg"
+   }
+  },
+  {
+   "id": "75767fceca94",
+   "title": "Promoting Employee Accountability",
+   "snippet": "The Office of Personnel Management (OPM) is issuing final regulations to improve the accountability of employees for poor performance and misconduct by streamlining the administrative procedures used by agencies to take performance-based and adverse actions. This rule also…",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T05:00+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "employment_law"
+   ],
+   "score": 14.31,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   }
+  },
+  {
+   "id": "d640e751edff",
+   "title": "Canada and India bring together students to build AI prototypes in health care",
+   "snippet": "Artificial intelligence (AI) has the potential to help health care providers make better use of their resources and improve patient care.",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T23:54+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "83aea1af140f",
+   "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+   "snippet": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in…",
+   "url": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+   "paywall_url": "",
+   "source": "UK Financial Conduct Authority",
+   "source_id": "fca",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": null,
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 12.1,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "eeb05c763d62",
+   "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+   "snippet": "The United States Court of Appeals for the Eighth Circuit upheld the fraud and money laundering convictions of a former sergeant in the Cuban military who participated in a large conspiracy to defraud the Small Business Administration (SBA) out of more than $2.4 million in…",
+   "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions",
+    "false_claims"
+   ],
+   "score": 10.61,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "bb7f6557d84f",
+   "title": "Minister Solomon attends Canada–India AI Hackathon awards ceremony",
+   "snippet": "Minister Solomon attends Canada–India AI Hackathon awards ceremony",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-solomon-attends-canadaindia-ai-hackathon-awards-ceremony.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-10T22:52+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 10.56,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christopher Bowns",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Virginia Tech - data center.jpg"
+   }
+  },
+  {
+   "id": "2824d1beef74",
+   "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+   "snippet": "A Florida owner of a medical staffing company was sentenced yesterday to 6 months in prison for her role in supplying a marketing company with medical practitioners who assisted in the company’s durable medical equipment (DME) fraud scheme. In addition to the term of…",
+   "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-10T12:00+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims"
+   ],
+   "score": 8.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   }
+  },
+  {
+   "id": "03f36fe8aefe",
+   "title": "Décision de la Commission des sanctions du 8 décembre 2026 à l'égard de la société MC Finances et de M. Claudio Muskus",
+   "snippet": "Décision Commission des sanctions SAN-2026-09 - Décision de la Commission des sanctions du 8 décembre 2026 à l'égard de la société MC Finances et de M. Claudio Muskus",
+   "url": "https://www.amf-france.org/fr/sanctions-transactions/decisions-de-la-commission-des-sanctions/san-2026-09?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "paywall_url": "",
+   "source": "AMF (France)",
+   "source_id": "amf-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-11T08:03+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 8.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   }
+  },
+  {
+   "id": "66020e77f7f0",
+   "title": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
+   "snippet": "The Justice Department filed a statement of interest today in support of a lawsuit brought by St. George Greek Orthodox Church of Norwalk, Connecticut (the Church), alleging that the City of Norwalk (the City) selectively and discriminatorily enforced its zoning ordinances…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 7.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building.jpg"
+   }
+  },
+  {
+   "id": "93839021f2a2",
+   "title": "Justice Department Secures Agreement Ending Race and National Origin Discrimination in Housing Resources in Multnomah County, Oregon",
+   "snippet": "The Justice Department announced today that Multnomah County, Oregon, voluntarily resolved the Department’s investigation into violations of the Fair Housing Act and Title VI of the Civil Rights Act of 1964. The Department’s investigation focused on the County’s use of a DEI…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-secures-agreement-ending-race-and-national-origin-discrimination-housing",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 7.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Plato inscription - 2714.jpg"
+   }
+  },
+  {
+   "id": "235fb6c13908",
+   "title": "Virkkunen confirms project to develop AI tools to patch cyber flaws",
+   "snippet": "'Grand Challenge' was included in EU's AI and cybersecurity action plan last summer",
+   "url": "https://www.rapporteur.com/news/virkkunen-confirms-challenge-to-develop-ai-tools-to-patch-cyber-flaws/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T11:03+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "cybersecurity"
+   ],
+   "score": 7.26,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Data_center_roof.jpg/1280px-Data_center_roof.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Data center roof.jpg"
+   }
+  },
+  {
+   "id": "704fab308ae8",
+   "title": "Backgrounder: Canada imposes additional sanctions against Iranian individuals and entities",
+   "snippet": "Iran has a deep-rooted and persistent disregard for human rights. For decades, Iran has responded to protests and dissent with widespread repression and violence. In early January 2026, protesters calling for fundamental changes and respect for their human rights and dignity…",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canada-imposes-additional-sanctions-against-iranian-individuals-and-entities.html",
+   "paywall_url": "",
+   "source": "Global Affairs Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-10T21:50+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 7.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   }
+  },
+  {
+   "id": "9f76ce7744d6",
+   "title": "Brazil mulls retaliation after EU fails to lift poultry import ban",
+   "snippet": "Brasília accused some EU countries of seeking trade concessions in exchange for lifting restrictions",
+   "url": "https://www.rapporteur.com/news/brazil-mulls-retaliation-after-eu-fails-to-lift-poultry-import-ban/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-10T12:27+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 7.2,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Pea_Whistle.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Zephyris at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pea Whistle.jpg"
+   }
+  },
+  {
+   "id": "b626d014472d",
+   "title": "Macron urges European push behind Mistral for military AI",
+   "snippet": "The French President said EU countries should not go it alone on AI and should rally instead behind Mistral",
+   "url": "https://www.rapporteur.com/news/macron-urges-european-push-behind-mistral-for-military-ai/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-10T13:31+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Brazil_data_center_of_the_Wikimedia_Foundation.png/1280px-Brazil_data_center_of_the_Wikimedia_Foundation.png",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Arzhel Younsi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brazil_data_center_of_the_Wikimedia_Foundation.png",
+    "provider": "Wikimedia Commons",
+    "title": "Brazil data center of the Wikimedia Foundation.png"
+   }
+  },
+  {
+   "id": "07814f58b512",
+   "title": "Spanish standoff threatens EU plan to lift Delcy Rodríguez sanctions",
+   "snippet": "Popular Party urges Sánchez not to back sanctions delisting of Venezuela’s interim leader",
+   "url": "https://www.rapporteur.com/news/spanish-standoff-threatens-eu-plan-to-lift-delcy-rodriguez-sanctions/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T15:41+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 6.4,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Taylor_Bank_Building%2C_facade_%2821617137902%29.jpg/1280px-Taylor_Bank_Building%2C_facade_%2821617137902%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taylor_Bank_Building,_facade_(21617137902).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Taylor Bank Building, facade (21617137902).jpg"
+   }
+  },
+  {
+   "id": "1257e7ecb454",
+   "title": "Von der Leyen prematurely celebrates Russia sanctions package",
+   "snippet": "The Commission president hails EU's 22nd sanctions package before ambassadors start discussing it",
+   "url": "https://www.rapporteur.com/news/von-der-leyens-premature-celebration/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T14:10+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 6.4,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nizhny_Novgorod._Facade_of_State_Bank_Building_at_Gruzinskaya_Street.jpg/1280px-Nizhny_Novgorod._Facade_of_State_Bank_Building_at_Gruzinskaya_Street.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Алексей Белобородов",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nizhny_Novgorod._Facade_of_State_Bank_Building_at_Gruzinskaya_Street.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Nizhny Novgorod. Facade of State Bank Building at Gruzinskaya Street.jpg"
+   }
+  },
+  {
+   "id": "8c1297933eea",
+   "title": "EXCLUSIVE: Council wants EU-coordinated enforcement of satellite constellations",
+   "snippet": "Countries want to be able to work jointly against interferences",
+   "url": "https://www.rapporteur.com/news/exclusive-council-wants-eu-coordinated-enforcement-of-satellites-constellations/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T13:59+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 5.76,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "511e3e664d32",
+   "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+   "snippet": "The FCA has refused applications by Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited (Grosvenor firms) to register as Annex 1 financial institutions under The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017…",
+   "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+   "paywall_url": "",
+   "source": "UK Financial Conduct Authority",
+   "source_id": "fca",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": null,
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 4.4,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fifth_Third_Bank_Building%2C_Kalamazoo%2C_fa%C3%A7ade.jpg/1280px-Fifth_Third_Bank_Building%2C_Kalamazoo%2C_fa%C3%A7ade.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Kzoo Cowboy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fifth_Third_Bank_Building,_Kalamazoo,_fa%C3%A7ade.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Fifth Third Bank Building, Kalamazoo, façade.jpg"
+   }
+  },
+  {
+   "id": "6fc7c6b71205",
+   "title": "Competition Considerations for a Harmonized Consumer Protection Code for Communications Services",
+   "snippet": "The Bureau supports the CRTC’s ongoing efforts to promote competition in the communications sector. Making sure people have the information they need to make informed choices and that they’re able to act on those choices is not just important for consumer protection, but for…",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-considerations-for-a-harmonized-consumer-protection-code-for-communications-services.html",
+   "paywall_url": "",
+   "source": "Competition Bureau Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T17:03+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 4.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Place_du_Portage_model_1970.jpg/1280px-Place_du_Portage_model_1970.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Victoriaedwards",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_model_1970.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage model 1970.jpg"
+   }
+  },
+  {
+   "id": "5f2448d47c51",
+   "title": "Competition Bureau to release report and hold technical briefing on its study of competition in financing for small and medium businesses",
+   "snippet": "Competition Bureau to release report and hold technical briefing on its study of competition in financing for small and medium businesses",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-to-release-report-and-hold-technical-briefing-on-its-study-of-competition-in-financing-for-small-and-medium-businesses.html",
+   "paywall_url": "",
+   "source": "Competition Bureau Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T14:59+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 4.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Place_du_Portage_I_et_II.jpg/1280px-Place_du_Portage_I_et_II.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jeangagnon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_I_et_II.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage I et II.jpg"
+   }
+  },
+  {
+   "id": "14ddf6dab4ea",
+   "title": "News release: Privacy Commissioner of Canada appears before Senate Committee on Bill S-8",
+   "snippet": "News release",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261209/",
+   "paywall_url": "",
+   "source": "Privacy Commissioner of Canada",
+   "source_id": "opc",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T05:00+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.9,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   }
+  },
+  {
+   "id": "ee42ec6b6dcd",
+   "title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
+   "snippet": "Parliament and Council have agreed on the legal framework of the digital euro, giving citizens and businesses a safe and innovative way to pay and reducing reliance on non-EU providers. Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/",
+   "paywall_url": "",
+   "source": "European Parliament",
+   "source_id": "ep-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-10T02:33+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.9,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/1280px-European_Parliament_building_Brussels_3.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament building Brussels 3.jpg"
+   }
+  },
+  {
+   "id": "f7dba87421d5",
+   "title": "Government of Canada Surpasses 2025 Target to Reduce Operational Emissions, on Track to Meet Its 2030 Target",
+   "snippet": "Government of Canada Surpasses 2025 Target to Reduce Operational Emissions, on Track to Meet Its 2030 Target",
+   "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/12/government-of-canada-surpasses-2025-target-to-reduce-operational-emissions-on-track-to-meet-its-2030-target.html",
+   "paywall_url": "",
+   "source": "Treasury Board of Canada Secretariat",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T15:35+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 3.84,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg/1280px-Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg"
+   }
+  },
+  {
+   "id": "a8fa331de007",
+   "title": "US Department of Labor issues statement on cyber incident targeting state unemployment insurance systems",
+   "snippet": "WASHINGTON – The U.S. Department of Labor and its Office of Inspector General are coordinating with state workforce agencies and federal law enforcement in response to cyberattacks targeting state-administered unemployment insurance systems. No federal cyber infrastructure has…",
+   "url": "http://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T12:00+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "enforcement"
+   ],
+   "score": 3.56,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "0db2c0f915e0",
+   "title": "Statement on Jury’s Verdict in Trial of Jonathan Farber and Aarif Jamani",
+   "snippet": "David Woodcock, Director, Division of Enforcement",
+   "url": "https://www.sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani",
+   "paywall_url": "",
+   "source": "U.S. SEC (speeches & statements)",
+   "source_id": "sec-speech",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-09T21:30+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 3.4,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Courthouse_Polk_County_Texas.jpg/1280px-Courthouse_Polk_County_Texas.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jim Evans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Courthouse_Polk_County_Texas.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Courthouse Polk County Texas.jpg"
+   }
+  },
+  {
+   "id": "ceb524db6528",
+   "title": "Minister Joly to announce investments under the National Food Security Strategy",
+   "snippet": "The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, will announce investments to support innovation, food processing capacity and supply chain resilience across Canada, as well as new funding…",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T19:00+00:00",
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 3.36,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   }
+  },
+  {
+   "id": "2728dfa22ebf",
+   "title": "THE HACK: Centrist MEPs want digital tax",
+   "snippet": "In today's edition: CSAR deadlock, workplace AI, cloud reform",
+   "url": "https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-10T08:36+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "employment_law",
+    "ai_governance"
+   ],
+   "score": 3.15,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "139 Server Room 01.jpg"
+   }
+  },
+  {
+   "id": "b8f6e1aee7f5",
+   "title": "Council, Parliament hold fresh votes on privacy watchdog",
+   "snippet": "The two institutions have been deadlocked over the appointment since 2024",
+   "url": "https://www.rapporteur.com/news/council-parliament-hold-fresh-votes-on-privacy-watchdog/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T17:41+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.12,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Padlock_with_chain.jpg/1280px-Padlock_with_chain.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock with chain.jpg"
+   }
+  },
+  {
+   "id": "8be3c8530882",
+   "title": "Opening Remarks to the FinCoNet 2026 International Seminar by Frank Lofranco - FCAC Deputy Commissioner and FinCoNet Chair",
+   "snippet": "Opening Remarks to the FinCoNet 2026 International Seminar by Frank Lofranco - FCAC Deputy Commissioner and FinCoNet Chair",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/opening-remarks-to-the-finconet-2026-international-seminar-by-frank-lofranco---fcac-deputy-commissioner-and-finconet-chair.html",
+   "paywall_url": "",
+   "source": "Financial Consumer Agency of Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T20:27+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 3.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parliament_Hill_from_the_Ottawa_River.JPG/1280px-Parliament_Hill_from_the_Ottawa_River.JPG",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Óðinn",
+    "license": "CC BY-SA 2.5 ca",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill from the Ottawa River.JPG"
+   }
+  },
+  {
+   "id": "3fe6b3337033",
+   "title": "FCAC is renewing the National Financial Literacy Strategy to meet Canadians’ changing needs",
+   "snippet": "The Financial Consumer Agency of Canada (FCAC) is renewing the National Financial Literacy Strategy (National Strategy), bringing together organizations from across sectors to share their expertise and contribute to improving Canadians’ financial well-being.",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/fcac-is-renewing-the-national-financial-literacy-strategy-to-meet-canadians-changing-needs.html",
+   "paywall_url": "",
+   "source": "Financial Consumer Agency of Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-08T13:30+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 3.0,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Parliament_Hill_from_a_Hot_Air_Balloon%2C_Ottawa%2C_Ontario%2C_Canada%2C_Y2K_%287173715788%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "tsaiproject from Canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_a_Hot_Air_Balloon,_Ottawa,_Ontario,_Canada,_Y2K_(7173715788).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill from a Hot Air Balloon, Ottawa, Ontario, Canada, Y2K (7173715788).jpg"
+   }
+  },
+  {
+   "id": "b240c0af1caa",
+   "title": "GRC Business Roundup: Caseware, Incode, LeapXpert, Sirion & More",
+   "snippet": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products & platforms Caseware, an AI platform for assurance and…",
+   "url": "https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more/",
+   "paywall_url": "",
+   "source": "Corporate Compliance Insights",
+   "source_id": "cci",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-10T18:46+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 2.98,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/1280px-PDC_server_room.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Esquilo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "PDC server room.jpg"
+   }
+  },
+  {
+   "id": "72b350114546",
+   "title": "Pharma wants clarity as Council adopts Critical Medicines Act",
+   "snippet": "Pharmacists call for clearer lines of accountability across the medicines supply chain",
+   "url": "https://www.rapporteur.com/news/pharma-wants-clarity-as-council-adopts-critical-medicines-act/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T12:16+00:00",
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk",
+    "governance"
+   ],
+   "score": 2.94,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Container_cranes_at_the_Port_of_Oakland.jpg/1280px-Container_cranes_at_the_Port_of_Oakland.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Cullen328",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland.jpg"
+   }
+  },
+  {
+   "id": "bea109bc8714",
+   "title": "Minister Sidhu advances Canada’s trade, investment and sustainability priorities in the United Arab Emirates",
+   "snippet": "The Honourable Maninder Sidhu, Minister of International Trade, visited the United Arab Emirates (UAE) from December 5 to 8, 2026. During his visit, he promoted Canada as a reliable trade and investment destination, showcased Canadian businesses as trusted commercial partners,…",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-advances-canadas-trade-investment-and-sustainability-priorities-in-the-united-arab-emirates.html",
+   "paywall_url": "",
+   "source": "Global Affairs Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-10T22:38+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 2.88,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Afsluitdijk_-_wind_turbines.jpg/1280px-Afsluitdijk_-_wind_turbines.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Denkrahm",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_-_wind_turbines.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Afsluitdijk - wind turbines.jpg"
+   }
+  },
+  {
+   "id": "9ab5762b1d1b",
+   "title": "Quality Jobs are not an optional extra: Europe cannot afford an industrial transition that leaves its workers behind [Promoted Content]",
+   "snippet": "Up to 1.3 million jobs at risk, hundreds of thousands already lost and AI transforming the workplace: Europe urgently needs a Quality Jobs Act to ensure workers are not left to carry the cost of industrial change.",
+   "url": "https://www.rapporteur.com/opinion/quality-jobs-are-not-an-optional-extra-europe-cannot-afford-an-industrial-transition-that-leaves-its-workers-behind/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T06:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "ai_governance"
+   ],
+   "score": 2.38,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "c7563030068a",
+   "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+   "snippet": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that…",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T05:00+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 2.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Tyler Merbler from USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg"
+   }
+  },
+  {
+   "id": "f484108021b6",
+   "title": "THE HACK: TikTok submits addictive design plan",
+   "snippet": "In today's edition: Eutelsat, telecom reform, Mistral push",
+   "url": "https://www.rapporteur.com/news/the-hack-tiktok-submits-addictive-design-plan/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T08:35+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Server_Room_%2822397102849%29.jpg/1280px-Server_Room_%2822397102849%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Carl Lender from Sunrise, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Server Room (22397102849).jpg"
+   }
+  },
+  {
+   "id": "22c984b84a36",
+   "title": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+   "snippet": "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti...",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T09:55+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 0.88,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   }
+  },
+  {
+   "id": "5290e6dabd45",
+   "title": "Former Phila. Senior Prosecutors Sue City, Accusing Krasner of Retaliation in Whistleblower Suit",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaWZnR1FSR1pFajBHQ2h4MklEYzhWOUxTTlItRlFTd0I1eFEtSEw2UDhpVF85dVNubUVuZlNWTXdKdUFnZS15TXo0d24ydFVjWlpaZjBZRHIyazYwbkExbER4Wlg0TDh2dGhhM3FDMmFrMGI0LW9sYTA2R01qV01leFpUQnRpVml0THhsdGViU29HVzR2OHhCWGNtcFdkeGZVUU1fM3BNX3NqUHQ2UW1OaHVvMWVDWlk2blI2czZjYnMxazJZdDdlNjIwLW5pOHJwT0JlZGM2MHFKTHo5dnp2M1Jn?oc=5",
+   "source": "Law.com",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-10T20:42+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 21.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "14d62053fd18",
+   "title": "Alejandra Montenegro Almonte shares her views on AI, supply chains and shifting enforcement priorities in latest podcast",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/alejandra-montenegro-almonte-shares-her-views-ai-supply-chains-and-shifting-enforcement-priorities-in-latest-podcast",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-08T17:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "ai_governance",
+    "third_party_risk"
+   ],
+   "score": 17.16,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "2a77a2ad5e69",
+   "title": "Inside the deal to split the largest whistleblower payout in history",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/inside-the-deal-split-the-largest-whistleblower-payout-in-history",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-10T17:12+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 15.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "399612054705",
+   "title": "Assessing whistleblower complaints: observations and recommendations from whistleblower counsel for the age of AI",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/assessing-whistleblower-complaints-observations-and-recommendations-whistleblower-counsel-the-age-of-ai",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-11T13:38+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing",
+    "ai_governance"
+   ],
+   "score": 14.31,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "0b707fdac4b9",
+   "title": "Three AI powers, three rulebooks shape the global governance race",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/artificial-intelligence/three-ai-powers-three-rulebooks-shape-the-global-governance-race/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-10T23:36+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "ai_governance"
+   ],
+   "score": 13.08,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "968bce3241f1",
+   "title": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-09T22:21+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "ai_governance"
+   ],
+   "score": 13.08,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "e238f94939a0",
+   "title": "OECD bribery group meets amid concerns over global enforcement gaps",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/just-anti-corruption/article/oecd-bribery-group-meets-amid-concerns-over-global-enforcement-gaps",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-09T22:43+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "anti_bribery"
+   ],
+   "score": 12.96,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "c02401fa74de",
+   "title": "Feds Eye Americas As FCPA Enforcement Ramps Up Again",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmdKbzByUFBqLW84SURlQi1ENUh1dlV2c3EwN1NSa0VNUXdPMV9jbmdKLVJVSVZQX1p1dmdJNlJ3ZDNsZGJjajQ0Zmg3cnM4cV9scExoX3d3TTNORzQ5WVZwdTdEemJqVG1nWGxFNmhyVmtBUEF3NTFramh0bFVZX1dkRDh6amNFM1pCTEhOUER2b0ZuWkxv0gFWQVVfeXFMT2RLajE5WmtRQS1nNkdJNGwwSnpaQXl6cGxRZnllNHRDQzRxRlFDWnBicDlRaUZwejN2cU5pQzV1X0lKRjhxbWFfUlZUcWFLWDkwbzdOSkE?oc=5",
+   "source": "Law360",
+   "source_id": "gn-tprm",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-12T05:59+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "anti_bribery"
+   ],
+   "score": 12.96,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
