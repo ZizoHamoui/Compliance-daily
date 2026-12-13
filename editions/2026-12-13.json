@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-13",
+ "lead_id": "e2115e0dd33d",
+ "editor_note": "A quiet Sunday paper with a clear thread: courts and regulators are redrawing the rules around speaking up, from Minnesota's whistleblower ruling and the Fifth Circuit's qui tam decision to FINRA's AI expectations and the EEOC's retreat from reporting.",
+ "bottom_line": [
+  {
+   "id": "e2115e0dd33d",
+   "text": "Minnesota's top court dropped McDonnell Douglas for whistleblower claims and let lost emails revive a fired employee's retaliation suit."
+  },
+  {
+   "id": "7a19429b2fe5",
+   "text": "The Fifth Circuit upheld DOJ's dismissal of a qui tam suit over Pfizer's vaccine trials, as two judges questioned qui tam itself."
+  },
+  {
+   "id": "968bce3241f1",
+   "text": "FINRA's 2027 oversight report says a quarter of firms use generative AI and sets out expectations for AI agents."
+  }
+ ],
+ "stat": {
+  "id": "bef720e34b64",
+  "text": "$310 million: the IRS award to three whistleblowers, a 30% share of a $1.03 billion offshore tax evasion recovery."
+ },
+ "podcast_brief": "## The day in one line\n\nIt is a quiet Sunday, but the stories share a theme: who gets to speak up, and what happens to them when they do. A Minnesota court made it harder to throw out whistleblower retaliation cases before trial, a federal appeals court confirmed the government's power to shut down whistleblower fraud suits it does not support, and regulators from FINRA to the EEOC are redrawing what firms are expected to record, report and supervise.\n\n## Story 1 — Minnesota Supreme Court sets aside McDonnell Douglas for whistleblower claims\n\n**The facts.**\n- On December 9, 2026, the Minnesota Supreme Court decided Olds v. City of Moorhead, a retaliation case brought under the Minnesota Whistleblower Act.\n- Troy Olds worked as an engineering technician for the City of Moorhead from 2012. Between 2015 and 2019 he reported what he believed were contract and regulatory violations.\n- After a confrontation with a colleague in February 2020, the city placed him on leave and then fired him under its respectful workplace policy.\n- Olds sued in 2022, saying the firing was really payback for his reports.\n- After he was fired, Olds sent the city a notice asking it to preserve evidence. The city relied on its routine retention policies rather than issuing a litigation hold, and some material was lost.\n- The trial court threw the case out at summary judgment, using the familiar McDonnell Douglas burden-shifting test and finding no evidence that the city's stated reason was a pretext. The court of appeals agreed.\n- The Supreme Court reversed and sent the case back to Clay County District Court for possible trial. Justice Anne McKeig wrote for the majority that the possibly destroyed emails might have shed light on the city's motives. Justice Gordon Moore dissented in part, arguing the court went too far.\n\n**Background.**\n- McDonnell Douglas comes from a 1973 US Supreme Court case. For decades courts have used it to sort discrimination and retaliation claims: the employee makes a basic case, the employer gives a legitimate reason, and the employee must then show that reason is a pretext.\n- The Minnesota court said judges must no longer use that framework for Whistleblower Act claims at summary judgment. Instead they apply the ordinary summary judgment rule alone and ask whether there is a genuine factual dispute about whether the protected reporting was a motivating factor in the firing.\n- It also held that a judge may let a jury draw an adverse inference from lost evidence at the summary judgment stage, even if the loss was negligent rather than deliberate. In this case that inference, together with the city's knowledge of Olds's reports, was enough to create a real dispute about motive.\n\n**What it does not change.**\n- The ruling applies to Minnesota Whistleblower Act claims. According to Littler's analysis, McDonnell Douglas still governs claims under the Minnesota Human Rights Act and other employment claims.\n\n**Who's affected.**\n- Any public or private employer with staff in Minnesota, which covers many national companies.\n- HR, employment counsel and investigations teams who handle complaints, terminations and the evidence trail behind them.\n\n**Why it matters.** Removing the McDonnell Douglas test in Minnesota changes how those early fights play out. The second half of the ruling may matter even more: the court treated a failure to preserve emails, without any finding of bad intent, as something that can keep a whistleblower case alive. That links speak-up protection directly to records management and legal hold practice.\n\n**How this comes up with a GC or CLO.** This is a story employment lawyers will recognise immediately, and the Moorhead facts make it vivid: a long history of internal reports, a firing over conduct, and missing emails that the court thought might show the real reason. Legal leaders are likely to raise it when discussing how retaliation claims are defended and how quickly preservation obligations kick in once someone signals a dispute.\n\n**Questions a buyer might ask.**\n- How do we show the decision-maker in a termination had no knowledge of, or was not influenced by, an employee's earlier reports?\n- When does our obligation to preserve evidence start once a former employee sends a preservation letter?\n\n## Story 2 — Fifth Circuit reinforces DOJ's broad authority to dismiss FCA qui tam suits\n\n**The facts.**\n- On November 13, 2026, the US Court of Appeals for the Fifth Circuit affirmed the dismissal of United States ex rel. Jackson v. Ventavia Research Group.\n- The relator, Brook Jackson, was a former clinical trial director at Ventavia, a contractor that ran sites for Pfizer's COVID-19 vaccine trials; she worked there for about two weeks. The defendants were Ventavia, Pfizer and Icon, the research organisation that managed the trials.\n- She first alleged protocol deviations and regulatory violations, plus retaliation for raising concerns, and later alleged that trial data were manipulated and adverse events left out to obtain emergency authorisation and sell vaccines.\n- The Justice Department declined to take over the case but later moved to intervene and dismiss it, arguing it lacked merit, conflicted with public health policy and would impose heavy discovery burdens. The trial court agreed, and the Fifth Circuit upheld that decision.\n-\n\n**Background.**\n- The False Claims Act lets private whistleblowers, called relators, sue on the government's behalf and share in any recovery. The government can take over, decline, or ask the court to dismiss.\n- Two judges, Don Willett and Chief Judge Jennifer Walker Elrod, wrote separately questioning whether the qui tam mechanism is constitutional at all. They join earlier Fifth Circuit judges and comments from three US Supreme Court justices inviting a closer look.\n- The Eleventh Circuit, in the Zafirov case, recently rejected one constitutional challenge to the qui tam provisions, so the question is moving through the courts on several fronts.\n\n**Who's affected.**\n- Life sciences companies, government contractors and healthcare organisations, which face most qui tam suits.\n- Whistleblowers and their lawyers, who rely on qui tam as a route to recovery.\n\n**Why it matters.** The decision confirms that the government has wide room to end whistleblower suits it does not back, even after first declining to intervene. At the same time, a growing number of judges are openly questioning whether private qui tam suits should exist, which could eventually change the economics of whistleblowing on fraud against the government.\n\n**How this comes up with a GC or CLO.** General counsel at contractors and drug makers follow qui tam law closely because it drives a large share of their investigation and litigation spend. The Pfizer connection makes this a recognisable example of how a single employee's concerns can escalate when internal channels do not resolve them.\n\n**Questions a buyer might ask.**\n- If qui tam suits were curtailed, would whistleblowers simply go to regulators directly instead?\n- How often does DOJ actually move to dismiss cases it has declined?\n\n## Story 3 — FINRA's 2027 oversight report puts AI agents and private credit on the agenda\n\n**The facts.**\n- FINRA published its 2027 Annual Regulatory Oversight Report on December 7, 2026, earlier in the year than any previous edition, to help firms plan their risk assessments.\n- FINRA said 25% of member firms now report using generative AI, double the share a year earlier.\n- The report flags AI agents, tools that carry out tasks with little human involvement, as an emerging risk because they can drift beyond their intended scope, compound errors and leave thin audit trails. Practices it describes include tight limits on what systems they can reach, detailed logs and clear authority to switch them off.\n- A new section covers private credit sold to retail investors through business development companies, interval funds and tender offer funds. FINRA's reviews found uneven supervision and inconsistent disclosure of how holdings are valued.\n- On fraud, it notes rising account takeovers and covers ransomware, imposter sites, relationship scams, phishing and deepfakes. More than 1,300 firms had joined FINRA's Financial Intelligence Fusion Center by November.\n\n**Background.**\n- FINRA's yearly report works as an exam roadmap; this edition goes further into autonomous agents.\n\n**Who's affected.**\n- Broker-dealers and their compliance, supervision and technology teams, and indirectly any financial firm watching how US regulators approach AI.\n\n**Why it matters.** The report treats AI governance as a supervisory question that examiners will test, not a technology experiment.\n\n**How this comes up with a GC or CLO.** Chief compliance officers in financial services will bring this up as the reference point for AI oversight conversations in 2027,.\n\n**Questions a buyer might ask.**\n- How do firms show examiners what an AI agent did and who approved it?\n\n## Story 4 — EEOC votes to end federal EEO reporting\n\n**The facts.**\n- On December 8, 2026, the EEOC voted 2-1 to approve a final rule ending long-standing federal EEO workforce reporting, the annual filings on employees' race and sex. It takes effect 60 days after publication. The commission also moved to rescind its employee selection guidelines.\n\n**Background.**\n- This continues a run of EEOC rollbacks of earlier guidance over the past year.\n\n**Who's affected.**\n- Larger employers and federal contractors that filed the reports, and HR data teams.\n\n**Why it matters.** A decades-old federal source of workforce data disappears, putting more weight on state rules and private litigation.\n\n**How this comes up with a GC or CLO.** Legal teams will ask what replaces the federal data point and whether states fill the gap.\n\n**Questions a buyer might ask.**\n- Do any state reporting rules still require similar data?\n\n## Story 5 — IRS issues a $310 million whistleblower award\n\n**The facts.**\n- The IRS awarded $310 million to three whistleblowers who exposed a long-running offshore tax evasion scheme. That is a 30% share, the legal maximum, of a $1.03 billion recovery.\n\n**Background.**\n- The award, first reported earlier this week, is described as the largest whistleblower award in history.\n\n**Who's affected.**\n- Banks, wealth managers and advisers involved in cross-border tax structures, and anyone weighing whether to report fraud.\n\n**Why it matters.** Record awards are a powerful signal to potential whistleblowers that reporting to the government can pay.\n\n**How this comes up with a GC or CLO.** Expect it to come up whenever the conversation turns to why employees go outside rather than inside.\n\n**Questions a buyer might ask.**\n- Do insiders have to report internally before going to the IRS?\n\n## Story 6 — More than 50 workplace laws take effect January 1, 2027\n\n**The facts.**\n- More than 50 workplace law changes take effect at the start of the year, including new laws in nearly 20 states and a couple of federal changes, covering AI, leaves and accommodations, and workplace safety.\n\n**Background.**\n- State legislatures have stayed busy while federal agencies scale back.\n\n**Who's affected.**\n- Multistate employers, HR and employment counsel.\n\n**Why it matters.** The patchwork keeps growing, especially on AI in hiring and employee leave.\n\n**How this comes up with a GC or CLO.** It is a standard year-end topic for legal teams planning policy changes.\n\n**Questions a buyer might ask.**\n- Which of these laws touch AI tools used in hiring?\n\n## Story 7 — EEOC enforcement in 2026: four areas to watch\n\n**The facts.**\n- A law-firm review of the EEOC's year points to shifting federal priorities, significant court decisions and closer scrutiny of certain workplace practices.\n\n**Background.**\n- The agency's priorities have changed substantially under its current leadership.\n\n**Who's affected.**\n- Employers of all sizes and their employment counsel.\n\n**Why it matters.** Federal enforcement priorities shape which discrimination and retaliation complaints get pursued.\n\n**How this comes up with a GC or CLO.** It frames 2027 planning discussions about where federal attention will fall.\n\n**Questions a buyer might ask.**\n- Which kinds of charges is the EEOC prioritising now?\n\n## Story 8 — Employees must give employers a chance to fix concerns before claiming constructive discharge\n\n**The facts.**\n- A court decision discussed by Parker Poe held that an employee who quits must give the employer an opportunity to address concerns before claiming they were effectively forced out.\n\n**Background.**\n- Constructive discharge lets an employee who resigned argue they were in effect fired because conditions were intolerable.\n\n**Who's affected.**\n- Employers facing claims from former employees who resigned.\n\n**Why it matters.** It links an employer's defence to whether internal routes for raising concerns existed and were used.\n\n**How this comes up with a GC or CLO.** It is a neat example of why internal reporting channels matter legally, not just culturally.\n\n**Questions a buyer might ask.**\n- What counts as giving the employer a fair chance to respond?\n\n## Story 9 — Cities add protections for relationship structure\n\n**The facts.**\n- A growing number of US cities are amending civil rights codes to protect employees based on family or relationship structure, as well as asexuality and pansexuality.\n\n**Background.**\n- These local rules sit on top of federal and state protected classes.\n\n**Who's affected.**\n- Employers with staff in those cities and the teams that write harassment and anti-discrimination policies.\n\n**Why it matters.** Protected classes are expanding at the city level, adding complexity for national employers.\n\n**How this comes up with a GC or CLO.** It surfaces when policy owners ask whether their codes of conduct cover local law.\n\n**Questions a buyer might ask.**\n- How do national employers track protected classes city by city?\n\n## Story 10 — UK FCA speech on cyber resilience\n\n**The facts.**\n- Mark Francis, director of specialists at the UK Financial Conduct Authority, told a financial services cyber summit that recent months gave stark reminders of how interconnected firms' systems are.\n\n**Background.**\n- UK operational resilience rules have been fully in force since 2025.\n\n**Who's affected.**\n- UK financial firms and their technology suppliers.\n\n**Why it matters.** Cyber and third-party resilience remain high on the UK regulator's supervisory agenda.\n\n**How this comes up with a GC or CLO.** UK compliance leaders will cite it when discussing supplier and technology risk.\n\n**Questions a buyer might ask.**\n- What does the FCA expect firms to know about their critical suppliers?\n\n## Story 11 — EU institutions vote again on the privacy watchdog\n\n**The facts.**\n- The EU Council and European Parliament held fresh votes on appointing the head of the European Data Protection Supervisor, a post they have been deadlocked over since 2024.\n\n**Background.**\n- The supervisor oversees how EU institutions themselves handle personal data.\n\n**Who's affected.**\n- EU institutions directly, and privacy professionals watching EU data-protection leadership.\n\n**Why it matters.** A long vacancy at the top of an EU privacy authority leaves its direction uncertain.\n\n**How this comes up with a GC or CLO.** It is mostly a background item for privacy counsel tracking EU enforcement.\n\n**Questions a buyer might ask.**\n- Does the vacancy affect enforcement or only institutional oversight?\n\n## Story 12 — Canada's Competition Bureau backs a harmonized telecom consumer code\n\n**The facts.**\n- Canada's Competition Bureau said it supports the CRTC's work on a harmonized consumer protection code for communications services, stressing that informed consumer choice matters for competition.\n\n**Background.**\n- The CRTC regulates Canadian telecom and broadcasting and is consolidating consumer rules.\n\n**Who's affected.**\n- Canadian telecom and internet providers and their legal teams.\n\n**Why it matters.** Competition and consumer-protection regulators are aligning their expectations on disclosure and switching.\n\n**How this comes up with a GC or CLO.** Canadian telecom counsel will follow how the code shapes disclosure duties.\n\n**Questions a buyer might ask.**\n- Will the code create new enforcement exposure for providers?\n",
+ "cards": [
+  {
+   "id": "e2115e0dd33d",
+   "url": "https://www.jdsupra.com/legalnews/minnesota-supreme-court-sets-aside-7875868/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-12T04:59+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Minnesota_Judicial_Center%2C_Saint_Paul%2C_MN_at_night-Southwest_side.jpg/1280px-Minnesota_Judicial_Center%2C_Saint_Paul%2C_MN_at_night-Southwest_side.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Warren LeMay",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Minnesota_Judicial_Center,_Saint_Paul,_MN_at_night-Southwest_side.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Minnesota Judicial Center, Saint Paul, MN at night-Southwest side.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "kind": "link",
+   "title": "Minnesota Supreme Court sets aside McDonnell Douglas for whistleblower claims at summary judgment",
+   "summary": "Shifting course from decades of state law, the Minnesota Supreme Court held that the McDonnell Douglas burden-shifting framework does not apply to Minnesota Whistleblower Act claims at summary judgment.",
+   "impact": "Retaliation claims in Minnesota now face a different test before trial, and the case shows how lost emails can keep a whistleblower suit alive.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "ruling",
+   "image_query": "Minnesota Judicial Center Saint Paul"
+  },
+  {
+   "id": "7a19429b2fe5",
+   "url": "https://www.jdsupra.com/legalnews/fifth-circuit-reinforces-doj-s-broad-8891544/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T21:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/053107-5thCircuit.jpg/1280px-053107-5thCircuit.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Bobak Ha'Eri",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:053107-5thCircuit.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "053107-5thCircuit.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "kind": "link",
+   "title": "Fifth Circuit reinforces DOJ's broad authority to dismiss FCA qui tam suits",
+   "summary": "On November 13, 2026, the Fifth Circuit affirmed the dismissal, at the government's request, of a False Claims Act qui tam suit challenging the integrity of Pfizer's COVID-19 vaccine trials.",
+   "impact": "The ruling confirms DOJ's wide discretion to end whistleblower suits it does not back, while judges' doubts about qui tam's constitutionality keep growing.",
+   "industries": [
+    "healthcare",
+    "public_sector"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "ruling",
+   "image_query": "Fifth Circuit courthouse New Orleans",
+   "storyline": "fca-qui-tam-constitutionality"
+  },
+  {
+   "id": "968bce3241f1",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/The_Financial_District_of_New_York_City_-_panoramio_%286%29.jpg/1280px-The_Financial_District_of_New_York_City_-_panoramio_%286%29.jpg",
+   "source": "AI Briefing · FINRA",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-07",
+   "topic": "ai_governance",
+   "title": "FINRA's 2027 oversight report puts AI agents and private credit on the agenda",
+   "summary": "FINRA released its 2027 Annual Regulatory Oversight Report early, reporting that a quarter of member firms now use generative AI and adding new material on AI agents, private credit and fraud.",
+   "impact": "The report turns AI governance from a technology question into a supervisory expectation for broker-dealers, with examiners now asking how autonomous tools are controlled.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "rule",
+   "image_query": "Wall Street New York financial district",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Patrick Nouhailler's…",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Financial_District_of_New_York_City_-_panoramio_(6).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "The Financial District of New York City - panoramio (6).jpg"
+   }
+  },
+  {
+   "id": "910377ba7fa8",
+   "url": "https://www.jdsupra.com/legalnews/eeoc-votes-to-end-federal-eeo-reporting-4376282/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T20:55+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Woodward_and_Lothrop_Service_Warehouse.jpg/1280px-Woodward_and_Lothrop_Service_Warehouse.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Woodward_and_Lothrop_Service_Warehouse.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Woodward and Lothrop Service Warehouse.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "EEOC votes to end federal EEO reporting and rescind employee selection guidelines",
+   "summary": "The EEOC voted 2-1 on December 8, 2026, to approve a final rule ending long-standing federal EEO workforce reporting requirements. The rule takes effect 60 days after publication.",
+   "impact": "Ending EEO-1 filings removes a decades-old federal data point on workforce composition, shifting scrutiny to state rules and private litigation.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "EEOC headquarters building Washington",
+   "storyline": "eeoc-guidance-rollback"
+  },
+  {
+   "id": "bef720e34b64",
+   "url": "https://www.jdsupra.com/legalnews/irs-issues-310-million-whistleblower-2962778/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T21:12+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg/1280px-Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sign for the Internal Revenue Service building Washington DC 2025-02-07 13-21-52 1.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "kind": "link",
+   "title": "IRS issues $310 million whistleblower award, the largest in history",
+   "summary": "The IRS issued a $310 million award to three whistleblowers who exposed a long-running offshore tax evasion scheme, a 30% share of a total recovery of $1.03 billion.",
+   "impact": "A record payout at the statutory maximum strengthens the financial case for reporting tax fraud to the government rather than internally.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Internal Revenue Service building Washington",
+   "storyline": "whistleblower-rewards"
+  },
+  {
+   "id": "f668f625c437",
+   "url": "https://www.jdsupra.com/legalnews/employer-cheat-sheet-for-workplace-laws-2739806/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T21:40+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Frances_Benjamin_Johnston_seated_at_a_desk_in_her_studio-office%2C_with_adverstising_posters_on_the_walls%2C_including_the_Chap_Book%2C_Harper%27s%2C_and_Lippincott%27s_magazines_LCCN2017645690.jpg/1280px-thumbnail.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Benjamin_Johnston_seated_at_a_desk_in_her_studio-office,_with_adverstising_posters_on_the_walls,_including_the_Chap_Book,_Harper%27s,_and_Lippincott%27s_magazines_LCCN2017645690.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Benjamin Johnston seated at a desk in her studio-office, with adverstising posters on the walls, including the Chap Book, Harper's, and Lippincott's magazines LCCN2017645690.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "More than 50 workplace laws take effect January 1, 2027",
+   "summary": "More than 50 workplace law updates take effect on January 1, including new laws in nearly 20 states and federal changes. Themes include artificial intelligence, leaves and accommodations, and workplace safety.",
+   "impact": "The patchwork of state rules, including AI in hiring, keeps growing as federal agencies step back, widening the policy footprint for multistate employers.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "calendar January office desk"
+  },
+  {
+   "id": "bfa7fba07144",
+   "url": "https://www.jdsupra.com/legalnews/eeoc-enforcement-in-2026-four-areas-4826772/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-12T05:01+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Seattle_-_old_Federal_Building_01.jpg/1280px-Seattle_-_old_Federal_Building_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Joe Mabel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_-_old_Federal_Building_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Seattle - old Federal Building 01.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "EEOC enforcement in 2026: four areas to watch heading into 2027",
+   "summary": "A review of the EEOC's year finds shifting federal enforcement priorities, significant court decisions and heightened scrutiny of certain workplace practices, some reflecting changes in the law itself.",
+   "impact": "The agency's changed priorities reshape which discrimination and retaliation claims draw federal attention in 2027.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "federal office building Washington"
+  },
+  {
+   "id": "5982b16b518d",
+   "url": "https://www.jdsupra.com/legalnews/employee-must-give-employer-opportunity-2819621/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T21:15+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Randolph_County_Courthouse_%28Arkansas%29_007.jpg/1280px-Randolph_County_Courthouse_%28Arkansas%29_007.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Brandonrush",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Randolph_County_Courthouse_(Arkansas)_007.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Randolph County Courthouse (Arkansas) 007.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Employee must give employer a chance to address concerns before claiming constructive discharge",
+   "summary": "A court held that an employee who resigns must give the employer an opportunity to address workplace concerns before claiming constructive discharge, according to Parker Poe.",
+   "impact": "The decision ties an employer's legal defence to whether internal channels for raising concerns existed and were used.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "ruling",
+   "image_query": "courthouse steps"
+  },
+  {
+   "id": "48158b92f007",
+   "url": "https://www.jdsupra.com/legalnews/it-s-complicated-employers-face-new-8407124/",
+   "source": "JD Supra",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T21:12+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Shevlin_City_Hall_and_Fire_Department_building-04.jpg/1280px-Shevlin_City_Hall_and_Fire_Department_building-04.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Myotus",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shevlin_City_Hall_and_Fire_Department_building-04.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Shevlin City Hall and Fire Department building-04.jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "Cities add protections for relationship structure, asexuality and pansexuality",
+   "summary": "A growing number of municipalities are amending civil rights codes to protect employees based on family or relationship structure, adding a layer of protected classes beyond federal and state law.",
+   "impact": "Local ordinances are expanding the protected classes that harassment and anti-discrimination policies must cover, adding complexity for employers across many cities.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "city hall building"
+  },
+  {
+   "id": "d2985e457905",
+   "url": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
+   "source": "UK Financial Conduct Authority",
+   "region": "UK",
+   "lang": "en",
+   "published": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/City_of_London_skyline_from_London_City_Hall_-_Oct_2008_-_Aligned.jpg/1280px-City_of_London_skyline_from_London_City_Hall_-_Oct_2008_-_Aligned.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "David Illif with image-alignment and Photoshoping by User:Colin and Kim Hansen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Oct_2008_-_Aligned.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "City of London skyline from London City Hall - Oct 2008 - Aligned.jpg"
+   },
+   "tier": "official",
+   "topic": "cybersecurity",
+   "kind": "link",
+   "title": "FCA speech: Cyber resilience, building confidence as threats evolve",
+   "summary": "In a speech to a financial services cyber summit, FCA director of specialists Mark Francis said recent months gave stark reminders of how interconnected financial firms' systems are.",
+   "impact": "The UK conduct regulator is signalling that operational resilience, including third-party technology dependencies, stays high on its supervisory agenda.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "City of London skyline"
+  },
+  {
+   "id": "b8f6e1aee7f5",
+   "url": "https://www.rapporteur.com/news/council-parliament-hold-fresh-votes-on-privacy-watchdog/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-11T17:41+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/European_Parliament_Library_-_Brussels_Reading_Room_1.jpg/1280px-European_Parliament_Library_-_Brussels_Reading_Room_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Frontifugg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_Library_-_Brussels_Reading_Room_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament Library - Brussels Reading Room 1.jpg"
+   },
+   "tier": "press",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "EU Council and Parliament hold fresh votes on privacy watchdog",
+   "summary": "The EU Council and the European Parliament held new votes on appointing the head of the EU's data protection supervisor, a post on which the two institutions have been deadlocked since 2024.",
+   "impact": "A two-year vacancy at the top of the EU's own privacy watchdog has left a key data-protection oversight role in limbo.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "European Parliament Brussels"
+  },
+  {
+   "id": "6fc7c6b71205",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-considerations-for-a-harmonized-consumer-protection-code-for-communications-services.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-11T17:03+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Weyburn_water_tower.jpg/1280px-Weyburn_water_tower.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Wtshymanski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Weyburn_water_tower.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Weyburn water tower.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "Competition Bureau backs a harmonized consumer protection code for communications services",
+   "summary": "Canada's Competition Bureau supports the CRTC's work on a harmonized consumer protection code for communications services, saying informed choices by consumers matter for competition as well as consumer protection.",
+   "impact": "Canadian telecom providers face converging consumer-protection and competition expectations, with regulators coordinating on disclosure and switching rules.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "telecommunications tower Canada"
+  }
+ ],
+ "briefings": {
+  "968bce3241f1": {
+   "headline": "FINRA's 2027 oversight report puts AI agents and private credit on the agenda",
+   "dek": "FINRA's earliest-ever annual oversight report doubles down on AI supervision and adds new sections on private credit and fraud.",
+   "body_md": "The Financial Industry Regulatory Authority (FINRA) published its 2027 Annual Regulatory Oversight Report on December 7, 2026, earlier in the year than any previous edition. The self-regulator said the timing is meant to help member firms with their risk assessments and compliance planning for the coming year. Artificial intelligence, private credit and fraud are among the themes that drew the most attention.\n\nThe report follows FINRA's usual structure: regulatory obligations, examination findings, effective practices and resources, across topics including AI, crypto assets, communications with the public, order handling, extended-hours trading and net capital.\n\nOn AI, FINRA said 25% of member firms now report using generative AI tools, double the share a year earlier. Common uses are summarisation, information extraction, conversational tools, coding and content generation. The report flags AI agents, which complete tasks with little human involvement, as an emerging risk: they can drift beyond their intended scope, compound errors and leave limited audit trails, according to InvestmentNews. Practices FINRA describes include narrow system access, keeping agents away from trading, payment and account-change systems, detailed activity logs and clear authority to shut them down. The report also covers supervision, privacy, hallucination and bias.\n\nA new product-specific section addresses private credit, which retail investors reach through business development companies, interval funds and tender offer funds. FINRA's recent reviews found uneven supervision, vague procedures and inconsistent disclosure of how holdings are valued.\n\nOn fraud, the report adds material on cyber and fraud threats such as ransomware, imposter sites, relationship scams, phishing and deepfakes. FINRA noted rising account takeover schemes and said more than 1,300 member firms had joined its Financial Intelligence Fusion Center by November. Its senior investor helpline handled over 1,200 matters in the first half of 2026. The report also addresses near-24-hour trading, which began on a 23-hours-a-day, five-days-a-week schedule on December 6, 2026, and employee trading in event contracts, where the main concern is misuse of material nonpublic information.\n\nFINRA executive Greg Ruppert said \"well-equipped compliance programs are the foundation of meaningful investor protection.\"\n\n### What this means for legal and compliance leaders\nThe report marks a shift in how AI governance is framed in US financial services: not as a technology project but as a supervisory matter that examiners will test. Doubling generative AI adoption in a year, and the move to agents that act with little human review, raise questions of accountability, recordkeeping and control that sit squarely with compliance functions. The private credit and event-contract sections show the same pattern: new products bring familiar conduct risks, from valuation disclosure to insider trading.\n\n### Questions you may hear\n- How do examiners expect firms to document what an AI agent did and who approved it?\n- Does employee trading in event contracts fall under existing personal-trading and MNPI policies?\n- What evidence of supervision will FINRA look for on private credit products sold to retail clients?",
+   "sources": [
+    {
+     "title": "FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection",
+     "publisher": "FINRA",
+     "url": "https://www.finra.org/media-center/newsreleases/2026/finra-publishes-2027-regulatory-oversight-report-help-firms-enhance"
+    },
+    {
+     "title": "FINRA oversight report puts AI agents, private credit under scrutiny",
+     "publisher": "InvestmentNews",
+     "url": "https://www.investmentnews.com/independent-broker-dealers/finra-oversight-report-puts-ai-agents-private-credit-under-scrutiny/269350"
+    }
+   ],
+   "prompted_by": {
+    "title": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance",
+    "publisher": "Compliance Week",
+    "url": "https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance/"
+   }
+  }
+ }
+}
