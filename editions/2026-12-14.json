@@ -1,0 +1,396 @@
+{
+ "date": "2026-12-14",
+ "lead_id": "2a77a2ad5e69",
+ "editor_note": "A quiet Monday. A record $310 million IRS award shows what reporting outside the company can pay, the DOJ says its FCPA unit is restaffing, and the EU adds organised-crime and cyber listings to its sanctions tools.",
+ "bottom_line": [
+  {
+   "id": "2a77a2ad5e69",
+   "text": "Three whistleblowers shared a record IRS award of more than $310 million after exposing an offshore tax scheme worth over $1 billion."
+  },
+  {
+   "id": "d1b9f3ba41f6",
+   "text": "DOJ's Criminal Division chief says the depleted FCPA unit is rehiring and expects a busier 2027 focused on bribes and cash."
+  },
+  {
+   "id": "b0b58e49b976",
+   "text": "The EU approved a new sanctions regime against migrant smuggling, human trafficking and organised crime, widening sanctions screening."
+  }
+ ],
+ "stat": {
+  "id": "2a77a2ad5e69",
+  "text": "$310 million: the IRS award to three whistleblowers, 30% of more than $1 billion recovered, the largest known in US history."
+ },
+ "storylines": {
+  "eu-organised-crime-sanctions": "The EU sanctions regime against organised crime and migrant smuggling"
+ },
+ "podcast_brief": "## The day in one line\n\nIt's a quiet Monday, and the big stories are about incentives and reach. The US tax authority has paid the largest known whistleblower award in American history, and the Justice Department's top criminal official says the foreign-bribery unit is hiring again after two thin years. In Europe, sanctions are being used against more kinds of threat: organised crime networks, and a state-backed hacking unit that went after supermarket fridges.\n\n## Story 1 — Three whistleblowers share a record $310 million IRS award\n\n**The facts.**\n- On 8 December 2026, lawyers for three anonymous whistleblowers announced that the Internal Revenue Service had paid them more than $310 million.\n- Their information helped the IRS recover more than $1 billion in unpaid taxes, penalties and interest from one wealthy individual. The press coverage says that person ran a tax evasion scheme for decades using offshore entities and foreign bank accounts.\n- The award is 30 percent of the money collected, the maximum the IRS whistleblower programme allows.\n- Whistleblower Partners represented the person who first reported the offshore structure. Getnick Law, working with SEC Whistleblower Advocates, represented another lead whistleblower. Neither the taxpayer nor the whistleblowers have been named.\n- According to the lawyers, the IRS gave three reasons for paying the top rate: the whistleblowers reported promptly, their information was unlikely to come out in an ordinary examination, and they cooperated exceptionally.\n- The lawyers call it the largest known whistleblower award in a single US case. Their comparison puts it ahead of a $279 million award from the Securities and Exchange Commission in 2023 and a roughly $266 million False Claims Act share in the Biogen case in 2022.\n- No one has said publicly how the $310 million was divided among the three. A paywalled investigations publication has reported on the negotiations behind the split.\n\n**Background.**\n- The IRS whistleblower programme in its current form pays mandatory awards of 15 to 30 percent when the amount in dispute is more than $2 million. Earlier versions of the reward system go back much further. One lawyer in the case traced it to 1867.\n- In September 2024 the same group of lawyers announced a $74 million IRS award, also shared by three whistleblowers, after a $263 million recovery. In that case, counsel said the IRS Whistleblower Office helped the claimants agree on a split, which spared them years of possible litigation in the US Tax Court.\n- The programme has been criticised for being slow. IRS figures from earlier years suggested an average wait of about 11 years from tip to payment, and bills in Congress have proposed paying interest on delayed awards.\n\n**Who's affected.**\n- Banks, wealth managers, trust and corporate service providers, and tax advisers who deal with offshore structures, because insiders and counterparties in those businesses are the people most likely to know about such schemes.\n- Any company whose employees could take tax, securities or fraud concerns straight to a US agency.\n\n**Why it matters.** Large awards get covered widely, and each record makes reporting directly to a regulator look more attractive. The case also shows that several people can claim on the same scheme and end up sharing the money, which means more than one insider may be documenting the same problem at once. The size of the award, the 30 percent rate and the reasons the IRS gave all signal that early, detailed, cooperative reporting gets the biggest payout.\n\n**How this comes up with a GC or CLO.** General counsel tend to bring up a record award like this when they talk about whether employees trust internal channels or go straight to the government. Board members and audit committees read the headlines too, and they may ask how quickly concerns reach the legal team and what happens to them once they do.\n\n**Questions a buyer might ask.**\n- When several people report the same misconduct, how do agencies decide who is first and who gets what?\n- Does the IRS programme reach corporate tax arrangements as well as individuals' offshore accounts?\n- With payouts taking years, does a record award like this really change how employees behave?\n\n## Story 2 — DOJ's Criminal Division chief says the FCPA unit is rebuilding for a busier 2027\n\n**The facts.**\n- On 10 December 2026, Tysen Duva, the Assistant Attorney General in charge of the Justice Department's Criminal Division, took part in a fireside chat on the 2027 enforcement outlook at the FCPA and Global Anti-Corruption conference. A partner at Covington & Burling moderated.\n- According to an account by compliance lawyer Michael Volkov, Duva admitted the past two years had been difficult for the Foreign Corrupt Practices Act unit. It had about 30 prosecutors at the start of the current administration and at one point fell to about half a dozen line prosecutors.\n- Duva said the unit expects about a dozen prosecutors within the month and plans more hiring in the new year. A separate trade-press headline the same week reported a hire from a large law firm.\n- He said new investigations are opened routinely and that he meets the FBI every month.\n- On priorities, he said cases will be built on bribes and cash, not on first-class flights. Gifts and travel still matter when they hide something more serious.\n- Prosecutors don't need to name a specific American company that lost a contract. They look at markets where US companies that follow the rules could plausibly have lost business to bribery.\n- On Mexico, he acknowledged that companies struggle to avoid paying cartels by accident. He said the department does not expect perfection but does expect companies to assess who they deal with.\n\n**Background.**\n- In early 2025 a presidential order paused new FCPA enforcement for review. Later guidance narrowed the focus to cases tied to cartels and transnational criminal organisations, harm to US competitors, and national security. That is why GIR's headline says the plan is \"not just cartels\".\n- Many experienced prosecutors left the unit during that period, and corporate resolutions slowed sharply.\n- Earlier in 2026 Duva urged companies to self-disclose as soon as they had something concrete, without waiting for internal investigations to finish, and he predicted more corporate enforcement.\n\n**Who's affected.**\n- Companies that use sales agents, distributors, customs brokers and logistics providers in high-risk markets, especially Mexico and Latin America.\n- Energy, infrastructure, defence, healthcare and technology companies that bid against foreign competitors for government business.\n- In-house investigations and third-party due diligence teams.\n\n**Why it matters.** For two years the message from Washington was that foreign bribery enforcement had slowed. A senior official is now saying in public that the unit is rebuilding and expects more work. Investigations take years, so restaffing today shapes the corporate cases of 2027 and 2028. Building cases on cash bribes and on harm to US competitors keeps intermediaries at the centre of the risk. On cartel exposure, Duva described the test as how well a company vetted its counterparties, not whether every improper payment was stopped.\n\n**How this comes up with a GC or CLO.** General counsel who reduced anti-bribery spending during the slowdown may now ask whether that was premature. In companies with Mexican operations, cartel extortion and payments through logistics chains are already on the agenda, and Duva's \"no perfection\" comment will be quoted in boardrooms.\n\n**Questions a buyer might ask.**\n- How long before a restaffed FCPA unit turns new investigations into corporate resolutions?\n- What does the DOJ mean in practice when it says it does not expect perfection on cartel payments?\n- Does the harm-to-US-competitors test change which countries and sectors get looked at?\n\n## Story 3 — EU adopts a new sanctions regime against migrant smuggling and organised crime\n\n**The facts.**\n- On 14 December 2026 the European Commission welcomed a Council decision approving a new EU sanctions regime against migrant smuggling and other serious organised crime, including human trafficking and illicit firearms.\n- The Commission also published questions and answers on the framework. They link it to a call in the Commission President's 2025 State of the Union address for a dedicated sanctions tool against these threats.\n- When it was proposed in July 2026, the regime covered smuggling of migrants, trafficking in human beings, illicit drugs, illegal manufacture and trafficking of firearms, and money laundering, where the activity starts outside the EU and is widespread, systematic or organised.\n- As proposed, listed individuals and entities face asset freezes, a ban on anyone making funds or economic resources available to them, and travel bans for individuals. People who lead, direct or support the activity can also be listed.\n\n**Background.**\n- The Commission and the High Representative for foreign policy put the regime forward on 9 July 2026. The political decision needed all 27 member states to agree, and the implementing regulation needed a qualified majority. The European Parliament had no legislative role.\n- The United Kingdom already has a similar regime. Its first round of listings named 20 individuals and 5 entities.\n\n**Who's affected.**\n- Banks, payment firms and money service businesses that screen customers and transactions against EU lists.\n- Shipping, logistics, travel and labour-supply companies whose services could be misused along smuggling routes.\n- Companies with supplier or contractor relationships in transit countries.\n\n**Why it matters.** Until now EU sanctions have mostly targeted states, terrorist groups, human rights abusers and cyber attackers. A regime aimed at criminal networks puts a new category of counterparty on screening lists, and its \"support\" criteria can reach businesses that facilitate the trade. Once listings start, every EU company has to avoid making funds or resources available to the people named.\n\n**How this comes up with a GC or CLO.** Sanctions and anti-money-laundering leads will want to know when the first names arrive and how far the \"support\" criteria reach. Companies with forced-labour and human-trafficking concerns in their supply chains may see the regime as another way that issue becomes a legal exposure.\n\n**Questions a buyer might ask.**\n- Who decides the listings, and how quickly will the first names appear?\n- Could a logistics provider or labour broker be listed for supporting smugglers?\n- How does this interact with the UK's existing regime for companies operating in both?\n\n## Story 4 — EU sanctions Iran over supermarket cyberattacks\n\n**The facts.** The EU has imposed sanctions over cyberattacks on supermarkets, which it blames on a unit of Iran's Revolutionary Guards. Earlier reporting tied the case to an October 2026 attack that forced defrosting of refrigeration controllers in about 700 French supermarkets, and said the listings were expected to cover several Revolutionary Guards members. Iran denies responsibility.\n\n**Background.** The listings use the EU's framework of restrictive measures against cyberattacks.\n\n**Who's affected.** Retailers, food supply chains and any firm running connected operational technology, plus anyone screening against EU lists.\n\n**Why it matters.** Attacking everyday infrastructure now brings state-level sanctions, which links cyber incidents to sanctions compliance.\n\n**How this comes up with a GC or CLO.** It is a vivid example of how an operational IT incident becomes a legal and regulatory matter.\n\n**Questions a buyer might ask.**\n- Do these listings create screening duties for companies that never dealt with Iran?\n\n## Story 5 — 2026: the year export controls became a bargaining chip\n\n**The facts.** A year-end analysis by Corporate Compliance Insights argues that China export controls, Russia sanctions and chip licences all shifted with politics in 2026. Several deadlines carry that uncertainty into 2027.\n\n**Background.** Through the year, trade controls were tightened, loosened and traded in negotiations rather than following a steady course.\n\n**Who's affected.** Semiconductor, technology, industrial and energy companies, and the trade-compliance teams that classify goods and screen buyers.\n\n**Why it matters.** Rules that move with diplomacy are harder to plan around, and pending deadlines leave companies unsure what will apply next year.\n\n**How this comes up with a GC or CLO.** Legal leaders often bring up export controls when they talk about contracts, licences and China exposure going into a new year.\n\n**Questions a buyer might ask.**\n- Which 2027 deadlines carry the most uncertainty for exporters?\n\n## Story 6 — Israeli-Palestinian peace NGOs caught up in EU sanctions\n\n**The facts.** Euractiv reports that six Israeli-Palestinian peace groups have asked Commission President Ursula von der Leyen to restore EU funding they lost after being caught up in sanctions.\n\n**Background.** The snippet does not say exactly which sanctions decision led to the funding stop. The groups are asking for the decision to be reversed.\n\n**Who's affected.** Grant-makers, foundations, banks serving charities and companies with corporate giving programmes.\n\n**Why it matters.** It shows how broad sanctions screening can catch parties it was never aimed at, a recurring problem in third-party due diligence.\n\n**How this comes up with a GC or CLO.** It comes up when organisations discuss false positives and how they handle a counterparty that screening has flagged.\n\n**Questions a buyer might ask.**\n- How are wrongly flagged counterparties cleared, and who decides?\n\n## Story 7 — US Labor Department finalises prevailing-wage changes for foreign workers\n\n**The facts.** On 11 December the Department of Labor published a final rule adopting amendments it had proposed to the prevailing-wage regulations for temporary and permanent employment of certain foreign nationals.\n\n**Background.** The rule follows an earlier proposal. Prevailing wages set the minimum pay for jobs filled through employer-sponsored visa and green card programmes.\n\n**Who's affected.** Employers that sponsor foreign workers, especially in technology, healthcare and research.\n\n**Why it matters.** Wage rules for sponsored workers are a long-running area of audits and enforcement, and changes affect both cost and exposure.\n\n**How this comes up with a GC or CLO.** Employment counsel and HR compliance teams will look at what the rule means for current sponsorships and new filings.\n\n**Questions a buyer might ask.**\n- When does the new wage methodology take effect for existing petitions?\n\n## Story 8 — FCAC deputy commissioner opens FinCoNet 2026 seminar\n\n**The facts.** Frank Lofranco, deputy commissioner of the Financial Consumer Agency of Canada and chair of FinCoNet, opened the international network's 2026 seminar for financial consumer protection supervisors.\n\n**Background.** FinCoNet brings together conduct supervisors from many countries to share approaches on how banks and lenders treat customers.\n\n**Who's affected.** Canadian banks and lenders, and conduct and complaints teams.\n\n**Why it matters.** Canada chairing the global network points to closer alignment among regulators on conduct supervision.\n\n**How this comes up with a GC or CLO.** It comes up when compliance leaders at banks compare Canadian expectations with those of other regulators.\n\n**Questions a buyer might ask.**\n- Which conduct themes are regulators coordinating on for 2027?\n\n## Story 9 — Sovereign cloud law splits groups in Brussels\n\n**The facts.** Euractiv's tech newsletter reports that a proposed EU sovereign cloud law divides political groups. The same edition covers a vote on the European Data Protection Supervisor, a digital tax dispute and AI model \"abliteration\", a technique for stripping safety limits out of AI models.\n\n**Background.** The EU has been debating how far to require data and AI workloads to run on infrastructure under European control.\n\n**Who's affected.** Companies that rely on non-EU cloud providers, and privacy and procurement teams.\n\n**Why it matters.** Where data may be hosted shapes data-transfer risk and how cloud vendors are vetted.\n\n**How this comes up with a GC or CLO.** Privacy counsel bring it up when they plan multi-year cloud contracts.\n\n**Questions a buyer might ask.**\n- Would a sovereign cloud law apply to private companies or only to the public sector?\n",
+ "cards": [
+  {
+   "id": "2a77a2ad5e69",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg/1280px-Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+   "region": "US",
+   "lang": "en",
+   "topic": "whistleblowing",
+   "title": "Three whistleblowers share a record $310 million IRS award",
+   "summary": "The IRS paid more than $310 million to three whistleblowers who exposed one wealthy taxpayer's decades-long offshore tax evasion scheme, helping recover over $1 billion. Their lawyers call it the largest known whistleblower award in US history.",
+   "impact": "A nine-figure payout to multiple tipsters raises the profile of US award programmes and the incentive for insiders to take concerns to regulators rather than employers.",
+   "source": "AI Briefing · Business Wire (Whistleblower Partners)",
+   "published": "2026-12-08T12:00+00:00",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Internal Revenue Service building Washington",
+   "storyline": "whistleblower-rewards",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sign for the Internal Revenue Service building Washington DC 2025-02-07 13-21-52 1.jpg"
+   }
+  },
+  {
+   "id": "d1b9f3ba41f6",
+   "kind": "briefing",
+   "tier": "ai",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "region": "US",
+   "lang": "en",
+   "topic": "anti_bribery",
+   "title": "DOJ's Criminal Division chief says FCPA unit is rebuilding for a busier 2027",
+   "summary": "Assistant Attorney General Tysen Duva told an FCPA conference the depleted unit expects about a dozen prosecutors within the month, will hire more, and will focus on bribes and cash, not only cartel-linked cases.",
+   "impact": "After two lean years, a restaffed FCPA unit signals renewed foreign-bribery exposure, with third-party payments in Mexico and markets where US companies compete under particular scrutiny.",
+   "source": "AI Briefing · Volkov Law Group",
+   "published": "2026-12-10T14:00+00:00",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Robert F. Kennedy Department of Justice Building",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "b0b58e49b976",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-14T08:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Europa_Building_%28EU_Brussels%29_24.jpg/1280px-Europa_Building_%28EU_Brussels%29_24.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Olnnu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Building_(EU_Brussels)_24.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Europa Building (EU Brussels) 24.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "EU adopts new sanctions regime against migrant smuggling, human trafficking and organised crime",
+   "summary": "The Council approved a new EU sanctions regime targeting migrant smuggling and other serious organised crime, including human trafficking and illicit firearms, which the European Commission welcomed on 14 December.",
+   "impact": "A standing EU listing tool for criminal networks widens sanctions screening beyond states and terrorists, putting logistics, payments and supplier relationships tied to smuggling routes in scope.",
+   "industries": [
+    "financial_services",
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "rule",
+   "image_query": "Europa building Brussels Council",
+   "storyline": "eu-organised-crime-sanctions"
+  },
+  {
+   "id": "10abbe6868ca",
+   "url": "https://www.rapporteur.com/news/eu-sanctions-iran-over-supermarket-cyberattacks/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-14T11:08+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg/1280px-SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steffen Mokosch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "SPAR supermarket interior Son Moro Cala Millor Mallorca.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "EU sanctions Iran over supermarket cyberattacks",
+   "summary": "The EU imposed sanctions over cyberattacks on supermarkets, accusing a unit of Iran's Revolutionary Guards of carrying them out.",
+   "impact": "Attributing attacks on ordinary retail infrastructure to a state unit, then sanctioning it, shows cyber incidents moving into sanctions territory with screening and reporting consequences.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "supermarket refrigerated display cases"
+  },
+  {
+   "id": "f8c247b7c78f",
+   "url": "https://www.corporatecomplianceinsights.com/2026-year-export-controls-became-bargaining-chip/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-14T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg/1280px-Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Downtowngal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container ship NYK Themis at the Port of Los Angeles.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "2026: the year export controls became a bargaining chip",
+   "summary": "China controls, Russia sanctions and chip licences all shifted with politics in 2026, and several deadlines carry that uncertainty into 2027.",
+   "impact": "Trade controls that move with diplomacy rather than fixed rules make export compliance a moving target for legal teams through 2027.",
+   "industries": [
+    "tech",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "container ship port cranes"
+  },
+  {
+   "id": "c4bf464cd18d",
+   "url": "https://www.rapporteur.com/news/israeli-palestinian-peace-ngos-caught-up-in-eu-sanctions/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-14T03:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "kind": "link",
+   "title": "Israeli-Palestinian peace NGOs caught up in EU sanctions",
+   "summary": "Six Israeli-Palestinian peace groups have asked Commission President Ursula von der Leyen to reinstate their EU funding after being caught up in sanctions.",
+   "impact": "The case illustrates how sanctions-linked funding decisions can sweep in unintended counterparties, a recurring tension in grant, donor and third-party screening.",
+   "industries": [
+    "public_sector",
+    "financial_services"
+   ],
+   "personas": [
+    "analyst",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Berlaymont building Brussels"
+  },
+  {
+   "id": "c7563030068a",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "source": "Federal Register",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-11T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg/1280px-Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Department_of_Labor_sign_Washington_DC_2025-02-04_12-38-46.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Department of Labor sign Washington DC 2025-02-04 12-38-46.jpg"
+   },
+   "tier": "official",
+   "topic": "employment_law",
+   "kind": "link",
+   "title": "US Labor Department finalises higher prevailing-wage rules for foreign workers",
+   "summary": "The Department of Labor issued a final rule adopting proposed amendments to the regulations that set prevailing wages for temporary and permanent employment of certain foreign nationals.",
+   "impact": "Changes to prevailing-wage rules alter the cost and legal exposure of employer-sponsored visa programmes, a recurring audit and enforcement area for employers.",
+   "industries": [
+    "tech",
+    "healthcare",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Frances Perkins Building Washington"
+  },
+  {
+   "id": "8be3c8530882",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/12/opening-remarks-to-the-finconet-2026-international-seminar-by-frank-lofranco---fcac-deputy-commissioner-and-finconet-chair.html",
+   "source": "Financial Consumer Agency of Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-11T20:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "kind": "link",
+   "title": "FCAC deputy commissioner opens FinCoNet 2026 international seminar",
+   "summary": "Frank Lofranco, deputy commissioner of the Financial Consumer Agency of Canada and chair of FinCoNet, delivered opening remarks to the international network's 2026 seminar of financial consumer protection supervisors.",
+   "impact": "Canada's consumer-protection regulator chairing the global supervisors' network signals closer cross-border alignment on conduct supervision for banks and lenders.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "Ottawa Parliament Hill"
+  },
+  {
+   "id": "11241f24dacd",
+   "url": "https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-14T09:13+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg/1280px-Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Joël van der Loo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Duga-1 radar data center inside empty server racks 2018.jpg"
+   },
+   "tier": "press",
+   "topic": "privacy",
+   "kind": "link",
+   "title": "Sovereign cloud law splits groups in Brussels",
+   "summary": "Euractiv reports that a proposed EU sovereign cloud law divides political groups, alongside a European Data Protection Supervisor vote, a digital tax row and AI 'abliteration'.",
+   "impact": "Disputes over where data and AI workloads may be hosted feed directly into vendor due diligence and data-transfer exposure for companies operating in the EU.",
+   "industries": [
+    "tech",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "image_query": "data center server racks"
+  }
+ ],
+ "briefings": {
+  "2a77a2ad5e69": {
+   "headline": "Three whistleblowers share a record $310 million IRS award",
+   "dek": "A decades-long offshore tax scheme ends with more than $1 billion recovered and the largest known whistleblower payout in US history.",
+   "body_md": "Three whistleblowers have shared an award of more than $310 million from the US Internal Revenue Service, according to the lawyers who represented them. Their information helped the IRS recover more than $1 billion in unpaid taxes, penalties and interest from a single wealthy individual. That person used offshore entities and foreign bank accounts in a tax evasion scheme that ran for decades.\n\nThe award was disclosed on 8 December 2026 by Whistleblower Partners, which represented the first person to report the offshore structure, and by Getnick Law and SEC Whistleblower Advocates, which represented another lead whistleblower. All three whistleblowers remain anonymous, and so does the taxpayer. The IRS does not normally announce individual awards.\n\nThe payment equals 30% of the amount collected, the most the IRS programme allows. Whistleblower Partners said the IRS cited three reasons for the top award: the whistleblowers reported promptly, their information was unlikely to emerge in an ordinary audit, and they cooperated exceptionally. The firm called it the largest publicly disclosed whistleblower award in a single case. Its comparison table puts it ahead of a $279 million SEC award in 2023 and a $266 million False Claims Act share in the Biogen case.\n\nThe lawyers have not said how the money was divided among the three. Several of them had done this before. In 2024 the same firms secured a $74 million IRS award for three whistleblowers. In that case, counsel said the IRS Whistleblower Office helped the claimants agree on a split, which avoided years of possible Tax Court litigation.\n\n### What this means for legal and compliance leaders\n\nThe award shows the scale US programmes now reach and shows that several insiders can claim on the same matter. Each record payout gets wide coverage, which makes reporting to the government look more worthwhile to employees, advisers and bankers who come across misconduct. The IRS programme rewards information that ordinary audits would miss, so the most valuable tips tend to come from people close to the arrangements, such as advisers, staff and counterparties. Critics say the programme is slow, with average waits of about 11 years in earlier IRS data, but a payment this size is likely to attract more claims.\n\n### Questions you may hear\n\n- If several people report the same scheme, how do authorities and claimants decide who gets what?\n- Do IRS award rules cover corporate tax matters as well as individuals' offshore structures?\n- How long does it typically take from a tip to a payout, and does that delay discourage reporting?\n",
+   "sources": [
+    {
+     "title": "Whistleblowers Receive Record Over $310 Million Payment from IRS, Largest Known Whistleblower Award in U.S. History",
+     "publisher": "Business Wire (Whistleblower Partners LLP)",
+     "url": "https://www.businesswire.com/news/home/20261208414912/en/Whistleblowers-Receive-Record-Over-$310-Million-Payment-from-IRS-Largest-Known-Whistleblower-Award-in-U.S.-History"
+    },
+    {
+     "title": "IRS Paid Record Whistleblower Award of $310 Million",
+     "publisher": "The Fiscal Times",
+     "url": "https://www.thefiscaltimes.com/2026/12/08/IRS-Paid-Record-Whistleblower-Award-310-Million"
+    },
+    {
+     "title": "IRS pays record award to whistleblowers in $1B tax scam",
+     "publisher": "Accounting Today",
+     "url": "https://www.accountingtoday.com/external-article/irs-pays-record-award-to-whistleblowers-in-1b-tax-scam"
+    },
+    {
+     "title": "Whistleblower attorneys announce historic tax fraud recovery",
+     "publisher": "Thomson Reuters Checkpoint",
+     "url": "https://tax.thomsonreuters.com/news/whistleblower-attorneys-announce-historic-tax-fraud-recovery/"
+    }
+   ],
+   "prompted_by": {
+    "title": "Inside the deal to split the largest whistleblower payout in history",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/article/inside-the-deal-split-the-largest-whistleblower-payout-in-history"
+   }
+  },
+  "d1b9f3ba41f6": {
+   "headline": "DOJ's Criminal Division chief says FCPA unit is rebuilding for a busier 2027",
+   "dek": "Tysen Duva told an anti-corruption conference the depleted unit is restaffing and will focus on bribes and cash, with Mexico's cartel risk in view.",
+   "body_md": "Tysen Duva, the Assistant Attorney General who leads the US Justice Department's Criminal Division, said the department's Foreign Corrupt Practices Act unit is being rebuilt and expects to be busier in 2027. He spoke at a fireside chat on the 2027 enforcement outlook at the FCPA and Global Anti-Corruption conference in the Washington area on 10 December 2026, according to the conference agenda and an account by compliance lawyer Michael Volkov.\n\nVolkov's account says Duva admitted the last two years had been hard for the unit. It had about 30 prosecutors at the start of the current administration and at one point was down to about half a dozen line prosecutors. Duva said the unit expects to have about a dozen within the month and will hire more in the new year. He also said new investigations are opened routinely and that he meets the FBI every month.\n\nOn priorities, Duva said cases will be built on bribes and cash, not on first-class flights. Gifts and travel still matter when they hide something else. Prosecutors do not need to show that a particular US company lost a contract. Instead they look for bribery in markets where US companies that follow the rules could plausibly have lost business. He also spoke about Mexico, where FCPA prosecutors have been told to focus on payments that reach cartels. He acknowledged that companies find it hard to avoid paying cartels by accident and said the department does not expect perfection. It does expect companies to assess who they deal with.\n\nDuva also told defence lawyers that claims of prosecutor bias or \"weaponization\" do not help their clients. Arguments carry more weight when they show a company is being treated differently from similar companies.\n\n### What this means for legal and compliance leaders\n\nFor most of the past two years, FCPA enforcement was thin because of policy pauses, a narrower focus on cartels and national interest, and staff departures. A rebuilt unit, with leaders saying publicly that they will be more active, points to more corporate investigations from 2027. The focus on cash bribes and on competition with US companies keeps third-party intermediaries, distributors and agents at the centre of the risk. Duva's comments on Mexico describe a test based on how well a company vets its counterparties, not on whether every improper payment was stopped.\n\n### Questions you may hear\n\n- How quickly could a rebuilt FCPA unit turn new investigations into corporate resolutions?\n- What does \"does not expect perfection\" on cartel payments mean in practice for companies operating in Mexico?\n- Does the focus on harm to US competitors change which markets and sectors face scrutiny?\n",
+   "sources": [
+    {
+     "title": "The FCPA Unit Is Rebuilding: What Tysen Duva Told Compliance Officers About 2027",
+     "publisher": "Volkov Law Group (Corruption, Crime & Compliance blog)",
+     "url": "https://blog.volkovlaw.com/2026/12/the-fcpa-unit-is-rebuilding-what-tysen-duva-told-compliance-officers-about-2027/"
+    },
+    {
+     "title": "FCPA and Global Anti-Corruption conference agenda",
+     "publisher": "American Conference Institute",
+     "url": "https://www.americanconference.com/fcpa-dc/agenda/"
+    }
+   ],
+   "prompted_by": {
+    "title": "‘Not just cartels’: Duva plots FCPA path for 2027",
+    "publisher": "Global Investigations Review",
+    "url": "https://globalinvestigationsreview.com/just-anti-corruption/article/not-just-cartels-duva-plots-fcpa-path-2027"
+   }
+  }
+ }
+}

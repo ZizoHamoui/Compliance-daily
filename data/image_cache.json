@@ -18788,5 +18788,100 @@
     "title": "CityPlace, Toronto, Ontario from CN Tower (21828243682).jpg"
    }
   }
+ ],
+ "v2|supermarket refrigerated display cases": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg/1280px-SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Steffen Mokosch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SPAR_supermarket_interior_Son_Moro_Cala_Millor_Mallorca.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "SPAR supermarket interior Son Moro Cala Millor Mallorca.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Shortages_in_Los_Teques_2.jpg/1280px-Shortages_in_Los_Teques_2.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shortages_in_Los_Teques_2.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Shortages in Los Teques 2.jpg"
+   }
+  }
+ ],
+ "v2|ottawa parliament hill": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parliament_Hill_from_the_Ottawa_River.JPG/1280px-Parliament_Hill_from_the_Ottawa_River.JPG",
+   "credit": {
+    "kind": "commons",
+    "author": "Óðinn",
+    "license": "CC BY-SA 2.5 ca",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill from the Ottawa River.JPG"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Parliament_Hill_from_a_Hot_Air_Balloon%2C_Ottawa%2C_Ontario%2C_Canada%2C_Y2K_%287173715788%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "tsaiproject from Canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_a_Hot_Air_Balloon,_Ottawa,_Ontario,_Canada,_Y2K_(7173715788).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill from a Hot Air Balloon, Ottawa, Ontario, Canada, Y2K (7173715788).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Parliament_Hill_Ottawa_by_Louie_Luo.jpg/1280px-Parliament_Hill_Ottawa_by_Louie_Luo.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Louie Luo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_Ottawa_by_Louie_Luo.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill Ottawa by Louie Luo.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Parliament_Hill_monument_Ottawa_Canada.jpg/1280px-Parliament_Hill_monument_Ottawa_Canada.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Salwa Farwaneh Dameh",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_monument_Ottawa_Canada.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Parliament Hill monument Ottawa Canada.jpg"
+   }
+  }
  ]
 }
