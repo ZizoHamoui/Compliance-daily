@@ -1,0 +1,889 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T07:55:00+00:00",
+ "count": 32,
+ "by_region": {
+  "US": 7,
+  "UK": 1,
+  "CA": 7,
+  "EU": 10
+ },
+ "paywalled": 7,
+ "items": [
+  {
+   "id": "a8f20e59988b",
+   "title": "Nalco Company, LLC and Ecolab, Inc. to Pay $125,000 in EEOC Disability and Age Discrimination Suit",
+   "snippet": "NEW ORLEANS — Nalco Company, LLC and Ecolab, Inc. will pay $125,000 and provide other relief to settle a disability and age discrimination lawsuit brought by the U.S. Equal Employment Opportunity Commission (EEOC), the federal agency announced today.",
+   "url": "https://www.eeoc.gov/newsroom/nalco-company-llc-and-ecolab-inc-pay-125000-eeoc-disability-and-age-discrimination-suit",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 21.49,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "ff70c4a05799",
+   "title": "SFO secures convictions of car leasing fraudsters",
+   "snippet": "Reginald Larry-Cole and Scott Martin found guilty of fraud following SFO investigation into a car leasing investment scheme.",
+   "url": "https://www.gov.uk/government/news/sfo-secures-convictions-of-car-leasing-fraudsters",
+   "paywall_url": "",
+   "source": "UK Serious Fraud Office",
+   "source_id": "sfo",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T16:53+00:00",
+   "topic": "enforcement_policy",
+   "tags": [
+    "enforcement_policy"
+   ],
+   "score": 18.6,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg/1280px-Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Illuminated white and purple facade of the office building Rohm Semiconductor in Kyoto, Japan.jpg"
+   }
+  },
+  {
+   "id": "e77732aeea44",
+   "title": "Government of Canada launches free course to help Canadians understand and use AI with confidence",
+   "snippet": "Canadians have questions about artificial intelligence (AI), including how it works, how it can be used safely and responsibly, and what happens to their information when they use it.",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T15:30+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "87b75e2efd33",
+   "title": "Government of Canada advances AI literacy for Canadians",
+   "snippet": "The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario, will announce the launch of AI for All: Essentials for Canadians, part of Canada’s National AI…",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-13T15:30+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "d640e751edff",
+   "title": "Canada and India bring together students to build AI prototypes in health care",
+   "snippet": "Artificial intelligence (AI) has the potential to help health care providers make better use of their resources and improve patient care.",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T23:54+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christopher Bowns",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Virginia Tech - data center.jpg"
+   }
+  },
+  {
+   "id": "08858ad77977",
+   "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+   "snippet": "A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as…",
+   "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions",
+    "enforcement"
+   ],
+   "score": 10.61,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "eeb05c763d62",
+   "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+   "snippet": "The United States Court of Appeals for the Eighth Circuit upheld the fraud and money laundering convictions of a former sergeant in the Cuban military who participated in a large conspiracy to defraud the Small Business Administration (SBA) out of more than $2.4 million in…",
+   "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions",
+    "false_claims"
+   ],
+   "score": 10.61,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   }
+  },
+  {
+   "id": "ac2fefc1fc51",
+   "title": "As AI Reshapes GRC, Here Are 5 Questions Every Compliance Leader Must Answer",
+   "snippet": "AI is already rewriting governance, risk and compliance work, turning dense regulations into action items and flagging weak controls in real time. Most compliance leaders are optimistic but wary, and responsible adoption comes down to five questions, Pat McParland of…",
+   "url": "https://www.corporatecomplianceinsights.com/as-ai-reshapes-grc-here-are-5-questions-every-compliance-leader-must-answer/",
+   "paywall_url": "",
+   "source": "Corporate Compliance Insights",
+   "source_id": "cci",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-14T16:34+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "governance"
+   ],
+   "score": 9.71,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Data_center_roof.jpg/1280px-Data_center_roof.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Data center roof.jpg"
+   }
+  },
+  {
+   "id": "83c94d3dfdb1",
+   "title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
+   "snippet": "European Commission Questions and answers Brussels, 14 Dec 2026 Why have Member States adopted such a regime? In her 2025 State of the Union address, President von der Leyen called for a new sanctions regime to address the t...",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T08:58+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 8.8,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   }
+  },
+  {
+   "id": "66020e77f7f0",
+   "title": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
+   "snippet": "The Justice Department filed a statement of interest today in support of a lawsuit brought by St. George Greek Orthodox Church of Norwalk, Connecticut (the Church), alleging that the City of Norwalk (the City) selectively and discriminatorily enforced its zoning ordinances…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 7.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building.jpg"
+   }
+  },
+  {
+   "id": "235fb6c13908",
+   "title": "Virkkunen confirms project to develop AI tools to patch cyber flaws",
+   "snippet": "'Grand Challenge' was included in EU's AI and cybersecurity action plan last summer",
+   "url": "https://www.rapporteur.com/news/virkkunen-confirms-challenge-to-develop-ai-tools-to-patch-cyber-flaws/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T11:03+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "cybersecurity"
+   ],
+   "score": 7.26,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Brazil_data_center_of_the_Wikimedia_Foundation.png/1280px-Brazil_data_center_of_the_Wikimedia_Foundation.png",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Arzhel Younsi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brazil_data_center_of_the_Wikimedia_Foundation.png",
+    "provider": "Wikimedia Commons",
+    "title": "Brazil data center of the Wikimedia Foundation.png"
+   }
+  },
+  {
+   "id": "792572fd3632",
+   "title": "Few of the EU’s ‘AI factories’ are fully operational yet",
+   "snippet": "Years on from project launch, most hubs are still waiting for AI chips",
+   "url": "https://www.rapporteur.com/news/few-of-the-eus-ai-factories-are-fully-operational-yet/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-15T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/1280px-PDC_server_room.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Esquilo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "PDC server room.jpg"
+   }
+  },
+  {
+   "id": "a570f2d62e3e",
+   "title": "Researchers warn AI could be used to develop pathogens",
+   "snippet": "Think tank flags nearly 1,000 AI tools used in biological research as potentially open to misuse",
+   "url": "https://www.rapporteur.com/news/researchers-warn-ai-could-be-used-to-develop-pathogens/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-15T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Computer%2C_server_room%2C_engineer_Fortepan_76098.jpg/1280px-Computer%2C_server_room%2C_engineer_Fortepan_76098.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "FOTO:Fortepan — ID 76098 : Adományozó/Donor: Erdei Katalin. archive copy at the ",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer,_server_room,_engineer_Fortepan_76098.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Computer, server room, engineer Fortepan 76098.jpg"
+   }
+  },
+  {
+   "id": "c704889e7256",
+   "title": "French MEP Rima Hassan sanctioned over Israeli flag incident",
+   "snippet": "Hassan is barred from representing Parliament for two months and loses 15 days of her daily allowance",
+   "url": "https://www.rapporteur.com/news/french-mep-rima-hassan-sanctioned-over-israeli-flag-incident/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-14T18:11+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 5.76,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "8c1297933eea",
+   "title": "EXCLUSIVE: Council wants EU-coordinated enforcement of satellite constellations",
+   "snippet": "Countries want to be able to work jointly against interferences",
+   "url": "https://www.rapporteur.com/news/exclusive-council-wants-eu-coordinated-enforcement-of-satellites-constellations/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-11T13:59+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 5.76,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Courthouse_Polk_County_Texas.jpg/1280px-Courthouse_Polk_County_Texas.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jim Evans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Courthouse_Polk_County_Texas.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Courthouse Polk County Texas.jpg"
+   }
+  },
+  {
+   "id": "bb150e3c1469",
+   "title": "FIRST AID: The AI threat from the lab",
+   "snippet": "In today's edition: digital manipulation, organ donation, vaccines",
+   "url": "https://www.rapporteur.com/news/first-aid-the-ai-threat-from-the-lab/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-15T07:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/DHL_Netherlands_local_site_computer_room_server_racks_%282%29_-_IMG_3299.jpg/1280px-DHL_Netherlands_local_site_computer_room_server_racks_%282%29_-_IMG_3299.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jemimus",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DHL_Netherlands_local_site_computer_room_server_racks_(2)_-_IMG_3299.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "DHL Netherlands local site computer room server racks (2) - IMG 3299.jpg"
+   }
+  },
+  {
+   "id": "ffdde8867d49",
+   "title": "Asia’s AI hedge is about to get expensive, with opportunities for Europe",
+   "snippet": "The divergence of 2026 might become convergence in 2027",
+   "url": "https://www.rapporteur.com/opinion/asias-ai-hedge-is-about-to-get-expensive-with-opportunities-for-europe/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-14T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NOIRLab_HQ_Server_Racks_%286V6A0375-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0375-CC%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "NOIRLab/NSF/AURA/T. Slovinský",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0375-CC).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "NOIRLab HQ Server Racks (6V6A0375-CC).jpg"
+   }
+  },
+  {
+   "id": "e2b49aafd06c",
+   "title": "U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks",
+   "snippet": "The Justice Department announced today a coordinated disruption conducted in concert with 12 other international law enforcement partners across Europe, North America and Asia, Europol, and Eurojust, against the Akira ransomware group.",
+   "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T12:00+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "enforcement"
+   ],
+   "score": 4.85,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Plato inscription - 2714.jpg"
+   }
+  },
+  {
+   "id": "5f2448d47c51",
+   "title": "Competition Bureau to release report and hold technical briefing on its study of competition in financing for small and medium businesses",
+   "snippet": "Competition Bureau to release report and hold technical briefing on its study of competition in financing for small and medium businesses",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-to-release-report-and-hold-technical-briefing-on-its-study-of-competition-in-financing-for-small-and-medium-businesses.html",
+   "paywall_url": "",
+   "source": "Competition Bureau Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T14:59+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 4.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Place_du_Portage_model_1970.jpg/1280px-Place_du_Portage_model_1970.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Victoriaedwards",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_model_1970.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage model 1970.jpg"
+   }
+  },
+  {
+   "id": "f7dba87421d5",
+   "title": "Government of Canada Surpasses 2025 Target to Reduce Operational Emissions, on Track to Meet Its 2030 Target",
+   "snippet": "Government of Canada Surpasses 2025 Target to Reduce Operational Emissions, on Track to Meet Its 2030 Target",
+   "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/12/government-of-canada-surpasses-2025-target-to-reduce-operational-emissions-on-track-to-meet-its-2030-target.html",
+   "paywall_url": "",
+   "source": "Treasury Board of Canada Secretariat",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T15:35+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 3.84,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg/1280px-Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg"
+   }
+  },
+  {
+   "id": "2021a7509b14",
+   "title": "Biographical Notes – Bohdan Bodnar",
+   "snippet": "Mr. Bodnar is a distinguished governance and advisory executive with extensive leadership experience across energy, utilities, human resources, administration, privacy and corporate governance.",
+   "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/biographical-notes--bohdan-bodnar.html",
+   "paywall_url": "",
+   "source": "Public Services and Procurement Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T21:11+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "privacy"
+   ],
+   "score": 3.55,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   }
+  },
+  {
+   "id": "ceb524db6528",
+   "title": "Minister Joly to announce investments under the National Food Security Strategy",
+   "snippet": "The Honourable Mélanie Joly, Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions, will announce investments to support innovation, food processing capacity and supply chain resilience across Canada, as well as new funding…",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-to-announce-investments-under-the-national-food-security-strategy.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-11T19:00+00:00",
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 3.36,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   }
+  },
+  {
+   "id": "003ca3eace1a",
+   "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+   "snippet": "Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained.",
+   "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T12:00+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims"
+   ],
+   "score": 2.88,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Office of AG signage - 2723.jpg"
+   }
+  },
+  {
+   "id": "11f5e0d1900d",
+   "title": "THE HACK: European space awakening?",
+   "snippet": "In today's edition: data centre backlash, AI factories, FCC threat",
+   "url": "https://www.rapporteur.com/news/the-hack-european-space-awakening/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-15T07:09+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "ai_governance"
+   ],
+   "score": 2.54,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "139 Server Room 01.jpg"
+   }
+  },
+  {
+   "id": "73e0db9c804e",
+   "title": "ETS talks on hold pending EU budget agreement",
+   "snippet": "Incoming Lithuanian Council presidency wants to settle the €2 trillion question before dealing with row over carbon pricing",
+   "url": "https://www.rapporteur.com/news/ets-talks-on-hold-pending-eu-budget-agreement/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-14T17:24+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg/1280px-Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Huggums537",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hall_County_Courthouse_Memphis,_Texas,_United_States.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Hall County Courthouse Memphis, Texas, United States.jpg"
+   }
+  },
+  {
+   "id": "399612054705",
+   "title": "Assessing whistleblower complaints: observations and recommendations from whistleblower counsel for the age of AI",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/assessing-whistleblower-complaints-observations-and-recommendations-whistleblower-counsel-the-age-of-ai",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-11T13:38+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing",
+    "ai_governance"
+   ],
+   "score": 14.31,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "3edb86ab0f6e",
+   "title": "The Facebook Files, Part 6: The Whistleblower",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2ZxSjZKVGVya2NfemNyb3VTZGpZMUxsMmlNTVIyS2NOc1dicnB6SW9tOXJUM0ozQ2I3TE9EOUcwOXVZeHFBSG80dk9sSlZ0anBsa1IxUjdidlZtWjF2MWo0RG5yZ3pqV1dWQjBkMXkydEN6UjBiWTN2eDhJTXhNSlUtcGh6bWNYWWRoNGJteHRYYllmemw3WXpFSmYzUkJmb0NGWGh4bExMdw?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-15T01:54+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 12.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "e62055275684",
+   "title": "The Uncertain Third-Party Risk: What General Counsel Need to Know",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0hlOWxDS3I5LXR0a0dsbjlZWmVZMXJIY1hBWGZ0RnZSZXJTUzY2VVFyWHBBa1VSRHpoS1A4aW5kNjloR2pXTFNXU1UyNl9WR1l6dDFfQ3o0VjNPd2JxTVVNaXU4bGxJUUw5bjNSLTJMUnhXbGotMVFSRUhEN3BlTExfQ2IzMXBJaWlUWS1zT2gwVU1SOGhzTjd5bG02UUhjd2djSFFnSE94aGsy?oc=5",
+   "source": "Law.com",
+   "source_id": "gn-tprm",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-14T17:01+00:00",
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 11.2,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "50d48fc81aea",
+   "title": "Tech firms risk regulatory action if AI products violate FS rules, warns UK’s FCA",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/artificial-intelligence/tech-firms-risk-regulatory-action-if-ai-products-violate-fs-rules-warns-uks-fca/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-15T00:39+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "enforcement"
+   ],
+   "score": 9.64,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "55db6eea33e0",
+   "title": "Vitol bribery scheme middleman avoids prison",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/just-anti-corruption/article/vitol-bribery-scheme-middleman-avoids-prison",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-14T21:04+00:00",
+   "topic": "anti_bribery",
+   "tags": [
+    "anti_bribery"
+   ],
+   "score": 9.6,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "4391ea54e162",
+   "title": "Agentic AI gains ground in Hong Kong finance as GenAI use hits 90%, report says",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/artificial-intelligence/agentic-ai-gains-ground-in-hong-kong-finance-as-genai-use-hits-90-report-says/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-11T15:44+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "8d4aa7a90a6f",
+   "title": "Preparing For Illinois Employment Law Changes In 2027",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3ZLZ1oyUWtDVnVUX1ltcDl6ZW5KOERQRERndFBBdVY5MjFPUzBPMHFVdHB6THNwR040eTRYZ2ZzS2VWZUpnbG0wYkpJaVpINlVZejdZRVZZY0hMX0NfT3RSUlp5cVpRMkxvemJvTFZYdFlzUEZ0R0IxM3lNOVVNV0o0RWRvQkhYWnBjWlozZ0VHbHJSSDIybdIBVkFVX3lxTE91Y2tGNEExYlBOVHJPSFVIMWZjQjJ6WVZUaGNxQ1gzbUtXS3ZPQjJPaHgyZXo3Z2RTSFdYN0tPSUQ0bGlTeEVGMVhPUHlGVTlMOUhFbThB?oc=5",
+   "source": "Law360",
+   "source_id": "gn-employ",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-14T23:16+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
