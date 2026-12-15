@@ -18883,5 +18883,24 @@
     "title": "Parliament Hill monument Ottawa Canada.jpg"
    }
   }
- ]
+ ],
+ "v2|federal courthouse newark new jersey": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Buildings.GovernmentCenter.Newark.jpg/1280px-Buildings.GovernmentCenter.Newark.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Djflem",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Buildings.GovernmentCenter.Newark.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Buildings.GovernmentCenter.Newark.jpg"
+   }
+  }
+ ],
+ "v2|new orleans skyline": [],
+ "v2|europol headquarters the hague": [],
+ "v2|biological research laboratory": [],
+ "v2|los angeles federal courthouse": []
 }
