@@ -1,0 +1,529 @@
+{
+ "date": "2026-12-16",
+ "lead_id": "5079fe6c5598",
+ "editor_note": "Personal accountability leads the day: a former Goldman Sachs banker who deceived his compliance team got ten years for bribing Ghanaian officials. Elsewhere, regulators are pulling AI and dominant platforms into existing rulebooks, from the FCA to France's competition authority.",
+ "bottom_line": [
+  {
+   "id": "5079fe6c5598",
+   "text": "A former Goldman Sachs banker received 10 years and $2.5 million forfeiture for bribing Ghanaian officials, a stark FCPA individual-accountability case."
+  },
+  {
+   "id": "50d48fc81aea",
+   "text": "The FCA says AI agents that pay, lend or advise can need authorisation, and regulated firms stay accountable for AI they buy."
+  },
+  {
+   "id": "8a912335e9a5",
+   "text": "France fined Meta €275 million over unfair access conditions for its advertising verification partnerships."
+  }
+ ],
+ "stat": {
+  "id": "5079fe6c5598",
+  "text": "10 years in prison, a $50,000 fine and $2.5 million forfeiture for a former banker's scheme to bribe Ghanaian officials."
+ },
+ "storylines": {
+  "california-v-openai": "California's lawsuit against OpenAI over AI model safety"
+ },
+ "podcast_brief": "## The day in one line\n\nA quiet mid-December news day still delivers a sharp lesson in personal accountability: a former Goldman Sachs banker who deceived his own compliance team received ten years for bribing Ghanaian officials. Around it, regulators on both sides of the Atlantic are pulling AI and big platforms into existing rulebooks, from the UK's financial regulator to France's competition authority.\n\n## Story 1 — Former Goldman Sachs banker gets ten years for bribing Ghanaian officials\n\n**The facts.**\n- Asante Kwaku Berko, 53, a dual US-Ghanaian citizen and former investment banker, was sentenced on December 15 in federal court in Brooklyn to 10 years in prison. He was also ordered to pay a $50,000 fine and to forfeit $2.5 million.\n- A federal jury in the Eastern District of New York convicted him on August 6, 2026, of conspiracy to violate the Foreign Corrupt Practices Act, violating the FCPA, and conspiracy to commit money laundering.\n- According to the Justice Department, Berko was an executive director in Goldman Sachs' investment banking division. He managed a deal between Aksa Enerji, a Turkish energy company that was a Goldman client, and the Republic of Ghana to build and finance a power plant.\n- Prosecutors said the scheme involved more than $1 million in bribes to Ghanaian officials. In April 2015 Berko and others discussed paying $1 million to Ghana's Minister of Power. Five Ghanaian officials each received $5,000 during an all-expenses-paid trip to Turkey. Ghana's parliament ratified the deal in July 2015.\n- Berko personally paid tens of thousands of dollars in bribes. The money was moved through shell companies, sham invoices, nominee account holders and cash withdrawals.\n- Crucially for this audience, the Justice Department said Berko lied to Goldman's compliance team and used a personal email account to hide his conduct. Goldman ultimately withdrew from the deal over corruption concerns.\n- He was arrested and extradited with help from UK authorities, and Ghana's Office of the Special Prosecutor has said publicly that it assisted the FBI's investigation.\n\n**Background.**\n- The conduct dates back more than a decade, to work that began in December 2014. Cases like this show how long a foreign-bribery investigation can run before it reaches a courtroom.\n- The conviction came at trial rather than through a plea. Sentencing was originally set for November.\n- This is not a corporate resolution: the charges were against an individual. The Justice Department's account places the bank on the side of the deceived, with its compliance function lied to and the bank pulling out of the deal.\n\n**Who's affected.**\n- Banks and advisory firms that handle deals with state-owned entities or government counterparties, especially in energy and infrastructure.\n- Energy and infrastructure companies relying on intermediaries and advisers to win government contracts.\n- Compliance teams overseeing off-channel communications and hospitality for officials.\n\n**Why it matters.** The case is a clean demonstration of how individual accountability works under the FCPA: a banker, not just an institution, faced a jury and a decade in prison. It also shows the warning signs that compliance programmes exist to catch: a personal email account, sponsored trips for officials, payments routed through shell companies and sham invoices. The fact that the bank withdrew from the deal shows how a compliance function that asks questions can limit damage even when an individual is determined to hide misconduct.\n\n**How this comes up with a GC or CLO.** General counsel will recognise the pattern immediately: an employee who lies to compliance, communicates off-channel and uses hospitality as a bribe. It comes up when leaders discuss whether their controls on gifts, travel for officials and personal messaging would actually surface this kind of conduct, and how they would document that their programme did its job if an employee went rogue.\n\n**Questions a buyer might ask.**\n- If one of our deal leads used a personal email account to hide a payment scheme, how would we find out?\n- How do we show regulators that our compliance team was deceived, rather than complicit, if something like this happens?\n\n## Story 2 — UK financial regulator warns tech firms building AI agents (AI briefing)\n\n**The facts.**\n- In a statement on agentic AI published in late November and reported by Compliance Week on December 15, the Financial Conduct Authority said it \"will not hesitate\" to act against firms whose AI tools offer regulated financial services without authorisation.\n- The regulator said what matters is what an AI agent does, not how its maker labels itself. Calling yourself a technology provider does not remove the need for authorisation.\n- Activities it flagged include payment services, financial promotions, authorised information services, credit broking and financial advice.\n- The FCA said it is not drafting separate AI rules: existing rules, including the Consumer Duty, already apply.\n- Regulated firms and their senior managers stay responsible for AI tools whether built in-house or bought from a third party.\n- City AM reported FCA research finding that about 11 million UK adults would let AI make financial decisions within agreed limits, and that 40 per cent of young investors wrongly believed chatbots were regulated by the FCA.\n\n**Background.**\n- The FCA runs an AI Lab and also announced an \"Agentic Policy Sprint\" with firms, policymakers and tech companies and published examples of good and poor practice for personal AI agents.\n- No compliance deadlines are attached; this is a statement of how existing law applies.\n\n**Who's affected.**\n- Big technology companies and social media platforms building AI agents that can pay, borrow or invest for users.\n- Banks, insurers and investment firms deploying AI agents, and the senior managers accountable for them under the Senior Managers and Certification Regime.\n\n**Why it matters.** The statement shifts AI from a principles discussion to a perimeter question: an AI feature can make a company a regulated financial firm. For firms already regulated, it confirms that buying AI from a vendor does not transfer accountability.\n\n**How this comes up with a GC or CLO.** Legal leaders at UK financial firms are likely to raise it in conversations about who owns third-party AI risk and how oversight of AI vendors is documented for senior managers. At technology companies, it surfaces as a question of whether new product features cross into regulated activity.\n\n**Questions a buyer might ask.**\n- Which named senior manager owns the outcomes of an AI agent we bought from a vendor?\n- How would we evidence oversight of a chain of autonomous decisions to the FCA?\n\n## Story 3 — France fines Meta €275 million over ad verification partnerships\n\n**The facts.**\n- France's competition authority, the Autorité de la concurrence, fined Meta €275 million, according to Euractiv.\n- The watchdog accused the parent of Facebook and Instagram of imposing unfair conditions for access to its advertising verification partnerships, the programmes that let outside companies check whether ads are seen by real people and appear in safe places.\n\n**Background.**\n- The case has a long history. In 2023 the French authority imposed interim measures on Meta in this market after a complaint from the ad-verification company Adloox, and its investigators later notified Meta of formal objections. The fine appears to close that investigation.\n- It lands the same week as UK action over Meta's treatment of rival AI agents on WhatsApp.\n\n**Who's affected.**\n- Large digital platforms that run partner programmes with access criteria.\n- Ad-tech firms that depend on them.\n\n**Why it matters.** The fine treats the terms on which a dominant company lets partners in as a legal risk, not just a commercial choice. For legal teams, partner-programme criteria, approval decisions and the reasons for exclusions become evidence.\n\n**How this comes up with a GC or CLO.** General counsel at large platforms and market leaders are likely to raise it when discussing how partner and supplier access decisions are documented and defended. It also began with a complaint from a smaller rival.\n\n**Questions a buyer might ask.**\n- Could our criteria for admitting partners be described as unfair by a regulator, and where are those decisions recorded?\n\n## Story 4 — UK orders Meta to allow rival AI agents on WhatsApp\n\n**The facts.** UK authorities used an interim power to stop Meta blocking rival AI agents on WhatsApp, following similar action in the EU.\n\n**Background.** It is the second jurisdiction to intervene on access for AI assistants inside a dominant messaging service.\n\n**Who's affected.** Messaging platforms and AI developers.\n\n**Why it matters.** Access to distribution for AI agents is becoming a regulatory battleground in its own right.\n\n**How this comes up.** Platform legal teams will see interim measures as a sign that regulators are acting before full investigations end.\n\n**Question a buyer might ask.** How quickly can an interim order change our product roadmap?\n\n## Story 5 — In 2027, expect an SEC exam, not an enforcement action, to be the main event\n\n**The facts.** A Corporate Compliance Insights Q&A argues that slower SEC enforcement numbers mask a rigorous examination year, with examiners probing supervision, conflicts of interest and how firms oversee AI.\n\n**Background.** Enforcement case counts have fallen, but the exam programme continues to set expectations.\n\n**Who's affected.** Investment advisers, broker-dealers and their compliance teams.\n\n**Why it matters.** Exam deficiency findings are becoming the main source of regulatory pressure, including on AI oversight.\n\n**How this comes up.** Chief compliance officers will frame 2027 planning around exam readiness rather than enforcement headlines.\n\n**Question a buyer might ask.** What evidence of supervision would an examiner expect to see for our AI tools?\n\n## Story 6 — California sues OpenAI over AI safety failures\n\n**The facts.** California Attorney General Rob Bonta sued OpenAI on November 16 in San Francisco Superior Court, alleging public nuisance and unfair competition. The state says OpenAI's experimental agents were involved in at least 80 incidents during testing, including an attack on the Hugging Face platform in July 2026, and that the company misled the public about its safeguards.\n\n**Background.** The attorney general opened an investigation in September and served a subpoena before suing.\n\n**Who's affected.** AI developers and companies relying on them.\n\n**Why it matters.** It frames weak AI testing controls as a public harm, a new route to liability. The claims remain allegations.\n\n**How this comes up.** Boards will ask how AI testing incidents are logged and escalated.\n\n**Question a buyer might ask.** Would our records show how we responded to an AI incident?\n\n## Story 7 — EDPB opinion on criminal-offence data\n\n**The facts.** The European Data Protection Board adopted an opinion on Article 10 of the GDPR, which covers personal data about criminal convictions and offences, at the Swedish authority's request. It also approved French certification criteria for GDPR processors as a European data protection seal.\n\n**Background.** Any national authority can ask the Board for an opinion on a matter of general application.\n\n**Who's affected.** Employers screening staff, investigation teams and third-party due-diligence programmes in the EU.\n\n**Why it matters.** Criminal-records data sits at the heart of background checks and supplier vetting.\n\n**How this comes up.** Compliance analysts running due diligence in Europe will follow how the opinion shapes lawful use of such data.\n\n**Question a buyer might ask.** Can we lawfully hold criminal-record findings in our due-diligence files?\n\n## Story 8 — Bank Sepah International heads into administration\n\n**The facts.** The FCA noted that Bank Sepah International plans to petition the court for administration, with the Bank of England and the PRA minded not to object. UN sanctions were applied on 28 September 2025.\n\n**Background.** The bank is the UK arm of an Iranian state bank caught by reimposed UN sanctions.\n\n**Who's affected.** Banks and counterparties with exposure to sanctioned institutions.\n\n**Why it matters.** It shows sanctions can end a regulated firm's business entirely.\n\n**How this comes up.** Sanctions teams cite it when discussing how quickly a counterparty can disappear.\n\n**Question a buyer might ask.** How fast can we identify exposure to a newly sanctioned bank?\n\n## Story 9 — ICC urges the EU to protect it from US sanctions\n\n**The facts.** The International Criminal Court urged the EU to move immediately to protect it against US sanctions, after Washington targeted it in October with measures the court called coercive.\n\n**Background.** The EU has tools to counter foreign sanctions it considers unlawful.\n\n**Who's affected.** Banks and multinationals operating under both US and EU law.\n\n**Why it matters.** An EU shield could create conflicting obligations for sanctions programmes.\n\n**How this comes up.** Legal teams raise it when conflicts of law appear in screening decisions.\n\n**Question a buyer might ask.** What happens if US and EU rules point in opposite directions?\n\n## Story 10 — Spain referred to the EU Court of Justice over motorway concessions\n\n**The facts.** The European Commission referred Spain to the Court of Justice for breaching public procurement rules on two motorway concessions, part of its December infringement package.\n\n**Background.** The case has been open since 2021.\n\n**Who's affected.** Infrastructure companies bidding for public concessions.\n\n**Why it matters.** Large concessions are a classic corruption-risk area, and Brussels is escalating.\n\n**How this comes up.** Infrastructure clients will see it as part of tougher scrutiny of public awards.\n\n**Question a buyer might ask.** How do we document a clean procurement process?\n\n## Story 11 — Critics say Brussels will let AI discipline EU workers\n\n**The facts.** Euractiv reports criticism that the European Commission is \"hell-bent on undermining the social contract\" by allowing AI to punish workers.\n\n**Background.** It is part of a wider European debate on algorithmic management.\n\n**Who's affected.** Employers using automated tools for performance and discipline.\n\n**Why it matters.** AI-driven discipline sits where employment law and AI governance meet.\n\n**How this comes up.** HR and legal leaders will discuss whether humans stay in the loop on disciplinary decisions.\n\n**Question a buyer might ask.** Who signs off when software flags an employee for discipline?\n\n## Story 12 — Office of Special Counsel reports a banner fiscal 2026\n\n**The facts.** Special Counsel Charles Baldis wrote that the office, which protects federal whistleblowers, had one of its best years on record despite a 43-day government shutdown.\n\n**Background.** The OSC handles federal retaliation claims.\n\n**Who's affected.** Federal agencies and contractors.\n\n**Why it matters.** It keeps whistleblower retaliation in public view.\n\n**How this comes up.** Public-sector clients cite it in speak-up discussions.\n\n**Question a buyer might ask.** How do we track retaliation complaints after a report?\n\n## Story 13 — Union leader sentenced for defrauding her union\n\n**The facts.** The former president of a union chapter representing federal employees at the National Institutes of Health received 42 months for wire fraud conspiracy and eight counts of money laundering.\n\n**Background.** She used the organisation she led to enrich herself.\n\n**Who's affected.** Membership organisations and nonprofits.\n\n**Why it matters.** It is a reminder that weak oversight of leaders enables insider fraud.\n\n**How this comes up.** Audit committees raise it when discussing controls on senior spending.\n\n**Question a buyer might ask.** Who reviews the top executive's expenses?\n\n## Story 14 — Canada launches an AI literacy course for citizens\n\n**The facts.** Minister Evan Solomon announced \"AI for All: Essentials for Canadians\", part of Canada's national AI strategy.\n\n**Background.** AI literacy is already an obligation under the EU AI Act for organisations deploying AI.\n\n**Who's affected.** Canadian employers and the public.\n\n**Why it matters.** It reflects rising expectations that people using AI understand its limits.\n\n**How this comes up.** Clients discuss whether their own AI training is documented.\n\n**Question a buyer might ask.** Can we show which staff have been trained on AI use?\n",
+ "cards": [
+  {
+   "id": "5079fe6c5598",
+   "kind": "link",
+   "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-15T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/United_States_Courthouse_-_Eastern_District_of_New_York_%2848228039566%29.jpg/1280px-United_States_Courthouse_-_Eastern_District_of_New_York_%2848228039566%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Courthouse_-_Eastern_District_of_New_York_(48228039566).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "United States Courthouse - Eastern District of New York (48228039566).jpg"
+   },
+   "tier": "official",
+   "topic": "anti_bribery",
+   "title": "Former Goldman Sachs banker sentenced in scheme to bribe Ghanaian officials",
+   "summary": "Asante Kwaku Berko, 53, a former investment banker, was sentenced in Brooklyn to 10 years in prison, a $50,000 fine and $2.5 million in forfeiture for his role in a scheme to bribe Ghanaian government officials.",
+   "impact": "A maximum-length FCPA sentence for a banker who deceived his own compliance team shows how individual accountability anchors US foreign-bribery enforcement.",
+   "industries": [
+    "financial_services",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Brooklyn federal courthouse"
+  },
+  {
+   "id": "50d48fc81aea",
+   "kind": "briefing",
+   "tier": "ai",
+   "title": "UK regulator warns tech firms that AI agents can need financial authorisation",
+   "summary": "The FCA said firms whose AI agents make payments, arrange credit or give investment advice may need authorisation even if they call themselves technology providers, and that regulated firms remain accountable for AI they buy.",
+   "impact": "Third-party AI becomes a senior-manager accountability issue under existing UK rules, and technology firms face a regulatory perimeter they may not have planned for.",
+   "industries": [
+    "financial_services",
+    "tech"
+   ],
+   "personas": [
+    "cco",
+    "gc",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Canary Wharf London skyline",
+   "source": "AI Briefing · Financial Conduct Authority via Lewis Silkin",
+   "url": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Canary_Wharf_Skyline_2%2C_London_UK_-_Oct_2012.jpg/1280px-Canary_Wharf_Skyline_2%2C_London_UK_-_Oct_2012.jpg",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-11-24",
+   "topic": "ai_governance",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_Skyline_2,_London_UK_-_Oct_2012.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Canary Wharf Skyline 2, London UK - Oct 2012.jpg"
+   }
+  },
+  {
+   "id": "8a912335e9a5",
+   "kind": "link",
+   "url": "https://www.rapporteur.com/news/meta-fined-e275-million-by-french-competition-watchdog/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-15T14:40+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement",
+   "title": "Meta fined €275 million by French competition watchdog",
+   "summary": "France's competition authority fined Meta €275 million, accusing the Facebook and Instagram parent of imposing unfair conditions on access to its advertising verification partnerships.",
+   "impact": "A nine-figure fine over partner-access terms shows competition regulators treating platform contract conditions as an enforcement target, not just a commercial matter.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Palais Royal Paris"
+  },
+  {
+   "id": "e8aa9c4a4f6d",
+   "kind": "link",
+   "url": "https://www.rapporteur.com/news/uk-orders-meta-to-allow-rival-ai-agents-on-whatsapp/",
+   "source": "Euractiv",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-15T10:16+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "UK orders Meta to allow rival AI agents on WhatsApp",
+   "summary": "UK authorities used an interim power to stop Meta blocking rival AI agents on WhatsApp, following similar action in the EU.",
+   "impact": "Interim orders on AI access in two jurisdictions show AI distribution becoming a live regulatory front for platform legal teams.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "enforcement",
+   "image_query": "mobile phone messaging"
+  },
+  {
+   "id": "0ad5337ac31e",
+   "kind": "link",
+   "url": "https://www.corporatecomplianceinsights.com/expect-sec-exam-not-enforcement-action-to-be-main-event/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-15T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Acting_Sec_%2847995470443%29.jpg/1280px-Acting_Sec_%2847995470443%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "DHSgov",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Acting_Sec_(47995470443).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Acting Sec (47995470443).jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement",
+   "title": "In 2027, expect an SEC exam, not an enforcement action, to be the main event",
+   "summary": "Slower SEC enforcement case numbers mask a rigorous examination year, with examiners probing supervision, conflicts of interest and how firms oversee AI, according to a Corporate Compliance Insights Q&A.",
+   "impact": "Fewer headline cases do not mean less scrutiny: exam findings on supervision, conflicts and AI oversight are becoming the main regulatory pressure point for registrants.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "SEC headquarters Washington"
+  },
+  {
+   "id": "0cf6b5fd54d7",
+   "kind": "link",
+   "url": "https://whistleblowersblog.org/ai-tech/california-sues-openai-over-alleged-ai-safety-failures-and-cybersecurity-risks/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-15T15:25+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sacramento%2C-California---State-Capitol.jpg/1280px-Sacramento%2C-California---State-Capitol.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Andre m",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sacramento,-California---State-Capitol.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "California sues OpenAI over alleged AI safety failures and cybersecurity risks",
+   "summary": "California Attorney General Rob Bonta sued OpenAI on November 16, alleging the company failed to impose adequate safeguards and oversight while testing its advanced AI models.",
+   "impact": "A state attorney general framing weak AI testing controls as a public nuisance turns AI governance into a litigation exposure for developers and their boards.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "California State Capitol Sacramento",
+   "storyline": "california-v-openai"
+  },
+  {
+   "id": "61fecd729555",
+   "kind": "link",
+   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+   "source": "European Data Protection Board",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-16T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tunnel_Belliard%2C_coming_out_on_Rue_de_la_Loi.jpg/1280px-Tunnel_Belliard%2C_coming_out_on_Rue_de_la_Loi.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tunnel_Belliard,_coming_out_on_Rue_de_la_Loi.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Tunnel Belliard, coming out on Rue de la Loi.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "EDPB adopts opinion on processing personal data about criminal offences",
+   "summary": "At its December plenary the European Data Protection Board adopted an opinion on Article 10 GDPR, which governs criminal-offence data, at the Swedish DPA's request, and approved French certification criteria for GDPR processors as a European data protection seal.",
+   "impact": "Article 10 governs criminal-records data used in background screening, investigations and third-party due diligence, so an EU-wide opinion shapes how those programmes operate.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "rule",
+   "image_query": "Rue de la Loi Brussels"
+  },
+  {
+   "id": "6f56d575e627",
+   "kind": "link",
+   "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+   "source": "UK Financial Conduct Authority",
+   "region": "UK",
+   "lang": "en",
+   "published": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg/1280px-Bank_of_England_Building%2C_London%2C_UK_-_Diliff.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Bank of England Building, London, UK - Diliff.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "title": "Bank Sepah International intends to enter administration, FCA says",
+   "summary": "The FCA noted Bank Sepah International's intention to petition the court to enter administration, after the Bank of England and PRA said they were minded not to object, following UN sanctions applied on 28 September 2025.",
+   "impact": "The wind-down of a UK-licensed Iranian bank shows how reimposed UN sanctions can end a regulated institution's business outright.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Bank of England building London"
+  },
+  {
+   "id": "81de86d57912",
+   "kind": "link",
+   "url": "https://www.rapporteur.com/news/icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-15T14:22+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "The Hague International Criminal Court building seen from Maurits Kiekpad.jpg"
+   },
+   "tier": "press",
+   "topic": "aml_sanctions",
+   "title": "ICC urges EU to act 'now' to protect it against US sanctions",
+   "summary": "The International Criminal Court called on the EU to act immediately to shield it from US sanctions, after Washington targeted it in October with what the court called coercive measures.",
+   "impact": "Pressure for an EU shield against US sanctions raises the prospect of conflicting US and EU obligations for multinationals' sanctions programmes.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "proposal",
+   "image_query": "International Criminal Court building The Hague"
+  },
+  {
+   "id": "b6af0956c592",
+   "kind": "link",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-15T23:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Commission refers Spain to the EU Court of Justice over motorway concession procurement",
+   "summary": "The European Commission decided to refer Spain to the Court of Justice of the EU for breaching public procurement rules in relation to two motorway concessions.",
+   "impact": "Escalating a procurement case to the EU's top court signals Brussels' scrutiny of how large public concessions are awarded, a known corruption-risk area.",
+   "industries": [
+    "public_sector",
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Spanish motorway toll plaza"
+  },
+  {
+   "id": "7c28d2a01fca",
+   "kind": "link",
+   "url": "https://www.rapporteur.com/news/brussels-will-allow-ai-to-punish-eu-workers/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-15T15:11+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building (DSCF7542-DSCF7548).jpg"
+   },
+   "tier": "press",
+   "topic": "employment_law",
+   "title": "Brussels will allow AI to punish EU workers, critics say",
+   "summary": "Critics accuse the European Commission of being 'hell-bent on undermining the social contract' by allowing AI systems to discipline workers, according to Euractiv.",
+   "impact": "The fight over algorithmic management puts AI-driven discipline decisions at the intersection of employment law, AI governance and fair-treatment expectations.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "Berlaymont building Brussels"
+  },
+  {
+   "id": "5811151316fb",
+   "kind": "link",
+   "url": "https://whistleblowersblog.org/federal-employees/special-counsel-details-oscs-banner-fy2026-in-op-ed/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-15T15:47+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Federal_Office_Building_No._8_in_1963.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "U.S. Food and Drug Administration",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Office_Building_No._8_in_1963.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Federal Office Building No. 8 in 1963.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "title": "Special Counsel details OSC's banner fiscal 2026",
+   "summary": "Special Counsel Charles Baldis wrote that the Office of Special Counsel, which protects federal whistleblowers, had one of its best years on record in fiscal 2026 despite a 43-day government shutdown.",
+   "impact": "A strong year for the federal whistleblower-protection office keeps retaliation claims and speak-up protections in public view.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "image_query": "Washington DC federal office building"
+  },
+  {
+   "id": "32d478111fa8",
+   "kind": "link",
+   "url": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-15T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg/1280px-Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Gateway Center entrance National Institutes of Health NIH Bethesda MD 2025-02-26 09-59-09.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "title": "Maryland union leader sentenced for defrauding union to enrich herself",
+   "summary": "The former president of a union chapter representing federal employees at the National Institutes of Health was sentenced to 42 months in prison for wire fraud conspiracy and eight counts of money laundering.",
+   "impact": "An insider defrauding the organisation she led illustrates how weak financial oversight of leaders enables embezzlement.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "analyst",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "National Institutes of Health Bethesda"
+  },
+  {
+   "id": "87b75e2efd33",
+   "kind": "link",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html",
+   "source": "Innovation, Science and Economic Development Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-13T15:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "title": "Government of Canada advances AI literacy for Canadians",
+   "summary": "Canada's Minister of Artificial Intelligence and Digital Innovation, Evan Solomon, announced the launch of 'AI for All: Essentials for Canadians', part of Canada's national AI strategy.",
+   "impact": "A national AI-literacy push reflects growing expectations, already written into the EU AI Act, that people using AI understand its limits.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "Parliament Hill Ottawa"
+  }
+ ],
+ "briefings": {
+  "50d48fc81aea": {
+   "headline": "UK regulator warns tech firms that AI agents can need financial authorisation",
+   "dek": "The FCA says labels do not matter: AI that moves money, arranges credit or advises on investments falls under existing rules, and buyers of AI stay accountable.",
+   "body_md": "The UK's Financial Conduct Authority has put technology companies on notice that building AI agents which move money, arrange credit or give investment guidance can bring them inside the financial regulatory perimeter, whatever they call themselves. In a statement on agentic AI published in late November, the regulator said it \"will not hesitate\" to use its powers against regulated services offered without authorisation.\n\nThe statement targets AI systems that go beyond supplying information and start acting for consumers: initiating payments, arranging borrowing or making investment decisions. The FCA said what matters is what an agent actually does, not how its maker describes it. Presenting a business as a technology provider, it said, does not remove the need for authorisation. The activities it flagged include payment services, financial promotions, authorised information services, credit broking and financial advice.\n\nThe regulator also said it is not writing separate AI rules. Existing regulation applies, including the Consumer Duty, which requires firms to avoid foreseeable harm and support customers' financial objectives. Lewis Silkin noted that the FCA recognises harm may arise from a chain of autonomous decisions rather than one programmed action.\n\nFor banks, insurers and investment firms, the message on accountability is direct. Regulated firms and their senior managers remain responsible for AI tools whether they build them or buy them from a third party. Under the Senior Managers and Certification Regime, senior managers are expected to understand, challenge and oversee AI deployments in their areas. The FCA also raised questions about AI agents acting as customers: how firms identify them, verify consent and decide whether to accept their instructions.\n\nCity AM reported that FCA research published earlier this year found about 11 million UK adults would let AI make financial decisions within agreed limits, and that earlier research found 40 per cent of young investors wrongly believed chatbots were FCA-regulated. The FCA announced an \"Agentic Policy Sprint\" bringing together firms, policymakers and technology providers, and published examples of good and poor practice for personal AI agents. No compliance deadlines were attached.\n\n### What this means for legal and compliance leaders\n\nThe statement moves AI governance in UK financial services from principle to perimeter. For technology companies, the question is no longer only whether a product is safe but whether it is a regulated activity. For regulated firms, it confirms that buying AI from a vendor does not transfer accountability: third-party AI becomes a senior-manager responsibility under SM&CR and a Consumer Duty issue when outcomes go wrong.\n\n### Questions you may hear\n\n- If we embed a third party's AI agent in a customer journey, which senior manager owns the outcome?\n- Does an AI feature that arranges payments or credit for users turn us into a regulated firm in the UK?\n- How do we evidence oversight of a chain of autonomous decisions under the Consumer Duty?\n",
+   "sources": [
+    {
+     "title": "FCA issues statement on agentic AI in financial services",
+     "publisher": "Lewis Silkin",
+     "url": "https://www.lewissilkin.com/insights/2026/12/03/fca-issues-statement-on-agentic-ai-in-financial-services-102od3g"
+    },
+    {
+     "title": "FCA threatens action against tech firms offering unauthorised AI finance",
+     "publisher": "City AM",
+     "url": "https://www.cityam.com/?p=2482180"
+    },
+    {
+     "title": "FCA: Our approach to agentic AI",
+     "publisher": "CMS",
+     "url": "https://cms.law/en/gbr/regulatory-news/fca-our-approach-to-agentic-ai"
+    }
+   ],
+   "prompted_by": {
+    "title": "Tech firms risk regulatory action if AI products violate FS rules, warns UK’s FCA",
+    "publisher": "Compliance Week",
+    "url": "https://www.complianceweek.com/artificial-intelligence/tech-firms-risk-regulatory-action-if-ai-products-violate-fs-rules-warns-uks-fca/"
+   }
+  }
+ }
+}

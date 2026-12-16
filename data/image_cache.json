@@ -18902,5 +18902,209 @@
  "v2|new orleans skyline": [],
  "v2|europol headquarters the hague": [],
  "v2|biological research laboratory": [],
- "v2|los angeles federal courthouse": []
+ "v2|los angeles federal courthouse": [],
+ "v2|palais royal paris": [],
+ "v2|mobile phone messaging": [],
+ "v2|rue de la loi brussels": [
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tunnel_Belliard%2C_coming_out_on_Rue_de_la_Loi.jpg/1280px-Tunnel_Belliard%2C_coming_out_on_Rue_de_la_Loi.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Trougnouf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tunnel_Belliard,_coming_out_on_Rue_de_la_Loi.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Tunnel Belliard, coming out on Rue de la Loi.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg/1280px-Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_la_Loi,_European_Quarter_in_Brussels_during_civil_twilight_(DSCF6957).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Rue de la Loi, European Quarter in Brussels during civil twilight (DSCF6957).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rue_de_la_Loi_65_Wetstraat_Brussels_2012-04.JPG/1280px-Rue_de_la_Loi_65_Wetstraat_Brussels_2012-04.JPG",
+   "credit": {
+    "kind": "commons",
+    "author": "Zinneke",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_la_Loi_65_Wetstraat_Brussels_2012-04.JPG",
+    "provider": "Wikimedia Commons",
+    "title": "Rue de la Loi 65 Wetstraat Brussels 2012-04.JPG"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Cycling_in_Brussels%2C_Rue_De_La_Loi_%288026747521%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "European Cyclists' Federation",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cycling_in_Brussels,_Rue_De_La_Loi_(8026747521).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Cycling in Brussels, Rue De La Loi (8026747521).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Rue_de_la_Loi%2C_Brussels_-_panoramio.jpg/1280px-Rue_de_la_Loi%2C_Brussels_-_panoramio.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Aulo Aasmaa",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_la_Loi,_Brussels_-_panoramio.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Rue de la Loi, Brussels - panoramio.jpg"
+   }
+  }
+ ],
+ "v2|international criminal court building the hague": [
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "The Hague International Criminal Court building seen from Maurits Kiekpad.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/International_Criminal_Court_building_%282019%29_in_The_Hague_04.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_04.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "OSeveno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_04.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "International Criminal Court building (2019) in The Hague 04.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/International_Criminal_Court_building_%282019%29_in_The_Hague_02.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_02.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "OSeveno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_02.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "International Criminal Court building (2019) in The Hague 02.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/International_Criminal_Court_building_%282019%29_in_The_Hague_03.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_03.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "OSeveno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_03.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "International Criminal Court building (2019) in The Hague 03.jpg"
+   }
+  },
+  {
+   "score": 5,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "OSeveno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "International Criminal Court building (2019) in The Hague 01.jpg"
+   }
+  }
+ ],
+ "v2|spanish motorway toll plaza": [],
+ "v2|national institutes of health bethesda": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg/1280px-Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gateway_Center_entrance_National_Institutes_of_Health_NIH_Bethesda_MD_2025-02-26_09-59-09.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Gateway Center entrance National Institutes of Health NIH Bethesda MD 2025-02-26 09-59-09.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/IN_FRONT_OF_NATIONAL_INSTITUTES_OF_HEALTH%2C_BETHESDA_MARYLAND_-_NARA_-_546609.jpg/1280px-IN_FRONT_OF_NATIONAL_INSTITUTES_OF_HEALTH%2C_BETHESDA_MARYLAND_-_NARA_-_546609.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Yoichi Okamoto",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IN_FRONT_OF_NATIONAL_INSTITUTES_OF_HEALTH,_BETHESDA_MARYLAND_-_NARA_-_546609.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "IN FRONT OF NATIONAL INSTITUTES OF HEALTH, BETHESDA MARYLAND - NARA - 546609.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/NIH_Clinical_Research_Center_aerial.jpg/1280px-NIH_Clinical_Research_Center_aerial.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "NIH",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NIH_Clinical_Research_Center_aerial.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "NIH Clinical Research Center aerial.jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aerial_View_of_the_National_Institutes_of_Health_%2830331376672%29.jpg/1280px-Aerial_View_of_the_National_Institutes_of_Health_%2830331376672%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "NIH History Office from Bethesda",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_National_Institutes_of_Health_(30331376672).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Aerial View of the National Institutes of Health (30331376672).jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/National_Institutes_of_Health_Campus_%2829791758961%29.jpg/1280px-National_Institutes_of_Health_Campus_%2829791758961%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "NIH History Office from Bethesda",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:National_Institutes_of_Health_Campus_(29791758961).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "National Institutes of Health Campus (29791758961).jpg"
+   }
+  }
+ ]
 }
