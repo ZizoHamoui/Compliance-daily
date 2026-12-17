@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-17",
+ "lead_id": "82edf2ed8ef8",
+ "editor_note": "Enforcement moves from warning to action: the SFO opens a fraud probe at Evri, Brussels fines TikTok over addictive design, and France's AMF sanctions Crédit Lyonnais, while the EU widens Russia sanctions again.",
+ "bottom_line": [
+  {
+   "id": "82edf2ed8ef8",
+   "text": "The SFO is investigating alleged large-scale manipulation of parcel categorisation at courier Evri, a test of UK corporate fraud enforcement."
+  },
+  {
+   "id": "d53de3d02b39",
+   "text": "The Commission fined TikTok €1.91 billion under the Digital Services Act, targeting the app's design rather than its content."
+  },
+  {
+   "id": "a836feadd76d",
+   "text": "The EU adopted its 22nd Russia sanctions package, adding Russian ports and airports to its listings."
+  }
+ ],
+ "stat": {
+  "id": "d53de3d02b39",
+  "text": "€1.91 billion: the European Commission's fine on TikTok for breaching the Digital Services Act."
+ },
+ "podcast_brief": "## The day in one line\n\nToday's paper is about the moment an enforcement agency stops talking and starts acting. Britain's Serious Fraud Office has opened a fraud investigation at the parcel carrier Evri, Brussels has handed TikTok a €1.91 billion penalty over the design of its app, and France's markets regulator has fined a household-name bank. Around them sit a new EU sanctions package, a repeat-offender case at the SEC and fresh warnings that AI is speeding up data breaches.\n\n## Story 1 — SFO opens fraud investigation at courier company Evri\n\n**The facts.**\n- On 16 December 2026 the UK Serious Fraud Office published a notice headed \"Investigation into fraud at courier company Evri\".\n- According to the SFO's summary, individuals face allegations of manipulating how parcels were categorised, and on a large scale.\n- The SFO notice, as summarised in today's feed, does not set out the amounts involved, the period under investigation, or whether anyone has been arrested or charged. Those details are not confirmed in what we have.\n- Global Investigations Review, a specialist trade publication, ran the story under a headline calling it the SFO's first known investigation under the new failure to prevent fraud offence. The SFO's own short summary speaks about individuals, so how far the company itself is in scope is not yet clear from free sources.\n- Evri is one of the UK's largest parcel delivery businesses, handling deliveries for many online retailers.\n\n**Background.**\n- The failure to prevent fraud offence was created by the Economic Crime and Corporate Transparency Act 2023 and came into force on 1 September 2025.\n- It applies to large organisations. A company can be liable when an employee, agent or other \"associated person\" commits a specified fraud intended to benefit the company, even if senior management knew nothing about it.\n- The only defence is to show that the organisation had reasonable fraud prevention procedures in place. The Home Office published guidance describing what such procedures look like: top-level commitment, risk assessment, proportionate procedures, due diligence, communication and training, and monitoring and review.\n- The model copies the \"failure to prevent bribery\" offence in section 7 of the Bribery Act 2010, which led to most of the SFO's deferred prosecution agreements over the past decade.\n- The SFO has said for more than a year that it wanted an early case under the new offence, to show that the law has teeth. Its director has repeatedly told companies that self-reporting and cooperation will be taken into account.\n- Parcel categorisation matters because the size, weight and type of a parcel can decide the price charged, the route taken and the duties or fees owed. Systematically putting parcels in the wrong category can move money between the carrier, its customers and third parties.\n\n**What it does not change.**\n- An investigation is not a charge. No one has been convicted, and the SFO has not said that the company will be prosecuted.\n- The failure to prevent fraud offence does not apply to fraud committed before 1 September 2025.\n\n**Who's affected.**\n- Logistics, retail and e-commerce businesses, and any large organisation where pricing or billing depends on how staff or systems classify transactions.\n- Finance, internal audit and compliance teams responsible for fraud risk assessments under the new law.\n- Boards, who now face the question of whether their fraud prevention procedures would stand up as \"reasonable\" if tested.\n\n**Why it matters.** The failure to prevent fraud offence has been described as the biggest change to UK corporate criminal liability since the Bribery Act. Until now it has been a theoretical risk discussed in training sessions and policy updates. If this case is indeed the first investigation linked to the offence, it turns the reasonable procedures defence into something prosecutors will test against real evidence. The facts also show how ordinary operational processes, such as classifying parcels, can create fraud exposure far from the finance department.\n\n**How this comes up with a GC or CLO.** UK general counsel have spent the last eighteen months building fraud risk assessments and refreshing policies for the new offence. Many will read this story and ask whether their own work would survive the first real SFO inquiry. Compliance leaders at multinationals with UK operations are likely to raise it as evidence that the offence is now live.\n\n**Questions a buyer might ask.**\n- If the SFO looked at our fraud risk assessment tomorrow, would it show we had identified operational fraud risks, not just finance ones?\n- How would we show that staff concerns about manipulated data were heard and acted on?\n- What would self-reporting look like for us under the SFO's current approach?\n\n## Story 2 — Commission fines TikTok €1.91 billion for breaching the Digital Services Act\n\n**The facts.**\n- On 17 December 2026 the European Commission fined TikTok €1.91 billion for breaching the Digital Services Act, according to the Commission's daily news release.\n- Euractiv reports that the case concerns TikTok's addictive app design and calls it landmark enforcement that will also force the company to change how the platform works for EU users.\n- In preliminary findings published on 6 February 2026, the Commission said TikTok's design, including infinite scroll, autoplay, push notifications and a highly personalised recommender system, breached the law.\n- The Commission said at that stage that TikTok had not properly assessed how these features could harm users' physical and mental wellbeing, including minors and vulnerable adults. It said the company ignored signs of compulsive use, such as how often users open the app and minors using it late at night, and that its screen-time and parental tools did not seem effective.\n\n**Background.**\n- The Digital Services Act requires very large online platforms to assess and reduce systemic risks, including risks to minors and to mental health. Fines can reach 6% of a company's global annual turnover.\n- The Commission opened formal proceedings against TikTok in early 2024. This paper has tracked the case as a running storyline.\n- Earlier this week the Commission accepted commitments from AliExpress over illegal products, showing that the DSA can end either in fines or in binding commitments.\n\n**Who's affected.**\n- Social media, gaming, streaming and any consumer app whose business model relies on engagement.\n- Product, legal, privacy and trust-and-safety teams, who have to document risk assessments and design choices.\n\n**Why it matters.** This is one of the largest penalties under the DSA so far, and it targets product design rather than illegal content. It shows that regulators can treat engagement features as a compliance risk in their own right, and that a weak or box-ticking risk assessment can itself be the breach.\n\n**How this comes up with a GC or CLO.** Legal leaders at tech and consumer companies are likely to cite this case when product teams push back on risk reviews. It also shows that documented risk assessments are evidence that regulators will read closely.\n\n**Questions a buyer might ask.**\n- How do we show a regulator that our risk assessment looked at real usage data, not just policies?\n- Who signs off when a product feature creates a risk for minors?\n\n## Story 3 — French markets regulator fines Crédit Lyonnais €7 million and issues a reprimand\n\n**The facts.**\n- France's Autorité des marchés financiers (AMF) said on 17 December 2026 that its Enforcement Committee had fined Crédit Lyonnais (LCL) €7 million and issued a formal reprimand.\n- The sanction concerns failures in the bank's professional obligations when providing investment services. The decision, reference SAN-2026-10, is dated 14 December 2026.\n- Today's sources do not give the details of the failings, the period covered or the number of clients affected. Decisions of the Enforcement Committee can usually be appealed to France's Conseil d'État, and we do not know whether LCL will appeal.\n\n**Background.**\n- The AMF's Enforcement Committee is separate from its investigation teams and holds public hearings before ruling.\n- \"Professional obligations\" in investment services usually cover duties such as acting in clients' best interests, suitability and disclosure. Which specific rules applied here is not stated in today's material.\n- The AMF has been active this year against banks and asset managers, including over anti-money-laundering controls.\n\n**Who's affected.**\n- Retail banks and investment firms in France and across the EU that distribute investment products to retail clients.\n- Compliance and conduct teams in financial services.\n\n**Why it matters.** A fine combined with a public reprimand for a major retail bank puts its name on the record. It also shows that French regulators treat conduct failures at large institutions as serious.\n\n**How this comes up with a GC or CLO.** European financial-services compliance leaders are likely to read the full decision for the specific failings. It works as a reminder that conduct rules are enforced against the largest names, not just small firms.\n\n**Questions a buyer might ask.**\n- What control failures did the AMF identify, and do we have the same gaps?\n- How quickly could we produce evidence of suitability checks for a regulator?\n\n## Story 4 — SEC charges RTW Investments over repeat beneficial ownership reporting failures\n\n**The facts.** The SEC brought settled charges against registered investment adviser RTW Investments for failing to disclose large positions in Masimo Corporation that it acquired to influence a contested director election. The SEC describes these as repeat violations.\n**Background.** Beneficial ownership filings tell markets when an investor builds a stake to influence a company.\n**Who's affected.** Funds, activist investors and public-company boards.\n**Why it matters.** Disclosure duties tighten when control is at stake, and repeat failures are being charged.\n**How it comes up.** Corporate secretaries and GCs facing proxy fights will see it as a precedent.\n**Question.** How do we track ownership thresholds across all our funds?\n\n## Story 5 — EU adopts 22nd package of sanctions against Russia\n\n**The facts.** EU member states adopted a 22nd package of sanctions against Russia on 17 December 2026. The Commission's Q&A says it lists Russian ports and airports to further restrict the country's war economy.\n**Background.** The EU has added packages regularly since 2022, widening listings and anti-circumvention measures.\n**Who's affected.** Shipping, logistics, energy, trade finance and any firm with Russia-linked supply chains.\n**Why it matters.** Each package changes screening lists and third-party risk.\n**How it comes up.** Sanctions and trade-compliance teams will ask what changed.\n**Question.** Which counterparties or routes are touched by the new listings?\n\n## Story 6 — Audit committee oversight of AI risks\n\n**The facts.** Radical Compliance looks at recent SEC guidance on how companies manage AI used in financial reporting, and argues it is useful for compliance teams too.\n**Background.** Audit committees already oversee internal controls over financial reporting. AI tools now feed into that process.\n**Who's affected.** Audit committees, finance, internal audit and compliance.\n**Why it matters.** AI oversight is becoming a board-level control question, not just an IT one.\n**How it comes up.** CCOs may hear it from audit chairs asking who owns AI risk.\n**Question.** Where does AI touch our financial reporting, and who signs off on it?\n\n## Story 7 — Nevada man charged in $56 million Medicare wound care fraud\n\n**The facts.** A federal grand jury in Illinois indicted Dell John Navata, 54, of Las Vegas, over a $56 million scheme to bill Medicare for expensive amniotic wound allografts that were allegedly unnecessary or not provided.\n**Background.** Skin substitutes have been a growing focus for healthcare fraud enforcement.\n**Who's affected.** Providers, suppliers and payers in wound care.\n**Why it matters.** It shows how a single high-cost product line can attract eight-figure fraud claims.\n**How it comes up.** Healthcare compliance leaders track these cases to shape billing audits.\n**Question.** Are our high-cost products getting extra billing review?\n\n## Story 8 — Dutch privacy regulator: AI-assisted cyberattacks behind surge in data breaches\n\n**The facts.** The Dutch Data Protection Authority (Autoriteit Persoonsgegevens) says data breaches caused by cyberattacks are rising fast, and breach reports suggest attackers are using AI. Euractiv reports a warning of around 500 breaches a week, a day after VodafoneZiggo disclosed a hack affecting about 150,000 customers.\n**Background.** GDPR requires breach notification to regulators.\n**Who's affected.** Every organisation holding personal data in the EU.\n**Why it matters.** AI is making attacks faster and cheaper, raising breach volumes.\n**How it comes up.** Privacy officers will cite it in budget and incident-response talks.\n**Question.** Could we meet notification deadlines if breach volumes doubled?\n\n## Story 9 — Commission accepts AliExpress commitments on illegal products\n\n**The facts.** The European Commission accepted commitments from AliExpress to tackle illegal products on its platform. Euractiv notes the platform previously received the highest Digital Services Act fine to date.\n**Background.** The DSA can end investigations with binding commitments.\n**Who's affected.** Marketplaces, brands and sellers on them.\n**Why it matters.** Platforms are accountable for third-party sellers.\n**How it comes up.** Brand-protection and product-safety teams will follow it.\n**Question.** How do we vet third-party sellers on our own channels?\n\n## Story 10 — CBSA signs supply chain security arrangement with South Africa\n\n**The facts.** The Canada Border Services Agency signed a Mutual Recognition Arrangement with South Africa to strengthen supply chain security and ease trade.\n**Background.** Such arrangements link trusted-trader programmes between countries.\n**Who's affected.** Importers and exporters in both markets.\n**Why it matters.** Recognised supply chain controls can lower friction at borders.\n**How it comes up.** Trade-compliance teams track which partners recognise Canadian trusted-trader status.\n**Question.** Do our suppliers qualify for trusted-trader programmes?\n\n## Story 11 — Competition Bureau recommends more competition in SME financing\n\n**The facts.** Canada's Competition Bureau made recommendations to strengthen competition in financing for small and medium-sized businesses.\n**Background.** The Bureau has published market studies on financial services in recent years.\n**Who's affected.** Banks, lenders, fintechs and policymakers.\n**Why it matters.** Market studies often lead to policy and regulatory changes.\n**How it comes up.** Legal teams at Canadian lenders will watch for follow-up rules.\n**Question.** Could the recommendations change our lending disclosures?\n",
+ "cards": [
+  {
+   "id": "82edf2ed8ef8",
+   "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+   "source": "UK Serious Fraud Office",
+   "region": "UK",
+   "lang": "en",
+   "published": "2026-12-16T12:43+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg/1280px-Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Illuminated white and purple facade of the office building Rohm Semiconductor in Kyoto, Japan.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement_policy",
+   "title": "Investigation into fraud at courier company Evri",
+   "summary": "The Serious Fraud Office has opened an investigation into fraud at courier company Evri. Individuals face allegations of large-scale manipulation of how parcels were categorised.",
+   "impact": "An SFO probe into operational fraud at a major UK carrier tests how prosecutors treat fraud embedded in everyday business processes under the UK's tougher corporate fraud regime.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "Evri delivery van"
+  },
+  {
+   "id": "d53de3d02b39",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-17T10:50+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+   "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act, in a case over the app's design.",
+   "impact": "One of the largest DSA penalties yet targets product design itself, signalling that engagement features and weak risk assessments are now enforceable compliance failures.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "Berlaymont building Brussels",
+   "storyline": "tiktok-digital-services-act"
+  },
+  {
+   "id": "e1e6f9982801",
+   "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-inflige-une-sanction-de-7-millions-deuros-assortie-dun-blame-la?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "source": "AMF (France)",
+   "region": "EU",
+   "lang": "fr",
+   "published": "2026-12-17T07:20+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "AMF Enforcement Committee fines Crédit Lyonnais €7 million and issues a reprimand for breaches of professional obligations",
+   "summary": "France's markets regulator AMF fined Crédit Lyonnais €7 million and issued a reprimand for failing to meet its professional obligations in providing investment services.",
+   "impact": "A public fine and reprimand against a major French retail bank shows conduct rules in investment services being enforced against the largest institutions.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "analyst",
+    "gc"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "Crédit Lyonnais headquarters Paris"
+  },
+  {
+   "id": "5576d54b5e25",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "source": "U.S. SEC",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-16T14:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Seattle_%28WA%2C_USA%29%2C_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg/1280px-Seattle_%28WA%2C_USA%29%2C_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_(WA,_USA),_HomeStreet_Bank_Headquarters_--_2022_--_1454.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Seattle (WA, USA), HomeStreet Bank Headquarters -- 2022 -- 1454.jpg"
+   },
+   "tier": "official",
+   "topic": "due_diligence",
+   "title": "SEC charges investment adviser RTW with repeat beneficial ownership reporting violations during contested director election",
+   "summary": "The SEC announced settled charges against investment adviser RTW Investments for failing to disclose significant beneficial ownership positions in Masimo Corporation acquired to influence a contested director election.",
+   "impact": "Repeat disclosure failures during a proxy contest drew settled charges, underlining the SEC's focus on ownership transparency when corporate control is at stake.",
+   "industries": [
+    "financial_services",
+    "healthcare"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "SEC headquarters Washington building"
+  },
+  {
+   "id": "a836feadd76d",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+   "source": "European Commission",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-17T08:28+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building (DSCF7542-DSCF7548).jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "title": "EU adopts 22nd package of sanctions against Russia",
+   "summary": "EU member states adopted the 22nd package of sanctions against Russia, which the European Commission welcomed. The package lists Russian ports and airports to further restrict Russia's war economy.",
+   "impact": "Another sanctions package means new listings and restrictions that ripple through screening, shipping, logistics and third-party due diligence programmes across the EU.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "kind": "link",
+   "image_query": "port cranes cargo ship"
+  },
+  {
+   "id": "7e407b9239fc",
+   "url": "https://www.radicalcompliance.com/2026/12/16/audit-committee-oversight-of-ai-risks/",
+   "source": "Radical Compliance",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-16T19:50+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   },
+   "tier": "press",
+   "topic": "ai_governance",
+   "title": "Audit committee oversight of AI risks",
+   "summary": "Radical Compliance examines recent SEC guidance on managing AI used in financial reporting and argues it is valuable material for compliance teams as well as audit committees.",
+   "impact": "AI used in financial reporting is becoming a board-level internal-control question, pulling audit committees and compliance into joint ownership of AI risk.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "gc",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "kind": "link",
+   "image_query": "boardroom conference table"
+  },
+  {
+   "id": "5a92ba5afd79",
+   "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-16T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg/1280px-Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "W.carter",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Corridor on the second level - NÄL hospital 1.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Nevada man charged in $56M Medicare wound care fraud scheme",
+   "summary": "A federal grand jury in Illinois indicted Dell John Navata of Las Vegas over an alleged $56 million scheme to bill Medicare for amniotic wound allografts that were unnecessary or not provided.",
+   "impact": "High-cost wound care products remain a magnet for Medicare fraud enforcement, keeping billing controls for skin substitutes in regulators' sights.",
+   "industries": [
+    "healthcare"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "hospital corridor"
+  },
+  {
+   "id": "7f5e52fa426e",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-17T07:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "title": "Dutch DPA: sharp rise in data breaches from cyberattacks, with signs of AI use",
+   "summary": "The Dutch Data Protection Authority says data breaches caused by cyberattacks are rising rapidly, and breach reports suggest attackers are using artificial intelligence to carry them out.",
+   "impact": "A regulator linking AI to a surge in breaches signals rising notification volumes and closer scrutiny of security controls protecting personal data.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "analysis",
+   "kind": "link",
+   "image_query": "server room data center"
+  },
+  {
+   "id": "479b88193d95",
+   "url": "https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/",
+   "source": "Euractiv",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-16T12:57+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   },
+   "tier": "press",
+   "topic": "enforcement",
+   "title": "Commission accepts AliExpress' pledges to tackle illegal products",
+   "summary": "The European Commission accepted commitments from AliExpress to tackle illegal products on its platform, after the Chinese e-commerce platform received the highest Digital Services Act fine to date.",
+   "impact": "Binding commitments show marketplaces being held accountable for third-party sellers, extending platform liability deeper into supply-chain and product-safety risk.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "kind": "link",
+   "image_query": "parcels warehouse shelves"
+  },
+  {
+   "id": "cb5c20350240",
+   "url": "https://www.canada.ca/en/border-services-agency/news/2026/12/cbsa-signs-mutual-recognition-arrangement-with-south-africa-to-enhance-supply-chain-security-and-facilitate-trade.html",
+   "source": "Canada Border Services Agency",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-16T15:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Wild_Horse_Border_Crossing.jpg/1280px-Wild_Horse_Border_Crossing.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Qwexcxewq",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wild_Horse_Border_Crossing.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wild Horse Border Crossing.jpg"
+   },
+   "tier": "official",
+   "topic": "third_party_risk",
+   "title": "CBSA signs Mutual Recognition Arrangement with South Africa to enhance supply chain security and facilitate trade",
+   "summary": "The Canada Border Services Agency signed a Mutual Recognition Arrangement with South Africa to strengthen supply chain security and facilitate trade.",
+   "impact": "Mutual recognition of trusted-trader programmes rewards verified supply-chain security controls, lowering border friction for compliant importers and exporters.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "analyst",
+    "cco"
+   ],
+   "item_type": "rule",
+   "kind": "link",
+   "image_query": "container port Canada"
+  },
+  {
+   "id": "7bc50d35f2c5",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-makes-recommendations-to-strengthen-competition-in-financing-for-canadas-small-and-medium-sized-enterprises.html",
+   "source": "Competition Bureau Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-15T13:27+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Place_du_Portage_model_1970.jpg/1280px-Place_du_Portage_model_1970.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Victoriaedwards",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Place_du_Portage_model_1970.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Place du Portage model 1970.jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Competition Bureau recommends steps to strengthen competition in financing for Canada's SMEs",
+   "summary": "Canada's Competition Bureau made recommendations to strengthen competition in financing for small and medium-sized enterprises.",
+   "impact": "Competition recommendations for small-business lending point to possible policy change affecting how Canadian lenders price, disclose and distribute credit.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "gc",
+    "analyst"
+   ],
+   "item_type": "proposal",
+   "kind": "link",
+   "image_query": "Toronto financial district"
+  }
+ ],
+ "briefings": {}
+}
