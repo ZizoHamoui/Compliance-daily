@@ -19112,5 +19112,227 @@
  "v2|port cranes cargo ship": [],
  "v2|parcels warehouse shelves": [],
  "v2|container port canada": [],
- "v2|toronto financial district": []
+ "v2|toronto financial district": [],
+ "v2|mobile payment smartphone app": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/1280px-Mobile_Payment.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Richard Tanzer Fotografie / VeroPay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Mobile Payment.jpg"
+   }
+  }
+ ],
+ "v2|parcel delivery van warsaw": [],
+ "v2|oil tanker ship at sea": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg/1280px-Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Jernej Furman from Slovenia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker,_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_(52848038105).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Oil tanker, gas tanker in the high sea Refinery Industry cargo ship (52848038105).jpg"
+   }
+  },
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Black_Smoke_Plumes_From_Ship_Collision_in_the_North_Sea_%28CIRA_2025-03-10%29.png/1280px-Black_Smoke_Plumes_From_Ship_Collision_in_the_North_Sea_%28CIRA_2025-03-10%29.png",
+   "credit": {
+    "kind": "commons",
+    "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Black_Smoke_Plumes_From_Ship_Collision_in_the_North_Sea_(CIRA_2025-03-10).png",
+    "provider": "Wikimedia Commons",
+    "title": "Black Smoke Plumes From Ship Collision in the North Sea (CIRA 2025-03-10).png"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Solomon_Sea_%28oil_tanker%29%2C_in_the_Solent%2C_England.jpg/1280px-Solomon_Sea_%28oil_tanker%29%2C_in_the_Solent%2C_England.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "ITookSomePhotos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Solomon Sea (oil tanker), in the Solent, England.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Oil_tanker_approaching_FPSO.jpg/1280px-Oil_tanker_approaching_FPSO.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Jon Olav Eikenes",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker_approaching_FPSO.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Oil tanker approaching FPSO.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chemical_Oil_Products_Tanker_%27Stolt_Petrel%27_-_North_sea_-_Netherlands_%2829132081475%29.jpg/1280px-Chemical_Oil_Products_Tanker_%27Stolt_Petrel%27_-_North_sea_-_Netherlands_%2829132081475%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Frans Berkelaar",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chemical_Oil_Products_Tanker_%27Stolt_Petrel%27_-_North_sea_-_Netherlands_(29132081475).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Chemical Oil Products Tanker 'Stolt Petrel' - North sea - Netherlands (29132081475).jpg"
+   }
+  }
+ ],
+ "v2|automotive parts factory assembly line": [],
+ "v2|food delivery courier bicycle": [],
+ "v2|smartphone screen apps": [
+  {
+   "score": 3,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Land Rover MENA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Smartphone screen with Land Rover apps.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Fediverse_smartphone_apps_%28photo_by_Elena_Rossini%29.jpg/1280px-Fediverse_smartphone_apps_%28photo_by_Elena_Rossini%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Elexfedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Fediverse smartphone apps (photo by Elena Rossini).jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Facebook_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896915791%29.jpg/1280px-Facebook_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896915791%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Yuri Samoilov",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Facebook app icon on smartphone screen (perspective render) (49896915791).jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chrome_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396628%29.jpg/1280px-Chrome_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396628%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Yuri Samoilov",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chrome_app_icon_on_smartphone_screen_(perspective_render)_(49896396628).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Chrome app icon on smartphone screen (perspective render) (49896396628).jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Whatsapp_app_icon_on_smartphone_screen_%28perspective_render%29_%2849897226177%29.jpg/1280px-Whatsapp_app_icon_on_smartphone_screen_%28perspective_render%29_%2849897226177%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Yuri Samoilov",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Whatsapp_app_icon_on_smartphone_screen_(perspective_render)_(49897226177).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Whatsapp app icon on smartphone screen (perspective render) (49897226177).jpg"
+   }
+  }
+ ],
+ "v2|oil pipeline illinois": [
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bakken_-_Dakota_Access_Oil_Pipeline%2C_North_Dakota_%2829357938502%29.jpg/1280px-Bakken_-_Dakota_Access_Oil_Pipeline%2C_North_Dakota_%2829357938502%29.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Tony Webster from Minneapolis, Minnesota",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bakken_-_Dakota_Access_Oil_Pipeline,_North_Dakota_(29357938502).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Bakken - Dakota Access Oil Pipeline, North Dakota (29357938502).jpg"
+   }
+  }
+ ],
+ "v2|boardroom table meeting room": [],
+ "v2|warsaw city office buildings": [
+  {
+   "score": 4,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg/1280px-Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Miłośnik Podróży",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warsaw City Panorama from Palace of Culture June 2008.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marynarska_15_and_Post%C4%99pu_14_office_buildings%2C_Warsaw.jpg/1280px-Marynarska_15_and_Post%C4%99pu_14_office_buildings%2C_Warsaw.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Wistula",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marynarska_15_and_Post%C4%99pu_14_office_buildings,_Warsaw.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Marynarska 15 and Postępu 14 office buildings, Warsaw.jpg"
+   }
+  },
+  {
+   "score": 3,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Warsaw_city_center_in_winter_at_night_December_2023.jpg/1280px-Warsaw_city_center_in_winter_at_night_December_2023.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Oleslawlama",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_city_center_in_winter_at_night_December_2023.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warsaw city center in winter at night December 2023.jpg"
+   }
+  },
+  {
+   "score": 2,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Warsaw_2023_312_Building_Murals.jpg/1280px-Warsaw_2023_312_Building_Murals.jpg",
+   "credit": {
+    "kind": "commons",
+    "author": "Scotch Mist",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_312_Building_Murals.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warsaw 2023 312 Building Murals.jpg"
+   }
+  }
+ ]
 }

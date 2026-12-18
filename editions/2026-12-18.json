@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-18",
+ "lead_id": "4862c38b54df",
+ "editor_note": "A $964 million Cash App resolution leads a day about controls that fail to keep up: with growth at a fintech, with outsiders' access to data, and with AI insiders seeking legal protection to speak up.",
+ "bottom_line": [
+  {
+   "id": "4862c38b54df",
+   "text": "DOJ charged Block with willful Bank Secrecy Act violations over Cash App; the company agreed to a $964 million penalty."
+  },
+  {
+   "id": "d80a4fad5ef0",
+   "text": "Over three dozen AI lab employees urged Congress to pass the AI Whistleblower Protection Act, S.1792."
+  },
+  {
+   "id": "965e2c5fb9bb",
+   "text": "The FCA fined Equifax £781,000 for letting an unregulated overseas firm access UK consumer credit data."
+  }
+ ],
+ "stat": {
+  "id": "4862c38b54df",
+  "text": "$964 million: Block's penalty for Cash App anti-money laundering failures, announced by the Justice Department."
+ },
+ "storylines": {
+  "ai-whistleblower-protection-act": "The US AI Whistleblower Protection Act (S.1792)"
+ },
+ "podcast_brief": "## The day in one line\n\nThe Justice Department has closed its long-running case over Cash App with a $964 million penalty against Block, the biggest number in a day about controls that did not keep pace with the business. Around it: AI insiders pushing Congress for whistleblower protection, a UK credit bureau fined over who could see its data, and a cluster of European privacy and third-party oversight actions.\n\n## Story 1 — Block agrees to a $964 million penalty over Cash App's anti-money laundering failures\n\n**The facts.**\n- On December 17 the US Department of Justice charged Block Inc., the company formerly known as Square and the operator of Cash App, with violating the Bank Secrecy Act.\n- The charge is that Block willfully failed to maintain an effective anti-money laundering programme. The department's announcement says those failures resulted in widespread illicit activity on the platform.\n- Block agreed to a penalty of $964 million. Cash App is described by the department as one of the world's largest mobile payment platforms.\n- Press coverage of the run-up describes the resolution as a three-year deferred prosecution agreement, meaning the charge is filed but prosecution is deferred while the company meets the agreement's terms.\n- In November, Block disclosed that it was setting aside about $764 million for a planned deal with the department. The announced figure is higher; how the final total is split between components was not clear from the sources reviewed for this brief.\n\n**Background.**\n- This did not come from nowhere. In April 2025 the New York Department of Financial Services reached a consent order with Block that carried a $40 million penalty over Bank Secrecy Act and anti-money laundering failures in Cash App's programme. Coverage of that order noted that some suspicious activity reports had been filed months late.\n- Around mid-2025, a group of state regulators reached a multistate settlement under which Block committed roughly $80 million to penalties and to fixing AML weaknesses found in examinations.\n- Reporting on the case has repeatedly pointed to the same root cause: Cash App grew very fast in 2019 and 2020, and compliance staffing, alert review and suspicious-activity reporting fell behind. Weak points described in coverage include transaction monitoring, customer due diligence and higher-risk digital asset transactions, including bitcoin.\n- The paper has followed this saga before; the federal criminal resolution is the end point of that thread for now.\n\n**Who's affected.**\n- Fintechs, payment apps, neobanks and crypto on-ramps that onboard customers at scale with light-touch identity checks.\n- Chief compliance officers and BSA officers, whose programmes are judged against the size and risk of the business, not against what was adequate a few years earlier.\n- Boards and audit committees, who approve growth plans and are expected to see whether compliance resourcing has followed.\n\n**Why it matters.** The word that matters most here is \"willfully\". Prosecutors did not treat Block's problems as an honest gap; they treated a programme that stayed under-built while the customer base exploded as a willful failure. That framing turns a familiar story, growth outrunning controls, into criminal exposure for the company. It also arrives after two rounds of state enforcement, showing that a regulatory settlement does not close the door on a later federal criminal case.\n\n**How this comes up with a GC or CLO.** Expect general counsel at fast-growing financial technology companies to cite this as the reference case for what happens when alert backlogs and late reports pile up. Legal leaders outside fintech will use it as an example of the cost of growth without matching investment in compliance, and of how earlier regulatory findings become the record a prosecutor later relies on.\n\n**Questions a buyer might ask.**\n- At what point does an under-resourced compliance programme become a \"willful\" failure in the eyes of the Justice Department?\n- How did earlier state findings and remediation commitments feature in the federal case?\n- What does a deferred prosecution agreement require from the company over its three-year term?\n\n## Story 2 — AI lab employees call on Congress to pass the AI Whistleblower Protection Act\n\n**The facts.**\n- On December 11, more than three dozen current and former employees of Anthropic, OpenAI and Google DeepMind sent a letter to Congressional leaders asking them to pass S.1792, the AI Whistleblower Protection Act. The letter was first reported by Politico and covered by Whistleblower Network News.\n- The bill was introduced in the Senate in 2025 by Judiciary Committee Chairman Chuck Grassley, with bipartisan backing including Senator Chris Coons.\n- It would give explicit legal protection to people who develop and deploy AI when they report concerns, including to federal authorities and Congress. It takes aim at severance and nondisclosure agreements that are said to discourage those disclosures.\n\n**Background.**\n- In June 2024, a group of current and former AI employees went public saying confidentiality agreements and fear of retaliation kept them from raising safety concerns. Senator Grassley later wrote to OpenAI's chief executive about its nondisclosure agreements.\n- In 2025, a coalition of more than twenty whistleblower and technology groups, including the National Whistleblower Center and the Government Accountability Project, wrote in support of the bill to the Senate committee that has jurisdiction over it.\n- The bill has not yet become law.\n\n**Who's affected.**\n- AI developers and any company building or deploying AI systems, and their employment, legal and HR teams.\n- Employees and contractors working on model safety, security and testing.\n\n**Why it matters.** This is unusual: employees of the companies that would be covered are lobbying for the law themselves. Existing US whistleblower statutes are mostly tied to securities, tax, fraud or specific industries, and AI safety concerns often fall outside them. If the bill passes, AI safety reporting becomes a protected activity, and retaliation over it becomes a legal claim.\n\n**How this comes up with a GC or CLO.** General counsel at technology companies are likely to raise it when discussing confidentiality and separation agreements, and whether internal channels are trusted enough that staff do not go straight to Congress. Chief compliance officers will see it as part of a wider trend of speak-up rights following new risks.\n\n**Questions a buyer might ask.**\n- Which kinds of AI-related concerns would the bill protect, and to whom could they be reported?\n- How would it interact with existing nondisclosure and severance agreements?\n- Does it apply to companies that only deploy AI, not just those that build it?\n\n## Story 3 — FCA fines Equifax £781,000 over failures to protect consumer credit data\n\n**The facts.**\n- The UK Financial Conduct Authority fined Equifax Limited £781,000.\n- The regulator found that Equifax gave an unregulated overseas firm access to UK consumers' data when that firm should not have had it.\n- Equifax is a credit reference agency holding consumer credit data on most UK adults. The FCA's notice traces the problem back to events in April 2025.\n\n**Background.**\n- This is the second FCA penalty against Equifax Limited. In 2023 the regulator fined it about £11.2 million over the 2017 cyberattack on its US parent, which exposed data on roughly 13.8 million UK people. In that case the FCA found the UK company had not properly overseen the security of data it had outsourced to its parent.\n- Both cases turn on the same theme: who outside the regulated UK entity can reach UK consumer data, and how well that is controlled.\n\n**Who's affected.**\n- Credit reference agencies, banks, lenders and any firm that shares regulated data across group companies or overseas service providers.\n- Data protection, outsourcing and third-party risk teams.\n\n**Why it matters.** The fine is modest next to the 2023 penalty, but it shows the FCA treating access to sensitive data as a conduct issue, not only a privacy one. Repeat findings against the same firm on a similar theme also tend to shape how a regulator views the firm's overall control environment.\n\n**How this comes up with a GC or CLO.** Legal and compliance leaders at UK financial firms will likely cite it when discussing intra-group data sharing and offshore service arrangements. It is a clean example of a third-party access failure with a named firm and a clear penalty.\n\n**Questions a buyer might ask.**\n- How did an unregulated overseas firm come to have access, and how long did it last?\n- How does this case relate to the earlier 2017 breach findings?\n\n## Story 4 — Polish DPA fines DPD Poland EUR 2.7 million\n\n**The facts.** Poland's data protection authority fined courier company DPD Poland EUR 2,728,232, citing GDPR principles, the rules on processors and the rules on processing under a controller's authority.\n**Background.** The decision dates from February 2026 and was published by the European Data Protection Board this week.\n**Who's affected.** Logistics firms and any company relying on subcontractors to handle customer data.\n**Why it matters.** The articles cited point to failures in how processing was delegated and supervised, which is a third-party problem as much as a privacy one.\n**How this comes up with a GC or CLO.** A ready example of a large fine tied to oversight of the people handling data on a company's behalf.\n**Question a buyer might ask.** What specific failures in processor oversight did the regulator identify?\n\n## Story 5 — European supervisors designate 19 ICT third-party providers\n\n**The facts.** The European Banking Authority's December 16 update reports that the three European Supervisory Authorities, the EBA, EIOPA and ESMA, have designated 19 ICT third-party providers. The same update covers proposals to strengthen cooperation between EU authorities.\n**Background.** EU financial rules on digital operational resilience let the supervisors bring important technology providers to the sector under direct oversight.\n**Who's affected.** Banks, insurers, investment firms and their cloud and technology suppliers.\n**Why it matters.** Supplier risk in financial services is no longer only a matter for contracts between firms and vendors; regulators now supervise named providers directly.\n**How this comes up with a GC or CLO.** Compliance leaders at EU financial firms will likely ask whether their key suppliers are on the list.\n**Question a buyer might ask.** Which providers were designated, and what does designation change for their clients?\n\n## Story 6 — Greek shipping company fined $2 million for concealing oily waste discharges\n\n**The facts.** Interunity Management Company, a Greek vessel manager and operator, pleaded guilty in the Eastern District of Pennsylvania over the discharge of oily waste into the sea and was sentenced to a $2 million fine.\n**Background.** US prosecutors have pursued many such cases against ship operators, often involving falsified records kept on board.\n**Who's affected.** Shipping and maritime operators.\n**Why it matters.** It shows how conduct by crew at sea, and concealment in records, becomes criminal liability for the company that runs the vessel.\n**How this comes up with a GC or CLO.** A clear example of front-line misconduct turning into a corporate guilty plea.\n**Question a buyer might ask.** How was the concealment discovered?\n\n## Story 7 — US asks Mexico to review alleged worker rights violations at an auto parts plant\n\n**The facts.** The US-Mexico-Canada Agreement's Interagency Labor Committee, which includes the Labor Department and the Trade Representative, asked Mexico's government to investigate alleged violations of workers' rights at Hansuh Automotive Mexico, an auto parts manufacturer.\n**Background.** The trade agreement includes a mechanism for raising labour rights complaints at individual facilities.\n**Who's affected.** Automotive manufacturers and buyers sourcing parts from Mexico.\n**Why it matters.** Labour conditions at a single supplier plant can become a trade enforcement matter, which reaches into customers' supply chains.\n**How this comes up with a GC or CLO.** Supply-chain compliance leaders will see it as labour due diligence with trade consequences.\n**Question a buyer might ask.** What can happen to goods from a facility found in breach?\n\n## Story 8 — Privacy Commissioner of Canada to investigate data breach at Bell Canada\n\n**The facts.** The Office of the Privacy Commissioner of Canada announced on December 17 that it will investigate a data breach at Bell Canada.\n**Background.** The announcement itself gave few details; the scope and cause of the breach were not set out in the material reviewed.\n**Who's affected.** Telecoms and other large holders of Canadian personal data.\n**Why it matters.** A formal federal investigation keeps breach response and safeguards at major companies under scrutiny.\n**How this comes up with a GC or CLO.** Canadian legal teams will likely follow what the investigation finds about safeguards.\n**Question a buyer might ask.** What does a commissioner investigation typically examine?\n\n## Story 9 — Polish DPA fines Glovo EUR 1.4 million\n\n**The facts.** Poland's data protection authority fined Restaurant Partner Polska, the company behind the Glovo delivery platform, EUR 1,404,000, citing GDPR principles and the lawfulness of processing.\n**Background.** The decision dates from February 2026 and was published by the European Data Protection Board this week.\n**Who's affected.** Platform and gig-economy companies.\n**Why it matters.** It shows that regulators still find gaps in the most basic question: whether a company had a lawful basis for its processing.\n**How this comes up with a GC or CLO.** Another named, recent example of a platform fine.\n**Question a buyer might ask.** Whose data was involved: couriers, customers or both?\n\n## Story 10 — Dutch DPA calls for a European approach to banned AI undressing apps\n\n**The facts.** The Dutch data protection authority said AI apps that digitally undress people remain widely available even though an EU ban applies. It received its first report since the ban took effect on 2 December 2026, covering 19 websites and more.\n**Background.** The prohibition is EU-wide and applies from 2 December 2026; the authority's report is the first it has received since then.\n**Who's affected.** App stores, platforms and AI developers.\n**Why it matters.** It is an early test of whether EU AI prohibitions can be enforced across borders.\n**How this comes up with a GC or CLO.** A concrete example of AI misuse meeting a new legal ban.\n**Question a buyer might ask.** Who is responsible for enforcing the ban when the services are hosted elsewhere?\n\n## Story 11 — IRS Whistleblower Program marks 20 years\n\n**The facts.** The IRS whistleblower award programme was created by the Tax Relief and Health Care Act of 2006, signed on December 20, 2006, and marks its 20th anniversary this week.\n**Background.** It pays awards to people who report significant tax underpayments.\n**Who's affected.** Companies and wealthy taxpayers, and their tax and finance functions.\n**Why it matters.** Paid whistleblower programmes have become a lasting part of enforcement in the US.\n**How this comes up with a GC or CLO.** Useful context when discussing why employees go to regulators rather than internal channels.\n**Question a buyer might ask.** How large have tax whistleblower awards become?\n\n## Story 12 — Marathon Pipe Line to pay more than $7 million over pipeline ruptures\n\n**The facts.** The Justice Department, the EPA and the State of Illinois settled with Marathon Pipe Line LLC over alleged Clean Water Act violations from pipeline ruptures in Illinois and Indiana. The company will pay more than $7 million and take further action.\n**Background.** The complaint concerned spills from ruptured lines.\n**Who's affected.** Pipeline and energy operators.\n**Why it matters.** Settlements of this kind combine penalties with forward-looking obligations.\n**How this comes up with a GC or CLO.** An example of an operational failure that ends in both a penalty and required changes.\n**Question a buyer might ask.** What corrective work does the settlement require?\n\n## Story 13 — SEC executive compensation disclosure reform\n\n**The facts.** An analysis by Corporate Compliance Insights describes an SEC proposal to make executive pay disclosure clearer and shorter.\n**Background.** The proposal is not final.\n**Who's affected.** US public companies, boards and compensation committees.\n**Why it matters.** The analysis argues the burden would move from checking boxes to documenting judgment.\n**How this comes up with a GC or CLO.** Corporate secretaries and general counsel will watch how it changes board records.\n**Question a buyer might ask.** What would boards need to document under the new approach?\n\n## Story 14 — Polish DPA fines Lumus Foundation EUR 5,220\n\n**The facts.** Poland's data protection authority fined the Lumus Foundation EUR 5,220 over failures in notifying a data breach to the regulator and communicating it, and over data protection officer failures.\n**Background.** The decision dates from February 2026.\n**Who's affected.** Small organisations and nonprofits.\n**Why it matters.** Small fines still show regulators testing breach escalation and the data protection officer role.\n**How this comes up with a GC or CLO.** A small but clear example of breach-process failure.\n**Question a buyer might ask.** What went wrong in the notification process?\n",
+ "cards": [
+  {
+   "id": "4862c38b54df",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/1280px-Mobile_Payment.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Richard Tanzer Fotografie / VeroPay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Mobile Payment.jpg"
+   },
+   "tier": "official",
+   "topic": "aml_sanctions",
+   "title": "Block Inc. agrees to $964M penalty following anti-money laundering compliance failures that resulted in widespread illicit activity",
+   "summary": "The Justice Department charged Block Inc., operator of Cash App, with violating the Bank Secrecy Act by willfully failing to maintain an effective anti-money laundering programme, and the company agreed to a $964 million penalty.",
+   "impact": "A near-billion-dollar resolution over a fintech's AML programme shows prosecutors treating compliance that fails to keep pace with growth as a willful corporate failure.",
+   "industries": [
+    "financial_services",
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "mobile payment smartphone app",
+   "storyline": "block-cash-app-aml",
+   "kind": "link"
+  },
+  {
+   "id": "d80a4fad5ef0",
+   "url": "https://whistleblowersblog.org/ai-tech/ai-employees-call-congress-to-pass-the-ai-whistleblower-protection-act/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T19:30+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "title": "AI lab employees call on Congress to pass the AI Whistleblower Protection Act",
+   "summary": "More than three dozen current and former employees of Anthropic, OpenAI and Google DeepMind wrote to Congressional leaders on December 11 urging passage of S.1792, the AI Whistleblower Protection Act.",
+   "impact": "Insiders at leading AI developers pressing for federal speak-up protections signals that AI safety concerns are becoming a whistleblower and retaliation exposure, not only a technology question.",
+   "industries": [
+    "tech",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo",
+    "cco"
+   ],
+   "item_type": "proposal",
+   "image_query": "United States Capitol building",
+   "storyline": "ai-whistleblower-protection-act",
+   "kind": "link"
+  },
+  {
+   "id": "965e2c5fb9bb",
+   "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+   "source": "UK Financial Conduct Authority",
+   "region": "UK",
+   "lang": "en",
+   "published": null,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/London%2C_Canary_Wharf_--_2016_--_4752.jpg/1280px-London%2C_Canary_Wharf_--_2016_--_4752.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:London,_Canary_Wharf_--_2016_--_4752.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "London, Canary Wharf -- 2016 -- 4752.jpg"
+   },
+   "tier": "official",
+   "topic": "third_party_risk",
+   "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+   "summary": "The FCA fined credit reference agency Equifax Limited £781,000 after it gave an unregulated overseas firm access to UK consumers' data that the firm should not have had.",
+   "impact": "A second FCA penalty against Equifax centres on who was allowed into sensitive data, underlining regulators' focus on third-party and intra-group access controls.",
+   "industries": [
+    "financial_services"
+   ],
+   "personas": [
+    "cco",
+    "gc",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Canary Wharf London office towers",
+   "kind": "link"
+  },
+  {
+   "id": "44a352ae61c9",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+   "source": "European Data Protection Board",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg/1280px-Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_la_Loi,_European_Quarter_in_Brussels_during_civil_twilight_(DSCF6957).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Rue de la Loi, European Quarter in Brussels during civil twilight (DSCF6957).jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Polish DPA fines courier company DPD Poland EUR 2.7 million for GDPR breach",
+   "summary": "Poland's data protection authority fined DPD Poland EUR 2,728,232 in a decision citing GDPR principles and the rules on processors and processing under the controller's authority.",
+   "impact": "A multimillion-euro fine grounded in processor and authority rules shows how gaps in oversight of contractors handling personal data translate into direct corporate liability.",
+   "industries": [
+    "manufacturing_energy",
+    "all"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "parcel delivery van Warsaw",
+   "kind": "link"
+  },
+  {
+   "id": "66f38e5d753f",
+   "url": "https://www.eba.europa.eu/node/20372",
+   "source": "European Banking Authority",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-16T16:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   },
+   "tier": "official",
+   "topic": "third_party_risk",
+   "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers",
+   "summary": "The European Supervisory Authorities have designated 19 ICT third-party providers, according to the European Banking Authority's 16 December update, which also proposes enhancements to EU authorities' cooperation and public action.",
+   "impact": "Direct EU designation of technology suppliers moves vendor risk from contract clauses into regulatory supervision, raising the stakes of third-party oversight in financial services.",
+   "industries": [
+    "financial_services",
+    "tech"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "rule",
+   "image_query": "La Defense business district Paris",
+   "kind": "link"
+  },
+  {
+   "id": "aaef91b79473",
+   "url": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg/1280px-Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jernej Furman from Slovenia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker,_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_(52848038105).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Oil tanker, gas tanker in the high sea Refinery Industry cargo ship (52848038105).jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Greek shipping company sentenced to pay $2 million fine for concealing discharges of oily waste into the ocean",
+   "summary": "Interunity Management Company, a Greek vessel management and operations company, pleaded guilty in the Eastern District of Pennsylvania over the discharge of oily waste at sea and was sentenced to a $2 million fine.",
+   "impact": "Concealed pollution at sea remains a recurring corporate prosecution, showing how falsified records aboard vessels become company-level criminal liability for operators.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "oil tanker ship at sea",
+   "kind": "link"
+  },
+  {
+   "id": "0b6a5470522b",
+   "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261217",
+   "source": "U.S. Department of Labor",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   },
+   "tier": "official",
+   "topic": "third_party_risk",
+   "title": "US Labor Department and Trade Representative request review of alleged worker rights violations at Mexican auto parts facility",
+   "summary": "The USMCA Interagency Labor Committee asked Mexico's government to investigate alleged violations of workers' rights at Hansuh Automotive Mexico, an auto parts manufacturer.",
+   "impact": "Facility-level labour complaints under the trade agreement put supplier working conditions directly into trade enforcement, extending exposure across automotive supply chains.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "automotive parts factory assembly line",
+   "kind": "link"
+  },
+  {
+   "id": "491626503284",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261217/",
+   "source": "Privacy Commissioner of Canada",
+   "region": "CA",
+   "lang": "en",
+   "published": "2026-12-17T05:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Weyburn_water_tower.jpg/1280px-Weyburn_water_tower.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Wtshymanski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Weyburn_water_tower.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Weyburn water tower.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "Privacy Commissioner of Canada to investigate data breach at Bell Canada",
+   "summary": "The Office of the Privacy Commissioner of Canada announced it will investigate a data breach at Bell Canada.",
+   "impact": "A federal investigation of one of Canada's largest telecoms keeps breach handling and safeguards at major data holders under formal regulatory scrutiny.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "telecommunications tower Canada",
+   "kind": "link"
+  },
+  {
+   "id": "3aff55d69abf",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+   "source": "European Data Protection Board",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/European_Quarter_of_Brussels_%284257730091%29.jpg/1280px-European_Quarter_of_Brussels_%284257730091%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Quarter_of_Brussels_(4257730091).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Quarter of Brussels (4257730091).jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "Polish DPA fines food delivery platform Glovo EUR 1.4 million",
+   "summary": "Poland's data protection authority fined Restaurant Partner Polska, the company behind Glovo, EUR 1,404,000 in a decision citing GDPR principles and lawfulness of processing.",
+   "impact": "A platform-economy fine on the basic lawfulness of processing shows EU regulators still finding foundational GDPR gaps at large digital operators.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "food delivery courier bicycle",
+   "kind": "link"
+  },
+  {
+   "id": "1cfdaf6c5481",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "region": "EU",
+   "lang": "nl",
+   "published": "2026-12-18T07:00+00:00",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Land Rover MENA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Smartphone screen with Land Rover apps.jpg"
+   },
+   "tier": "official",
+   "topic": "ai_governance",
+   "title": "Dutch DPA calls for a European approach to banned AI 'undressing' apps",
+   "summary": "An EU ban already applies, but AI apps that digitally undress people remain widely available, the Dutch data protection authority said after receiving its first report since the ban took effect on 2 December 2026, covering 19 websites and more.",
+   "impact": "The first complaint under a new EU AI prohibition shows that banned practices persist after the law applies, and that enforcement coordination is the next test.",
+   "industries": [
+    "tech"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "smartphone screen apps",
+   "kind": "link"
+  },
+  {
+   "id": "b09e845d5279",
+   "url": "https://whistleblowersblog.org/corporate-whistleblowers/tax-whistleblowers/irs-whistleblower-program-celebrates-20-year-anniversary/",
+   "source": "Whistleblower Network News",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T14:59+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg/1280px-Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sign_for_the_Internal_Revenue_Service_building_Washington_DC_2025-02-07_13-21-52_1.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Sign for the Internal Revenue Service building Washington DC 2025-02-07 13-21-52 1.jpg"
+   },
+   "tier": "press",
+   "topic": "whistleblowing",
+   "title": "IRS Whistleblower Program marks 20-year anniversary",
+   "summary": "The IRS whistleblower award programme, created by the Tax Relief and Health Care Act of 2006 on December 20, 2006, marks its 20th anniversary.",
+   "impact": "Two decades of tax whistleblower awards illustrate how financial incentives have become a durable channel for exposing corporate wrongdoing outside internal reporting lines.",
+   "industries": [
+    "financial_services",
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "analysis",
+   "image_query": "Internal Revenue Service building Washington",
+   "storyline": "whistleblower-rewards",
+   "kind": "link"
+  },
+  {
+   "id": "91aec3c56eec",
+   "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+   "source": "U.S. Department of Justice",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bakken_-_Dakota_Access_Oil_Pipeline%2C_North_Dakota_%2829357938502%29.jpg/1280px-Bakken_-_Dakota_Access_Oil_Pipeline%2C_North_Dakota_%2829357938502%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Tony Webster from Minneapolis, Minnesota",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bakken_-_Dakota_Access_Oil_Pipeline,_North_Dakota_(29357938502).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Bakken - Dakota Access Oil Pipeline, North Dakota (29357938502).jpg"
+   },
+   "tier": "official",
+   "topic": "enforcement",
+   "title": "Marathon Pipe Line agrees to pay more than $7M penalty for pipeline ruptures in Illinois and Indiana",
+   "summary": "The Justice Department, EPA and the State of Illinois reached a settlement with Marathon Pipe Line LLC resolving a complaint alleging Clean Water Act violations from ruptured pipelines in Illinois and Indiana; the company will pay more than $7 million.",
+   "impact": "Penalties paired with required corrective action show environmental settlements reaching into operational integrity programmes, not just paying for past spills.",
+   "industries": [
+    "manufacturing_energy"
+   ],
+   "personas": [
+    "gc",
+    "cco"
+   ],
+   "item_type": "enforcement",
+   "image_query": "oil pipeline Illinois",
+   "kind": "link"
+  },
+  {
+   "id": "ad835becf07e",
+   "url": "https://www.corporatecomplianceinsights.com/sec-executive-compensation-disclosure-reform-key-changes-public-companies/",
+   "source": "Corporate Compliance Insights",
+   "region": "US",
+   "lang": "en",
+   "published": "2026-12-18T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   },
+   "tier": "press",
+   "topic": "governance",
+   "title": "SEC executive compensation disclosure reform: key changes for public companies",
+   "summary": "An SEC proposal promises clearer, more concise executive pay disclosure, but would shift the burden from box-checking to documented judgment, according to this analysis.",
+   "impact": "Moving pay disclosure toward judgment-based narrative puts more weight on board and compensation-committee process, and on the records behind those decisions.",
+   "industries": [
+    "all"
+   ],
+   "personas": [
+    "gc",
+    "clo"
+   ],
+   "item_type": "analysis",
+   "image_query": "boardroom table meeting room",
+   "kind": "link"
+  },
+  {
+   "id": "521b8c35691d",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+   "source": "European Data Protection Board",
+   "region": "EU",
+   "lang": "en",
+   "published": "2026-12-17T12:00+00:00",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg/1280px-Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Miłośnik Podróży",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warsaw_City_Panorama_from_Palace_of_Culture_June_2008.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Warsaw City Panorama from Palace of Culture June 2008.jpg"
+   },
+   "tier": "official",
+   "topic": "privacy",
+   "title": "Polish DPA fines Lumus Foundation EUR 5,220 for breach notification and DPO failures",
+   "summary": "Poland's data protection authority fined the Lumus Foundation EUR 5,220 for failures relating to notifying a personal data breach to the regulator and communicating it, and for data protection officer failures.",
+   "impact": "Even small organisations face penalties when breach escalation and the data protection officer role fail, showing regulators test process, not only harm.",
+   "industries": [
+    "public_sector"
+   ],
+   "personas": [
+    "cco",
+    "analyst"
+   ],
+   "item_type": "enforcement",
+   "image_query": "Warsaw city office buildings",
+   "kind": "link"
+  }
+ ],
+ "briefings": {}
+}
