@@ -1,0 +1,1532 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T12:33:16+00:00",
+ "count": 54,
+ "by_region": {
+  "US": 18,
+  "EU": 21,
+  "CA": 4,
+  "UK": 3
+ },
+ "paywalled": 8,
+ "items": [
+  {
+   "id": "4862c38b54df",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "snippet": "Today, the Department of Justice charged Block Inc., (formerly Square Inc.) operator of Cash App, one of the world’s largest mobile payment platforms, with violations of the Bank Secrecy Act (BSA) by willfully failing to maintain an effective anti-money laundering (AML) program…",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions",
+    "enforcement"
+   ],
+   "score": 20.83,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "91aec3c56eec",
+   "title": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
+   "snippet": "The Justice Department, Environmental Protection Agency (EPA), and State of Illinois announced a settlement agreement today with Marathon Pipe Line LLC to resolve a complaint alleging Clean Water Act violations resulting from ruptured pipelines in Illinois and Indiana. Between…",
+   "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 20.16,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+   }
+  },
+  {
+   "id": "96c4d7e8e7d9",
+   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+   "snippet": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of…",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+   "paywall_url": "",
+   "source": "European Data Protection Board",
+   "source_id": "edpb",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "cybersecurity",
+    "privacy"
+   ],
+   "score": 19.38,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg/1280px-Rue_de_la_Loi%2C_European_Quarter_in_Brussels_during_civil_twilight_%28DSCF6957%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_la_Loi,_European_Quarter_in_Brussels_during_civil_twilight_(DSCF6957).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Rue de la Loi, European Quarter in Brussels during civil twilight (DSCF6957).jpg"
+   }
+  },
+  {
+   "id": "521b8c35691d",
+   "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+   "snippet": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject),…",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+   "paywall_url": "",
+   "source": "European Data Protection Board",
+   "source_id": "edpb",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy",
+    "cybersecurity"
+   ],
+   "score": 18.54,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/European_Quarter_of_Brussels_%284257730091%29.jpg/1280px-European_Quarter_of_Brussels_%284257730091%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Quarter_of_Brussels_(4257730091).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Quarter of Brussels (4257730091).jpg"
+   }
+  },
+  {
+   "id": "288bc642f5ef",
+   "title": "US Department of Labor recovers $394K in back wages for 98 workers denied overtime pay by Guam mechanical contractor",
+   "snippet": "TAMUNING, GUAM – The U.S. Department of Labor has recovered $394,415 in back wages for 98 workers after an investigation found a mechanical contractor failed to pay employees for driving and required travel time, in violation of federal wage law.Investigators with the…",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261217",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 17.86,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "44a352ae61c9",
+   "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+   "snippet": "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and…",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+   "paywall_url": "",
+   "source": "European Data Protection Board",
+   "source_id": "edpb",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy"
+   ],
+   "score": 17.22,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/European_Quarter_%40_Brussels_%288177581679%29.jpg/1280px-European_Quarter_%40_Brussels_%288177581679%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Quarter_@_Brussels_(8177581679).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Quarter @ Brussels (8177581679).jpg"
+   }
+  },
+  {
+   "id": "d80a4fad5ef0",
+   "title": "AI Lab Employees Call on Congress to Pass the AI Whistleblower Protection Act",
+   "snippet": "On December 11, as reported in Politico, over three dozen current and former AI Lab employees from Anthropic, OpenAI, and Google DeepMind sent a letter to Congressional leadership calling on them to pass bill S.1792, the AI Whistleblower Protection Act (AIWPA), this legislative…",
+   "url": "https://whistleblowersblog.org/ai-tech/ai-employees-call-congress-to-pass-the-ai-whistleblower-protection-act/",
+   "paywall_url": "",
+   "source": "Whistleblower Network News",
+   "source_id": "wnn",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T19:30+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing",
+    "ai_governance"
+   ],
+   "score": 17.08,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Pea_Whistle.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Zephyris at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pea Whistle.jpg"
+   }
+  },
+  {
+   "id": "657db3d308b5",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "snippet": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "paywall_url": "",
+   "source": "Federal Reserve Board",
+   "source_id": "frb-enf",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T16:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "employment_law"
+   ],
+   "score": 15.95,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Marriner S. Eccles Federal Reserve Board Building.jpg"
+   }
+  },
+  {
+   "id": "b09e845d5279",
+   "title": "IRS Whistleblower Program Celebrates 20 Year Anniversary and Good News All the Way Down",
+   "snippet": "The Internal Revenue Service’s (IRS) whistleblower program celebrates its 20th anniversary after coming into law on December 20, 2006 as part of the Tax Relief and Health Care Act of 2006. The award program for tax whistleblowers is celebrating its anniversary with a bang – with…",
+   "url": "https://whistleblowersblog.org/corporate-whistleblowers/tax-whistleblowers/irs-whistleblower-program-celebrates-20-year-anniversary/",
+   "paywall_url": "",
+   "source": "Whistleblower Network News",
+   "source_id": "wnn",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T14:59+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 14.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pottery_Whistle_MET_DP157369.jpg/1280px-Pottery_Whistle_MET_DP157369.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Unknown author",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pottery_Whistle_MET_DP157369.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pottery Whistle MET DP157369.jpg"
+   }
+  },
+  {
+   "id": "b6fab95624df",
+   "title": "Government of Canada highlights launch of free AI literacy course for Canadians",
+   "snippet": "Artificial intelligence (AI) is increasingly shaping how we access information, connect with services, make everyday decisions and navigate the digital world.",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-launch-of-free-ai-literacy-course-for-canadians.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T16:30+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "8bfcff3c6858",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "snippet": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "paywall_url": "",
+   "source": "Federal Reserve Board",
+   "source_id": "frb-enf",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T16:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 12.56,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Marriner_S._Eccles_Federal_Reserve_Board_Building_HQ_of_the_tax-exempt_Delaware_private_closed_corporation_fractional_reserve_central_banking_cartel_monopoly%2C_Board_of_Governors_%5E_Federal_Open_Market_Committee_%28FOMC%29_o_-_panoramio.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "AlwaysAwakePR",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building_HQ_of_the_tax-exempt_Delaware_private_closed_corporation_fractional_reserve_central_banking_cartel_monopoly,_Board_of_Governors_%5E_Federal_Open_Market_Committee_(FOMC)_o_-_panoramio.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Marriner S. Eccles Federal Reserve Board Building HQ of the tax-exempt Delaware private closed corporation fractional reserve central banking cartel monopoly, Board of Governors ^ Federal Open Market Committee (FOMC) o - panoramio.jpg"
+   }
+  },
+  {
+   "id": "aaef91b79473",
+   "title": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
+   "snippet": "A vessel operating company pleaded guilty today in the Eastern District of Pennsylvania to charges stemming from the discharge of oily waste into the sea. Interunity Management Company, a Greek vessel management and operations company, pleaded guilty to one count of violating…",
+   "url": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 11.52,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building.jpg"
+   }
+  },
+  {
+   "id": "cad27727af9d",
+   "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
+   "snippet": "Indian national Hiteshkumar Patel, 55, a lawful permanent resident, was arrested and arraigned on an indictment in the District of New Jersey charging him with conspiring to smuggle aliens into the United States and with five counts of alien smuggling for commercial advantage…",
+   "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 11.52,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Plato_inscription_-_2714.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Plato inscription - 2714.jpg"
+   }
+  },
+  {
+   "id": "645a078ff080",
+   "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+   "snippet": "The Justice Department has filed a lawsuit against the City of Houston over its Executive Order No. 1-74, which forbids Houston police officers from contacting Immigration and Customs Enforcement about illegal aliens with outstanding federal immigration warrants.",
+   "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 11.52,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Gregory Varnum",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_-_Office_of_AG_signage_-_2723.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building - Office of AG signage - 2723.jpg"
+   }
+  },
+  {
+   "id": "3aff55d69abf",
+   "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+   "snippet": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance…",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+   "paywall_url": "",
+   "source": "European Data Protection Board",
+   "source_id": "edpb",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy"
+   ],
+   "score": 11.05,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/European_Quarter_of_Brussels_%284257851498%29.jpg/1280px-European_Quarter_of_Brussels_%284257851498%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Quarter_of_Brussels_(4257851498).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Quarter of Brussels (4257851498).jpg"
+   }
+  },
+  {
+   "id": "ba4d19ec1709",
+   "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Reinstatement of Previously Approved Collection; Electronic Submission Form for Requests for Corrective Action, Whistleblower Protection for Federal Bureau of Investigation Employees",
+   "snippet": "The Office of Adjudication, Recruitment, and Management (OARM), Justice Management Division, Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the…",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25594/agency-information-collection-activities-proposed-ecollection-ecomments-requested-reinstatement-of",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T05:00+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 11.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   }
+  },
+  {
+   "id": "3097ca612d39",
+   "title": "Government of Canada highlights AI literacy course for Canadians",
+   "snippet": "Government of Canada highlights AI literacy course for Canadians",
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-ai-literacy-course-for-canadians.html",
+   "paywall_url": "",
+   "source": "Innovation, Science and Economic Development Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-15T15:05+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 10.56,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "965e2c5fb9bb",
+   "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+   "snippet": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a credit reference agency that holds consumer credit data relating to most UK adults.In April 2025, Equifax…",
+   "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+   "paywall_url": "",
+   "source": "UK Financial Conduct Authority",
+   "source_id": "fca",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": null,
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 10.56,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "ad835becf07e",
+   "title": "SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies",
+   "snippet": "Proposal promises clearer, more concise pay disclosure, but the burden would move from box-checking to documented judgment The post SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies appeared first on Corporate Compliance Insights .",
+   "url": "https://www.corporatecomplianceinsights.com/sec-executive-compensation-disclosure-reform-key-changes-public-companies/",
+   "paywall_url": "",
+   "source": "Corporate Compliance Insights",
+   "source_id": "cci",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-18T12:00+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 10.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   }
+  },
+  {
+   "id": "491626503284",
+   "title": "News release: Privacy Commissioner of Canada to investigate data breach at Bell Canada",
+   "snippet": "News release",
+   "url": "/en/opc-news/news-and-announcements/2026/nr-c_261217/",
+   "paywall_url": "",
+   "source": "Privacy Commissioner of Canada",
+   "source_id": "opc",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T05:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy",
+    "cybersecurity"
+   ],
+   "score": 9.4,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Centre Block - Parliament Hill.jpg"
+   }
+  },
+  {
+   "id": "dbbabade568c",
+   "title": "SIA compliance and enforcement quarterly report",
+   "snippet": "An overview of the SIA’s regulatory activity.",
+   "url": "https://www.gov.uk/government/news/sia-compliance-and-enforcement-quarterly-report",
+   "paywall_url": "",
+   "source": "GOV.UK",
+   "source_id": "govuk-wb",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-18T09:07+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 9.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Courthouse_Polk_County_Texas.jpg/1280px-Courthouse_Polk_County_Texas.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jim Evans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Courthouse_Polk_County_Texas.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Courthouse Polk County Texas.jpg"
+   }
+  },
+  {
+   "id": "7a0eeac501bf",
+   "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+   "snippet": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights…",
+   "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+   "paywall_url": "",
+   "source": "European Data Protection Board",
+   "source_id": "edpb",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-15T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy"
+   ],
+   "score": 8.65,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/European_Quarter_of_Brussels_%284258492770%29.jpg/1280px-European_Quarter_of_Brussels_%284258492770%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "William Murphy from Dublin, Ireland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Quarter_of_Brussels_(4258492770).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Quarter of Brussels (4258492770).jpg"
+   }
+  },
+  {
+   "id": "9bbc63211c08",
+   "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+   "snippet": "Former U.S. Marine Corps officer and pilot Daniel Edmund Duggan, 58, an Australian national and former U.S. national, was extradited today from the Commonwealth of Australia. Duggan was arrested in Australia in October 2022.",
+   "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 8.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg/1280px-Hall_County_Courthouse_Memphis%2C_Texas%2C_United_States.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Huggums537",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hall_County_Courthouse_Memphis,_Texas,_United_States.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Hall County Courthouse Memphis, Texas, United States.jpg"
+   }
+  },
+  {
+   "id": "1cfdaf6c5481",
+   "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+   "snippet": "Er geldt al een Europees verbod, maar AI-uitkleedapps zijn nog steeds op grote schaal beschikbaar. Dat blijkt uit de eerste melding die de Autoriteit Persoonsgegevens (AP) heeft ontvangen sinds het verbod op 2 december 2026 is ingegaan. De melding gaat over 19 websites en 8…",
+   "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
+   "paywall_url": "",
+   "source": "Autoriteit Persoonsgegevens (NL)",
+   "source_id": "ap-nl",
+   "region": "EU",
+   "lang": "nl",
+   "tier": "official",
+   "published": "2026-12-18T07:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "privacy"
+   ],
+   "score": 8.33,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Christopher Bowns",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Virginia Tech - data center.jpg"
+   }
+  },
+  {
+   "id": "bc1b6a027210",
+   "title": "Décision de la Commission des sanctions du 14 décembre 2026 à l'égard de la société Crédit Lyonnais",
+   "snippet": "Décision Commission des sanctions SAN-2026-10 - Décision de la Commission des sanctions du 14 décembre 2026 à l'égard de la société Crédit Lyonnais",
+   "url": "https://www.amf-france.org/fr/sanctions-transactions/decisions-de-la-commission-des-sanctions/san-2026-10?at_medium=RSS feeds&at_campaign=Toutes les actualités et publications&type=RSS",
+   "paywall_url": "",
+   "source": "AMF (France)",
+   "source_id": "amf-fr",
+   "region": "EU",
+   "lang": "fr",
+   "tier": "official",
+   "published": "2026-12-17T07:08+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 8.0,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg/1280px-La_D%C3%A9fense%2C_the_business_district%2C_12_June_2014.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Connie Ma from Chicago, United States",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense,_the_business_district,_12_June_2014.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "La Défense, the business district, 12 June 2014.jpg"
+   }
+  },
+  {
+   "id": "7c510b466b9c",
+   "title": "EU fines TikTok €1.91 billion over addictive app design",
+   "snippet": "'Landmark' enforcement will also force company to change how platform works for EU users",
+   "url": "https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T11:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 7.68,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Blogtrepreneur",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Legal Gavel (27571702173).jpg"
+   }
+  },
+  {
+   "id": "d71e879755a0",
+   "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+   "snippet": "Yuniel Lima-Santos, 32, a Cuban national and U.S. lawful permanent resident living in Tampa, Florida, was sentenced today to 66 months in prison and three years of supervised release for his role in an international conspiracy involving alien smuggling, asylum fraud, and money…",
+   "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 7.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   }
+  },
+  {
+   "id": "b37bcd5ced99",
+   "title": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
+   "snippet": "Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses.",
+   "url": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-15T12:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 7.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Taylor_Bank_Building%2C_facade_%2821617137902%29.jpg/1280px-Taylor_Bank_Building%2C_facade_%2821617137902%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taylor_Bank_Building,_facade_(21617137902).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Taylor Bank Building, facade (21617137902).jpg"
+   }
+  },
+  {
+   "id": "2fc4b8d8dd2a",
+   "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+   "snippet": "Following substantial reforms since Hungary’s April 2026 elections, MEPs say the Article 7 procedure they initiated in 2018, to protect the EU’s core values, is no longer warranted. Committee on Civil Liberties, Justice and Home Affairs Source : © European Union, 2026 - EP",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/",
+   "paywall_url": "",
+   "source": "European Parliament",
+   "source_id": "ep-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-15T13:33+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 7.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/1280px-European_Parliament_building_Brussels_3.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_3.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament building Brussels 3.jpg"
+   }
+  },
+  {
+   "id": "5828ee633862",
+   "title": "Europe’s military AI push has a human control problem",
+   "snippet": "As the EU ramps up military AI funding, rules on autonomous weapons remain largely in national hands",
+   "url": "https://www.rapporteur.com/news/europes-military-ai-push-has-a-human-control-problem/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-18T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 7.04,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Data_center_roof.jpg/1280px-Data_center_roof.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Rsparks3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Data center roof.jpg"
+   }
+  },
+  {
+   "id": "0879cd8a0027",
+   "title": "THE HACK: TikTok’s EU fine is industry warning-shot",
+   "snippet": "In today's edition: gaming rules, cloud row, satellite licences",
+   "url": "https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-18T08:29+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "cybersecurity"
+   ],
+   "score": 6.43,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Wooden_gavel_20170417.jpg/1280px-Wooden_gavel_20170417.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_gavel_20170417.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wooden gavel 20170417.jpg"
+   }
+  },
+  {
+   "id": "dca06e39bf93",
+   "title": "MacDill Air Force Base Bomber Arrested",
+   "snippet": "A Florida resident who fled to China after being charged with planting an explosive device at MacDill Air Force Base in March has been arrested by the FBI and appeared in federal court in Tampa to face charges.",
+   "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 5.76,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Angeline_Starr%2C_Gavel%2C_c._1940%2C_NGA_23466.jpg/1280px-Angeline_Starr%2C_Gavel%2C_c._1940%2C_NGA_23466.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Angeline Starr",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angeline_Starr,_Gavel,_c._1940,_NGA_23466.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Angeline Starr, Gavel, c. 1940, NGA 23466.jpg"
+   }
+  },
+  {
+   "id": "270d0648c22a",
+   "title": "Dutch watchdog warns AI driving ‘500 data breaches per week’",
+   "snippet": "The warning comes just a day after telecoms operator VodafoneZiggo said around 150,000 customer names and emails had been hacked after a cyberattack",
+   "url": "https://www.rapporteur.com/news/dutch-watchdog-warns-ai-driving-500-data-breaches-per-week/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T09:46+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Brazil_data_center_of_the_Wikimedia_Foundation.png/1280px-Brazil_data_center_of_the_Wikimedia_Foundation.png",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Arzhel Younsi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brazil_data_center_of_the_Wikimedia_Foundation.png",
+    "provider": "Wikimedia Commons",
+    "title": "Brazil data center of the Wikimedia Foundation.png"
+   }
+  },
+  {
+   "id": "763a74945269",
+   "title": "THE HACK: Who is the EU’s privacy supervisor-to-be?",
+   "snippet": "In today's edition: trusted flaggers, AI toy risks, US chip bills",
+   "url": "https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T08:17+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy",
+    "cybersecurity",
+    "ai_governance"
+   ],
+   "score": 4.41,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Padlock_with_chain.jpg/1280px-Padlock_with_chain.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock with chain.jpg"
+   }
+  },
+  {
+   "id": "18d930d19e94",
+   "title": "Who is Bruno Gencarelli, the EU privacy supervisor-to-be?",
+   "snippet": "The Council and Parliament appear to have broken their long-running deadlock over the appointment of the next European Data Protection Supervisor",
+   "url": "https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T03:00+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 4.16,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Padlock_Valimokatu_Oulu_20250307_02.jpg/1280px-Padlock_Valimokatu_Oulu_20250307_02.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Estormiz",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock Valimokatu Oulu 20250307 02.jpg"
+   }
+  },
+  {
+   "id": "2021a7509b14",
+   "title": "Biographical Notes – Bohdan Bodnar",
+   "snippet": "Mr. Bodnar is a distinguished governance and advisory executive with extensive leadership experience across energy, utilities, human resources, administration, privacy and corporate governance.",
+   "url": "https://www.canada.ca/en/public-services-procurement/news/2026/12/biographical-notes--bohdan-bodnar.html",
+   "paywall_url": "",
+   "source": "Public Services and Procurement Canada",
+   "source_id": "gc-news",
+   "region": "CA",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-14T21:11+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance",
+    "privacy"
+   ],
+   "score": 3.55,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg/1280px-Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Surrender_table,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Singapore Surrender table, Singapore History Gallery, National Museum of Singapore - 20151125-01.jpg"
+   }
+  },
+  {
+   "id": "5dda3d421c25",
+   "title": "DAO 10/26 Accounts Directions 2026-27",
+   "snippet": "‘Dear Accounting Officer’ letters provide advice on accountability, regularity, propriety, value for money and annual accounting exercises.",
+   "url": "https://www.gov.uk/government/publications/dao-1026-accounts-directions-2026-27",
+   "paywall_url": "",
+   "source": "GOV.UK",
+   "source_id": "govuk-ecc",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-18T10:10+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 3.5,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-02.jpg/1280px-Singapore_Surrender_table%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_-_20151125-02.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Surrender_table,_Singapore_History_Gallery,_National_Museum_of_Singapore_-_20151125-02.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Singapore Surrender table, Singapore History Gallery, National Museum of Singapore - 20151125-02.jpg"
+   }
+  },
+  {
+   "id": "627b50aa82af",
+   "title": "THE HACK: Tense vote on EU watchdog role",
+   "snippet": "In today's edition: workplace AI, Kids Act, European spaceflight",
+   "url": "https://www.rapporteur.com/news/the-hack-tense-vote-on-eu-watchdog-role/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-16T08:47+00:00",
+   "topic": "cybersecurity",
+   "tags": [
+    "cybersecurity",
+    "employment_law",
+    "ai_governance"
+   ],
+   "score": 3.15,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/139_Server_Room_01.jpg/1280px-139_Server_Room_01.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "139 Server Room 01.jpg"
+   }
+  },
+  {
+   "id": "797dfc1db8c4",
+   "title": "Bruno Gencarelli backed to become next EU privacy supervisor",
+   "snippet": "The two institutions will now have to issue a joint decision to formally appoint him",
+   "url": "https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-16T10:30+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.12,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Padlock_Valimokatu_Oulu_20250307_03.jpg/1280px-Padlock_Valimokatu_Oulu_20250307_03.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Estormiz",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_03.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock Valimokatu Oulu 20250307 03.jpg"
+   }
+  },
+  {
+   "id": "2a1a7e7e7875",
+   "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
+   "snippet": "The Department of Justice has successfully negotiated a settlement agreement with Louisiana and the Louisiana Department of Public Safety and Corrections (LDPSC) concerning unlawful detention in Louisiana. The agreement resolves the United States’ December 2024 lawsuit, brought…",
+   "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 2.88,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wellington_City_Council_mayoral_gavel.jpg/1280px-Wellington_City_Council_mayoral_gavel.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Wellington City Council, photographer A K Bristow",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wellington_City_Council_mayoral_gavel.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wellington City Council mayoral gavel.jpg"
+   }
+  },
+  {
+   "id": "66f38e5d753f",
+   "title": "EBA E-mail alert 16 December, 2026",
+   "snippet": "EBA E-mail alert 16 December, 2026 Date 16/12/2026 Anonymous (not verified) Wed, 12/16/2026 - 17:00 News & Press The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action EBA, EIOPA and ESMA designate 19 ICT third-party…",
+   "url": "https://www.eba.europa.eu/node/20372",
+   "paywall_url": "",
+   "source": "European Banking Authority",
+   "source_id": "eba",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-16T16:00+00:00",
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 2.8,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Towers_over_a_park%2C_La_D%C3%A9fense%2C_Paris.jpg/1280px-Towers_over_a_park%2C_La_D%C3%A9fense%2C_Paris.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Towers_over_a_park,_La_D%C3%A9fense,_Paris.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Towers over a park, La Défense, Paris.jpg"
+   }
+  },
+  {
+   "id": "0b6a5470522b",
+   "title": "US Department of Labor, Trade Representative request review of alleged worker rights violations at Mexican auto parts facility",
+   "snippet": "WASHINGTON – The U.S.-Mexico-Canada Agreement’s Interagency Labor Committee for Monitoring and Enforcement announced that it called on the Mexican government to investigate alleged violations of workers’ rights at Hansuh Automotive Mexico S.A. de C.V., an auto parts manufacturer…",
+   "url": "http://www.dol.gov/newsroom/releases/ilab/ilab20261217",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-17T12:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 2.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2855256126078%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(55256126078).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (55256126078).jpg"
+   }
+  },
+  {
+   "id": "8c6d83ea0880",
+   "title": "Plan B(iesen)",
+   "snippet": "Tonight’s edition also includes: TikTok fine and Polish agriculture concessions",
+   "url": "https://www.rapporteur.com/news/plan-biesen/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-17T17:00+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Gavel-saam_1906.9.25.jpg/1280px-Gavel-saam_1906.9.25.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Unknown author",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gavel-saam_1906.9.25.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Gavel-saam 1906.9.25.jpg"
+   }
+  },
+  {
+   "id": "e47b953ef58d",
+   "title": "FIREPOWER: Buying US vs other countries?",
+   "snippet": "In today's edition: SAFE, EU-Ukraine ties, AI weapons control",
+   "url": "https://www.rapporteur.com/news/firepower-buying-us-vs-other-countries/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-18T08:32+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 1.76,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/1280px-PDC_server_room.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Esquilo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "PDC server room.jpg"
+   }
+  },
+  {
+   "id": "efe637d62f1a",
+   "title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
+   "snippet": "On Tuesday, Parliament adopted its position on revised CO2 emissions targets and incentives for clean vehicles made in the EU ahead of talks with EU governments. Committee on the Environment, Public Health and Food Safety Source : © European Union, 2026 - EP",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/",
+   "paywall_url": "",
+   "source": "European Parliament",
+   "source_id": "ep-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-15T12:33+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 0.8,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/European_Parliament_building_Brussels_2.jpg/1280px-European_Parliament_building_Brussels_2.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Parliament_building_Brussels_2.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "European Parliament building Brussels 2.jpg"
+   }
+  },
+  {
+   "id": "6130cae39459",
+   "title": "Study shows gap in renewable fuels replacing diesel and kerosene [Promoted Content]",
+   "snippet": "A new study commissioned by the European Biodiesel Board (EBB) and conducted by consultancy studio Gear Up warns that current EU transport climate policies risk creating a severe demand rollercoaster for renewable fuels between 2030 and 2040.",
+   "url": "https://www.rapporteur.com/opinion/study-shows-gap-in-renewable-fuels-replacing-diesel-and-kerosene/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-16T13:00+00:00",
+   "topic": "esg",
+   "tags": [
+    "esg"
+   ],
+   "score": 0.64,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg/1280px-Wind_turbines_along_North_Middle_Road%2C_Essex_County%2C_Ontario%2C_2025-06-29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg"
+   }
+  },
+  {
+   "id": "fff9d97146de",
+   "title": "SFO launches first known failure to prevent fraud probe",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/article/sfo-launches-first-known-failure-prevent-fraud-probe",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-16T16:30+00:00",
+   "topic": "enforcement_policy",
+   "tags": [
+    "enforcement_policy"
+   ],
+   "score": 21.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "0cb8942d7209",
+   "title": "SFO investigates Evri over ‘failure to prevent’ fraud",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/regulatory-enforcement/sfo-investigates-evri-over-failure-to-prevent-fraud/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-17T23:28+00:00",
+   "topic": "enforcement_policy",
+   "tags": [
+    "enforcement_policy"
+   ],
+   "score": 21.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "a6e8a59cd65a",
+   "title": "Insurance Options For DEI-Related False Claims Act Cases",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXNUUEdzcDV5cTlQTVMwbUs5dlE3ZE9CWWxJbEZuYkdzM1hXTEx5aDh1d1JFdW4wM05hMGh1cUI3X3VJWWNweGloRUZPbFV3UmplLWg0VGswQS1kVktoWGRoYXIyR3liaFhOTlBPS2VYSmx1NnVQeWthNHFYLVZ2MHZ5QmtTN2oycThWZG1GYllhV3JWS0Q0Z0ZPc0ZCdGdXa2J6WHRZY05OSWczOWg0QzRtZ0ROdjJo0gFyQVVfeXFMTUI5M25ldk41Z0RWSG16TlVBbzVSS0NELUIyRDVGSGpzdDJIN3RGeC1GY2I2b2RGTzVZZW9JcFpGTXlyakxGRXFWTjNxN2ZzaFhERWxuZnVOVy01a1VudXZQQWlxSkJHV3pLLXdaemt3Yl9B?oc=5",
+   "source": "Law360",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-16T22:32+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims"
+   ],
+   "score": 16.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "d6f39d8e1350",
+   "title": "EU firms lack proof of AML checks and data readiness ahead of new EU money laundering rules",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/aml/eu-firms-lack-proof-of-aml-checks-and-data-readiness-ahead-of-new-eu-money-laundering-rules/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-17T23:23+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 14.0,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "65c588a4d7f6",
+   "title": "Block fined $764 million for Cash App's AML failures",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/just-sanctions/article/block-fined-764-million-cash-apps-aml-failures",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-17T22:42+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "enforcement_policy",
+    "aml_sanctions"
+   ],
+   "score": 13.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "725b8d304167",
+   "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-16T04:41+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "governance"
+   ],
+   "score": 12.75,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "25c3d1a77d1f",
+   "title": "Google Says It Will Not Force Schools to Use AI Tools in Compliance With 'Historic' $1B FTC Fine",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1RJVDVFdUctTFdHNU01b05zNlBrRllhMkdyaEdYd2k4Z29aSVNYMTNFSjhlNFd5NUsxYkFTdkctRVhyVFA4VF9wM3ZOZ19ZUU55TXlLTmZUSmI4NzBHNk51bzVyNzI1QjI3Zjd5aUJ2ZnM1S3ZqeDNwajlqQjI1dzR4SENOdWhfZy1hd1JNRG1sWTNNWjV6RzM0MkltMWJQNFU3Mk5iYWJNVmNwX2VJZENlU0RRaTlPLXJtUmpZRVpCSUU5?oc=5",
+   "source": "Law.com",
+   "source_id": "gn-ca",
+   "region": "CA",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-17T17:15+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "ai_governance"
+   ],
+   "score": 12.68,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "3edb86ab0f6e",
+   "title": "The Facebook Files, Part 6: The Whistleblower",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2ZxSjZKVGVya2NfemNyb3VTZGpZMUxsMmlNTVIyS2NOc1dicnB6SW9tOXJUM0ozQ2I3TE9EOUcwOXVZeHFBSG80dk9sSlZ0anBsa1IxUjdidlZtWjF2MWo0RG5yZ3pqV1dWQjBkMXkydEN6UjBiWTN2eDhJTXhNSlUtcGh6bWNYWWRoNGJteHRYYllmemw3WXpFSmYzUkJmb0NGWGh4bExMdw?oc=5",
+   "source": "WSJ",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-18T00:00+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing"
+   ],
+   "score": 12.0,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
