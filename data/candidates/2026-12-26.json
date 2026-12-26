@@ -1,0 +1,506 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-26T15:51:38+00:00",
+ "count": 19,
+ "by_region": {
+  "US": 8,
+  "EU": 3,
+  "UK": 1
+ },
+ "paywalled": 7,
+ "items": [
+  {
+   "id": "64834e6f1bc4",
+   "title": "Fresenius Medical Care North America to Pay $190,000 in EEOC Religious Discrimination Lawsuit",
+   "snippet": "FORREST CITY, Ark. — Bio-Medical Applications of Arkansas, Inc., doing business as Fresenius Medical Care North America, will pay a former employee $190,000 and provide injunctive and other relief to resolve a religious discrimination lawsuit filed by the U.S. Equal Employment…",
+   "url": "https://www.eeoc.gov/newsroom/fresenius-medical-care-north-america-pay-190000-eeoc-religious-discrimination-lawsuit",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-23T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 20.48,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "ad4507f8928e",
+   "title": "Treasury Publishes Final AML Whistleblower Rules: A Minefield Threatening Whistleblower Protections",
+   "snippet": "The U.S. Department of Treasury’s new regulations governing the anti-money laundering (AML) whistleblower law, approved on December 21, 2026, creates numerous technical requirements that threaten to undermine the law. The final regulations narrowly implements the law and contain…",
+   "url": "https://whistleblowersblog.org/aml-rewards/treasury-publishes-final-aml-whistleblower-rules-a-minefield-threatening-whistleblower-protections/",
+   "paywall_url": "",
+   "source": "Whistleblower Network News",
+   "source_id": "wnn",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-22T18:08+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing",
+    "aml_sanctions"
+   ],
+   "score": 18.2,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Pea_Whistle.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Zephyris at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Pea Whistle.jpg"
+   }
+  },
+  {
+   "id": "b872c140f83d",
+   "title": "Whistleblower Incentives and Protections",
+   "snippet": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act…",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+   "paywall_url": "",
+   "source": "Federal Register",
+   "source_id": "fedreg-wb",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-23T05:00+00:00",
+   "topic": "whistleblowing",
+   "tags": [
+    "whistleblowing",
+    "aml_sanctions"
+   ],
+   "score": 14.7,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Noclip",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Capitol Building Full View.jpg"
+   }
+  },
+  {
+   "id": "9344e36eb559",
+   "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+   "snippet": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-25T11:29+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   }
+  },
+  {
+   "id": "6d43969c3078",
+   "title": "CFTC Obtains Civil Monetary Penalty and Trading Ban Against Former Head of Rates for Interest Rate Swap Violations",
+   "snippet": "",
+   "url": "https://www.cftc.gov/PressRoom/PressReleases/9340-26",
+   "paywall_url": "",
+   "source": "U.S. CFTC Enforcement",
+   "source_id": "cftc-enf",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-22T18:19+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 10.64,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "8c2d6f52e5cb",
+   "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
+   "snippet": "Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the state law and the…",
+   "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+   "paywall_url": "",
+   "source": "U.S. Department of Justice",
+   "source_id": "doj-press",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-23T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 10.56,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building_exterior_door.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Robert F. Kennedy Department of Justice Building exterior door.jpg"
+   }
+  },
+  {
+   "id": "3dd25cc19dfb",
+   "title": "That Justice Department AI Guidance",
+   "snippet": "For some time now I’ve been mulling over the Justice Department’s recent guidance on artificial intelligence risks in corporate compliance programs, and at the risk of sounding like a grinch just before Christmas — is anyone else underwhelmed by this guidance like I am? Don’t…",
+   "url": "https://www.radicalcompliance.com/2026/12/23/that-justice-department-ai-guidance/",
+   "paywall_url": "",
+   "source": "Radical Compliance",
+   "source_id": "radical",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-23T17:31+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 8.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "5f32e17533af",
+   "title": "Compliance Jobs Report: Dec. 23",
+   "snippet": "We have an early and abbreviated Compliance Jobs Report this week, our last of 2026! Anthropic is beefing up its corporate compliance team, NOV has promoted its chief compliance officer; and we have other news at TD Bank, DocuSign, Amazon, and even the Securities and Exchange…",
+   "url": "https://www.radicalcompliance.com/2026/12/23/compliance-jobs-report-dec-23-3/",
+   "paywall_url": "",
+   "source": "Radical Compliance",
+   "source_id": "radical",
+   "region": "US",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-23T16:55+00:00",
+   "topic": "governance",
+   "tags": [
+    "governance"
+   ],
+   "score": 5.5,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg/1280px-Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "James Petts from London, England",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boardroom_table_commissioned_by_Frank_Pick_-_Flickr_-_James_E._Petts.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Boardroom table commissioned by Frank Pick - Flickr - James E. Petts.jpg"
+   }
+  },
+  {
+   "id": "088bbbe9c5dc",
+   "title": "Dutch court bans Meta smart glasses over privacy concerns",
+   "snippet": "The sale of smart glasses will be prohibited on the Dutch market with immediate effect",
+   "url": "https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-24T13:29+00:00",
+   "topic": "privacy",
+   "tags": [
+    "privacy"
+   ],
+   "score": 3.12,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Padlock_with_chain.jpg/1280px-Padlock_with_chain.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Padlock with chain.jpg"
+   }
+  },
+  {
+   "id": "9741c381a729",
+   "title": "Litigation funding: access to justice does not justify breaking the law",
+   "snippet": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial…",
+   "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+   "paywall_url": "",
+   "source": "UK Financial Conduct Authority",
+   "source_id": "fca",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": null,
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 3.08,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   }
+  },
+  {
+   "id": "f869dc4b24f9",
+   "title": "US Department of Labor unveils proposal aimed at lowering cost of banking, financial services for American families",
+   "snippet": "WASHINGTON – The U.S. Department of Labor’s Employee Benefits Security Administration today announced a proposed class exemption that would make it easier for more financial institutions to offer relationship banking and brokerage programs to American families. The proposal…",
+   "url": "http://www.dol.gov/newsroom/releases/ebsa/ebsa20261223",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-23T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 2.42,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "f6583352201b",
+   "title": "Finland downs flying object coming from Russian border",
+   "snippet": "The incident is being investigated as a 'suspected territorial violation', the defence minister says",
+   "url": "https://www.rapporteur.com/news/finland-downs-flying-object-coming-from-russian-border/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-23T15:17+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Courthouse_Polk_County_Texas.jpg/1280px-Courthouse_Polk_County_Texas.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Jim Evans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Courthouse_Polk_County_Texas.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Courthouse Polk County Texas.jpg"
+   }
+  },
+  {
+   "id": "86b3bed00ae1",
+   "title": "New Zealand: criminal prosecution, AML supervision and extensive confiscation powers underpin money laundering enforcement",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://globalinvestigationsreview.com/guide/the-guide-anti-money-laundering/fourth-edition/article/new-zealand-criminal-prosecution-aml-supervision-and-extensive-confiscation-powers-underpin-money-laundering-enforcement",
+   "source": "Global Investigations Review",
+   "source_id": "gir",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-24T09:00+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions",
+    "enforcement"
+   ],
+   "score": 17.36,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "bd581eaecc89",
+   "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/regulatory-enforcement/fca-fines-equifax-for-wrongly-sharing-personal-data-with-unauthorized-firm/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-26T01:06+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy"
+   ],
+   "score": 13.82,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "d332a82bf674",
+   "title": "When AI Scales, Privacy Has to Evolve: A Leader’s Playbook for Governing Adoption",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/scheduled-webcast/when-ai-scales-privacy-has-to-evolve-a-leaders-playbook-for-governing-adoption/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-24T17:26+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance",
+    "privacy"
+   ],
+   "score": 10.62,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "f56db41735f6",
+   "title": "TikTok fined $2 billion by EU for failing to mitigate harms caused by addictive features",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/regulatory-enforcement/tiktok-fined-2-billion-by-eu-for-failing-to-mitigate-harms-caused-by-addictive-features/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-25T01:55+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 9.6,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "a5aa6a5a0797",
+   "title": "How compliance teams can avoid using unverified AI outputs",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/risk-management/how-compliance-teams-can-avoid-using-unverified-ai-outputs/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-25T01:52+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "babf0615b7e1",
+   "title": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/accounting-auditing/full-ai-audits-could-undermine-trust-in-audit-firms-and-their-reports-warns-grant-thornton/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-23T23:58+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "cab741e7f025",
+   "title": "The three most significant employment law decisions of 2026",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUhvSEZZTlJfUUtJcjVzQ1FnWUMwVDJsbno4cm8tY2VPMC05eTZabTlIcnU0VkVMYW5sUjZubEFka1lSV2lRekktLTJQcGdvekpyeVJfemRUaGVVZkxrZno5SThUN0dCd29LZzR4cFJnWUFuMENRTWZjc250X3FOazdsM3AyVHc?oc=5",
+   "source": "Financial Post",
+   "source_id": "gn-employ",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-25T11:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
