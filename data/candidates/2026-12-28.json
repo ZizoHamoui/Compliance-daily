@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T20:17:11+00:00",
+ "count": 12,
+ "by_region": {
+  "US": 2,
+  "EU": 5,
+  "UK": 1
+ },
+ "paywalled": 4,
+ "items": [
+  {
+   "id": "834aa19a22fe",
+   "title": "Roland Park Rehabilitation and Healthcare Center to Pay $85,000 in EEOC Pregnancy Discrimination Lawsuit",
+   "snippet": "BALTIMORE — Roland Park SNF Operations, LLC, a Baltimore healthcare facility operating as Roland Park Rehabilitation and Healthcare, will pay $85,000 and provide other equitable relief to settle a pregnancy discrimination lawsuit filed by the U.S. Equal Employment Opportunity…",
+   "url": "https://www.eeoc.gov/newsroom/roland-park-rehabilitation-and-healthcare-center-pay-85000-eeoc-pregnancy-discrimination",
+   "paywall_url": "",
+   "source": "U.S. EEOC",
+   "source_id": "eeoc",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-28T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law",
+    "enforcement"
+   ],
+   "score": 21.49,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/1280px-Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Reception desks of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+   }
+  },
+  {
+   "id": "9344e36eb559",
+   "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+   "snippet": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+   "paywall_url": "",
+   "source": "European Commission",
+   "source_id": "ec-press",
+   "region": "EU",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-25T11:29+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 13.2,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "KenSwe72",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Berlaymont building Brussels.jpg"
+   }
+  },
+  {
+   "id": "73520b76a9c2",
+   "title": "US Department of Labor announces final rule to clarify joint employer status under federal wage, hour laws",
+   "snippet": "WASHINGTON – The U.S. Department of Labor’s Wage and Hour Division today announced a final rule to address joint employer status under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act. The final rule ensures…",
+   "url": "http://www.dol.gov/newsroom/releases/whd/whd20261228",
+   "paywall_url": "",
+   "source": "U.S. Department of Labor",
+   "source_id": "dol",
+   "region": "US",
+   "lang": "en",
+   "tier": "official",
+   "published": "2026-12-28T12:00+00:00",
+   "topic": "employment_law",
+   "tags": [
+    "employment_law"
+   ],
+   "score": 9.68,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg/1280px-Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_(53839145147).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Frances Perkins Building - Department of Labor (53839145147).jpg"
+   }
+  },
+  {
+   "id": "4ce02bd61815",
+   "title": "Who really runs the future? AI and the fight for human control",
+   "snippet": "Laws for human oversight alone are not enough. Science and technology bring duties that go beyond business interests and political rivalry",
+   "url": "https://www.rapporteur.com/opinion/who-really-runs-the-future-ai-and-the-fight-for-human-control/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-28T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 5.28,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg/1280px-Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Lapalmauz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_torrette_con_i_bocchettoni_per_il_raffreddamento_ad_aria_dei_server_in_un_data_center_attivo_dal_2015.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+   }
+  },
+  {
+   "id": "ad42776b8fa6",
+   "title": "Slovak PM Fico slams EU sanctions in talks with Putin",
+   "snippet": "Fico has maintained close personal ties with Putin even after 2022",
+   "url": "https://www.rapporteur.com/news/slovak-pm-fico-slams-eu-sanctions-in-talks-with-putin/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-28T10:48+00:00",
+   "topic": "aml_sanctions",
+   "tags": [
+    "aml_sanctions"
+   ],
+   "score": 4.8,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg/1280px-Main_facade_of_First_National_Bank_Building_in_Portland_%282018%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_facade_of_First_National_Bank_Building_in_Portland_(2018).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Main facade of First National Bank Building in Portland (2018).jpg"
+   }
+  },
+  {
+   "id": "9741c381a729",
+   "title": "Litigation funding: access to justice does not justify breaking the law",
+   "snippet": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial…",
+   "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+   "paywall_url": "",
+   "source": "UK Financial Conduct Authority",
+   "source_id": "fca",
+   "region": "UK",
+   "lang": "en",
+   "tier": "official",
+   "published": null,
+   "topic": "third_party_risk",
+   "tags": [
+    "third_party_risk"
+   ],
+   "score": 3.08,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Container_cranes_at_the_Port_of_Oakland-.jpg/1280px-Container_cranes_at_the_Port_of_Oakland-.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_Port_of_Oakland-.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Container cranes at the Port of Oakland-.jpg"
+   }
+  },
+  {
+   "id": "13cce6155253",
+   "title": "Europe urges restraint after US strikes on Cuba",
+   "snippet": "Macron says Washington has violated international law",
+   "url": "https://www.rapporteur.com/news/europe-urges-restraint-after-us-strikes-on-cuba/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-28T12:35+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 1.92,
+   "paywalled": false,
+   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Garrett_County_Courthouse%2C_columns_%2821416552950%29.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "Preservation Maryland",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garrett_County_Courthouse,_columns_(21416552950).jpg",
+    "provider": "Wikimedia Commons",
+    "title": "Garrett County Courthouse, columns (21416552950).jpg"
+   }
+  },
+  {
+   "id": "45c00f2ecf83",
+   "title": "Robots are coming for Europe’s factory workers’ know-how",
+   "snippet": "The EU's advisor on industrial AI sees robots as the 'next frontier' but before bots can power up productivity they need to be trained",
+   "url": "https://www.rapporteur.com/news/robots-are-coming-for-europes-factory-workers-know-how/",
+   "paywall_url": "",
+   "source": "Euractiv",
+   "source_id": "euractiv",
+   "region": "EU",
+   "lang": "en",
+   "tier": "press",
+   "published": "2026-12-27T03:00+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 1.76,
+   "paywalled": false,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg",
+   "image_credit": {
+    "kind": "commons",
+    "author": "BalticServers.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "provider": "Wikimedia Commons",
+    "title": "BalticServers data center.jpg"
+   }
+  },
+  {
+   "id": "80fb99b0fdbc",
+   "title": "Recent Developments in False Claims Act Causation and Reverse False Claims Liability",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVNiQjRKc3pQb0t1STRVVFN6djZpVEhFTUxRYXpQaGY4MF9jLVlqbl9GWXF1bVpXYk05WUx6X0V6a1hBM3Q5dlVOUE53NUh6WkJZMDFTNFA1RlBEbmpQaGhJWkxzSVJTOF9TTkhvMnRtUG0wWHZCTFk5cTNYOTdrSlIwS292eXpBOXVyVXlNcXl6SXc3VDJqRGxxSzZzRVotX0h4LV9OVjJlX1J3NC1lWXdTaEN2NGl3MVE1eVdKaUo4VGxEejdBWEFZOW00bm8?oc=5",
+   "source": "Law.com",
+   "source_id": "gn-whistle",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-28T17:27+00:00",
+   "topic": "false_claims",
+   "tags": [
+    "false_claims"
+   ],
+   "score": 16.8,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "bd581eaecc89",
+   "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/regulatory-enforcement/fca-fines-equifax-for-wrongly-sharing-personal-data-with-unauthorized-firm/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-26T01:06+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement",
+    "privacy"
+   ],
+   "score": 13.82,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "f56db41735f6",
+   "title": "TikTok fined $2 billion by EU for failing to mitigate harms caused by addictive features",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/regulatory-enforcement/tiktok-fined-2-billion-by-eu-for-failing-to-mitigate-harms-caused-by-addictive-features/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-25T01:55+00:00",
+   "topic": "enforcement",
+   "tags": [
+    "enforcement"
+   ],
+   "score": 9.6,
+   "paywalled": true,
+   "image": ""
+  },
+  {
+   "id": "a5aa6a5a0797",
+   "title": "How compliance teams can avoid using unverified AI outputs",
+   "snippet": "",
+   "url": "",
+   "paywall_url": "https://www.complianceweek.com/risk-management/how-compliance-teams-can-avoid-using-unverified-ai-outputs/",
+   "source": "Compliance Week",
+   "source_id": "cw",
+   "region": "US",
+   "lang": "en",
+   "tier": "paywalled",
+   "published": "2026-12-25T01:52+00:00",
+   "topic": "ai_governance",
+   "tags": [
+    "ai_governance"
+   ],
+   "score": 8.8,
+   "paywalled": true,
+   "image": ""
+  }
+ ]
+}
